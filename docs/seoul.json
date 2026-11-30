@@ -1,8 +1,301 @@
 {
- "updated": "2026-11-30 12:13",
+ "updated": "2026-12-01 07:08",
  "region": "서울",
- "source": "서울경제 · 한국경제",
+ "source": "한국경제 · 서울경제",
  "items": [
+  {
+   "url": "https://www.hankyung.com/article/2026113090646",
+   "title": "\"여기마저 전세가 9억이라니\"…서민 몰리던 동네의 반전 [시장톡]",
+   "time": "2026-12-01 06:30",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "노원구",
+   "summary": "서울 노원구 아파트 전셋값이 9억 원을 넘어섬\n실거주·계약갱신 매물 감소로 신규 전세 계약 축소\n한강 이북 평균 전셋값도 두 달째 6억 원대 유지",
+   "place": "노원구 중계동",
+   "latlng": [
+    37.652555,
+    127.077489
+   ],
+   "pin": "place",
+   "pin_name": "중계동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20120915",
+   "title": "한강맨션 62층·반도 58층…동부이촌동 초고층 주거지로 변신 [집슐랭]",
+   "time": "2026-12-01 06:00",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "용산구",
+   "summary": "용산구 동부이촌동 노후 단지 초고층 재건축 추진\n서울시 높이 규제 완화로 한강맨션 등 사업 가속\n리모델링 추진 단지도 인허가 및 입주 앞둬",
+   "place": "용산구 한강맨션",
+   "latlng": [
+    37.51889,
+    126.973473
+   ],
+   "pin": "place",
+   "pin_name": "한강맨션",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20120909",
+   "title": "서울시, 정비사업 이주 시기 조정 대상 ‘1000가구 초과’로 확대",
+   "time": "2026-11-30 19:26",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "",
+   "summary": "서울시 정비사업 이주시기 조정 대상 확대\n기존 2000가구 초과에서 1000가구 초과로 적용\n전월세 시장 불안 완화 위해 조례 개정 추진",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202611308228H",
+   "title": "李 \"핵심지 집값 황당할 정도로 하락\" 고민정 \"전월세 대책 기대\"",
+   "time": "2026-11-30 18:40",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "정치권 중심 서울 전월세 대책 수립 요구\n핵심지 집값 변동 및 전월세 시장 안정 논의\n특단 대책 지시 조치로 시장 기대감 형성",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20120880",
+   "title": "[기자의 눈] 세입자 2년, 천당과 지옥 사이",
+   "time": "2026-11-30 18:05",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "계약 시점에 따라 세입자 보증금 격차 발생\n10·15 대책 이후 갭투자 차단 규제 여파 지속\n서울과 주요 수도권 전세 시장 양극화 심화",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20120859",
+   "title": "리모델링·재건축 사이서 고심…재초환 부담금도 변수",
+   "time": "2026-11-30 17:54",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "용산구",
+   "summary": "용산구 동부이촌동 재건축·리모델링 선택 고심\n재건축초과이익환수제 부담금이 사업 추진 변수\n일부 노후 단지에서 재건축 전환 가능성 거론",
+   "place": "용산구 동부이촌동",
+   "latlng": [
+    37.521397,
+    126.973317
+   ],
+   "pin": "place",
+   "pin_name": "동부이촌동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20120854",
+   "title": "용적률 400% 꽉 채웠다…영등포 준공업지 재건축 속도전",
+   "time": "2026-11-30 17:50",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "영등포구",
+   "summary": "영등포 준공업지역 용적률 400% 재건축 가속\n서울시 규제 완화로 고밀 개발 가능해져\n당산·문래·양평동 노후 단지 정비사업 활발",
+   "place": "영등포구 당산동",
+   "latlng": [
+    37.540258,
+    126.902166
+   ],
+   "pin": "place",
+   "pin_name": "당산동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20120853",
+   "title": "외국인 보유주택 11만가구 넘었다…중국인 부천·미국인 강남 매수",
+   "time": "2026-11-30 17:47",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "강남구",
+   "summary": "국내 외국인 소유 주택 처음 11만 가구 돌파\n외국인 보유 주택 중 중국인 비중 57% 달해\n중국인은 경기 부천, 미국인은 서울 강남 매수",
+   "place": "강남구",
+   "latlng": [
+    37.509111,
+    127.048929
+   ],
+   "pin": "place",
+   "pin_name": "서울선릉과정릉",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20120846",
+   "title": "5층짜리 아파트가 최고 62층으로…한강변 ‘원조 부촌’의 화려한 변신",
+   "time": "2026-11-30 17:42",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "용산구",
+   "summary": "용산구 이촌동 저층 아파트 최고 62층 재건축\n한강맨션·삼익·왕궁·반도 단지 정비 진행\n서울시 높이 규제 완화로 한강변 주거지 개편",
+   "place": "용산구 한강맨션",
+   "latlng": [
+    37.51889,
+    126.973473
+   ],
+   "pin": "place",
+   "pin_name": "한강맨션",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026113097731",
+   "title": "5만가구 줄줄이 이사 가야 하는데…서울시가 꺼내 든 카드",
+   "time": "2026-11-30 17:24",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "",
+   "summary": "서울시 전월세 불안 완화 위해 이주 시기 조정\n대상 사업장 기준 1000가구 이상으로 확대\n목동·여의도 등 대단지 정비사업 조율 예정",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026113097761",
+   "title": "이달 전국 2.3만가구 쏟아진다",
+   "time": "2026-11-30 17:23",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "서초구",
+   "summary": "이달 전국 2만3000가구 분양 물량 공급\n일반분양 1.4만가구 중 서울 핵심 단지 관심\n디에이치 반포124 등 주요 분양 단지 주목",
+   "place": "서초구 디에이치 반포124",
+   "latlng": [
+    37.503289,
+    126.987443
+   ],
+   "pin": "place",
+   "pin_name": "디에이치반포124아파트 (예정)",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026113097811",
+   "title": "집값 급락 땐 공공이 매입…보편형 공공임대 신설도",
+   "time": "2026-11-30 17:22",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "집값 급락 시 공공 매입 장치 마련 추진\n보편형 공공임대주택 유형 신설 검토\n주택 시장 변동성 완화 위한 정책 방안",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026113097781",
+   "title": "LH, 2030년까지 공공주택 50만가구 착공",
+   "time": "2026-11-30 17:22",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "LH 2030년까지 공공주택 50만 가구 착공\n수도권 중심 주택 공급 확대로 시장 안정 유도\n건설형 공공주택 발주 세부 계획 수립",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026113097801",
+   "title": "외국인 보유 주택 11만가구…10채 중 6채는 중국인",
+   "time": "2026-11-30 17:22",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "국내 외국인 소유 주택 11만 가구 돌파\n외국인 주택 보유자 중 중국인이 60% 차지\n미국·캐나다 국적 소유자가 뒤를 이음",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202611309304i",
+   "title": "시흥유통상가 조합·관리회사 '원팀'…상인 이주대책 함께 짠다",
+   "time": "2026-11-30 15:11",
+   "source": "한국경제",
+   "category": "토지/개발",
+   "region": "금천구",
+   "summary": "금천구 시흥유통상가 이주대책 협의체 구성\n조합과 관리회사 업무협약으로 협력 강화\n5조 원 규모 콤팩트시티 개발 인허가 속도",
+   "place": "금천구 시흥유통상가",
+   "latlng": [
+    37.4565,
+    126.8954
+   ],
+   "pin": "region",
+   "pin_name": "금천구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20120706",
+   "title": "IPARK현대산업개발, 하루 만에 9722억 수주…올해 정비사업 5조 돌파",
+   "time": "2026-11-30 14:47",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "강서구",
+   "summary": "HDC현대산업개발 도시정비 5조 원 수주\n서울 강서구 방화2구역 재개발 시공사 선정\n광주 산수2구역 등 연이은 수주 실적 달성",
+   "place": "강서구 방화2구역",
+   "latlng": [
+    37.56142,
+    126.82327
+   ],
+   "pin": "region",
+   "pin_name": "강서구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20120685",
+   "title": "LH, 5년간 수도권서 공공주택 50만 가구 착공…일감도 182조 원 발주",
+   "time": "2026-11-30 14:22",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "LH 5년간 수도권 공공주택 50만 가구 착공\n건설공사 및 용역 사업에 182조 원 발주\n서울 은평구 간담회서 주택 공급 추진 발표",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026112739806",
+   "title": "\"8억 전셋집 당근합니다\"…집주인들 직접 나선 이유 [시장톡]",
+   "time": "2026-11-30 13:30",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "집주인들이 직접 전세 매물 홍보에 나섬\n중개업소 거래 지연에 직거래 플랫폼 활용\n8억 원대 전세 매물도 중개사 도움으로 계약",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20120655",
+   "title": "1∼10월 서울 주택 인허가 44%↑…전국은 12% 감소",
+   "time": "2026-11-30 13:06",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "1~10월 서울 주택 인허가 전년 대비 44% 증가\n서울 누적 주택 인허가 물량 5만894가구 기록\n전국 인허가 감소 속 서울 주택 공급 개선세",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
   {
    "url": "https://www.sedaily.com/article/20120565",
    "title": "서울 토허제·대출 규제 풍선효과…구리·광명·하남 ‘탈서울’ 가속",
@@ -1638,311 +1931,6 @@
    "latlng": null,
    "pin": "region",
    "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20117938",
-   "title": "“낮에 심사, 밤엔 점검”…토허 조사 7배 늘어도 적발률 0.2%",
-   "time": "2026-11-23 17:55",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "서울 토지거래허가구역 실거주 조사 7배 증가\n위반 적발은 1000건당 2건 수준에 그쳐\n담당 인력 부족으로 심사 및 점검 병행 난항",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20117934",
-   "title": "“세금 덜 낼때 팔자”…은마 급매 2배 급증",
-   "time": "2026-11-23 17:54",
-   "source": "서울경제",
-   "category": "재건축/재개발",
-   "region": "강남구",
-   "summary": "관리처분인가 앞둔 서울 재건축 매물 급증\n입주권 전환 전 세 부담 줄이려 매도 나서\n강남 은마아파트 등 급매물 증가로 가격 조정",
-   "place": "강남구 은마아파트",
-   "latlng": [
-    37.497418,
-    127.065327
-   ],
-   "pin": "place",
-   "pin_name": "은마아파트",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026112349011",
-   "title": "정비사업 19곳 영향…'한양도성 유산등재' 철회 검토",
-   "time": "2026-11-23 17:23",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "용산구",
-   "summary": "한양도성 유산등재 영향에 정비사업 19곳 차질\n주민 반발에 등재 신청 철회 검토 착수\n서울시 유네스코 등재 규제 범위 명확화 요구",
-   "place": "",
-   "latlng": [
-    37.5323,
-    126.99
-   ],
-   "pin": "region",
-   "pin_name": "용산구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026112349021",
-   "title": "운용손실·재원감소·지출증가…주택기금 '3중고'",
-   "time": "2026-11-23 17:22",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "주택도시기금 3분기 운용손실 2% 기록\n청약통장 가입자 3년 새 140만 개 감소\n민간자본 활용 및 협력 강화 필요성 제기",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026112349031",
-   "title": "DL 성수2지구·GS 목동12단지…'압여목성' 시공사 속속 선정",
-   "time": "2026-11-23 17:21",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "성동구",
-   "summary": "DL이앤씨 성수2지구 재개발 시공사 제안\nGS건설 목동12단지 재건축 시공사 수주\n서울 핵심 정비사업지 시공사 선정 속도",
-   "place": "성동구 성수2지구",
-   "latlng": [
-    37.537581,
-    127.052563
-   ],
-   "pin": "place",
-   "pin_name": "성수전략정비구역2지구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026112349041",
-   "title": "준공업지 임대비율 조정…재건축 사업성 높아지나",
-   "time": "2026-11-23 17:20",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "",
-   "summary": "서울 준공업지역 재건축 임대 비율 축소 추진\n임대주택 의무 비율 50%에서 30%로 하향\n사업성 개선에 따른 재건축 활성화 기대",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026112349051",
-   "title": "강남3구·용산에 청약 '절반' 몰렸다",
-   "time": "2026-11-23 17:19",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "강남구",
-   "summary": "올해 서울 1순위 청약 절반 강남3구·용산 집결\n분양가상한제 적용 단지로 청약 쏠림 심화\n서울 내 지역별 청약 양극화 현상 지속",
-   "place": "",
-   "latlng": [
-    37.5177,
-    127.0473
-   ],
-   "pin": "region",
-   "pin_name": "강남구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202611234866i",
-   "title": "상계3구역 공공재개발 시공사에 포스코이앤씨·두산건설…2550가구 '더샵 위브 상계원'",
-   "time": "2026-11-23 16:55",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "노원구",
-   "summary": "상계3구역 공공재개발 시공사 컨소시엄 선정\n포스코이앤씨·두산건설 2550가구 조성\n불암산 조망 특화 및 3km 순환 산책로 제안",
-   "place": "노원구 상계3구역",
-   "latlng": [
-    37.671203,
-    127.082461
-   ],
-   "pin": "place",
-   "pin_name": "상계3구역 공공재개발추진위원회",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026112346986",
-   "title": "\"성수 중심에 아크로 세운다\"…DL이앤씨, 성수 2지구 수주",
-   "time": "2026-11-23 16:20",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "성동구",
-   "summary": "DL이앤씨 성수2지구 재개발 사업 수주\n성수 핵심 입지에 아크로 브랜드 적용\n한강변 랜드마크 주거 단지 조성 추진",
-   "place": "성동구 성수2지구",
-   "latlng": [
-    37.537581,
-    127.052563
-   ],
-   "pin": "place",
-   "pin_name": "성수전략정비구역2지구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20117762",
-   "title": "목동8단지 수주 나선 대우건설 “분담금 최대 6년 유예”",
-   "time": "2026-11-23 14:39",
-   "source": "서울경제",
-   "category": "재건축/재개발",
-   "region": "양천구",
-   "summary": "대우건설 목동8단지 재건축 홍보관 오픈\n49층 랜드마크 및 분담금 6년 유예 제안\n조합원 대상 차별화된 수주 조건 제시",
-   "place": "양천구 목동신시가지8단지",
-   "latlng": [
-    37.521842,
-    126.867645
-   ],
-   "pin": "place",
-   "pin_name": "목동신시가지8단지아파트",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202611234328i",
-   "title": "GS건설, 1조7887억원 목동12단지 재건축 수주…목동 첫 자이 들어선다",
-   "time": "2026-11-23 14:37",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "양천구",
-   "summary": "GS건설 1조 7887억 목동12단지 수주\n목동 신시가지 내 첫 자이 브랜드 적용\n대규모 재건축 정비사업 본격화",
-   "place": "양천구 목동신시가지12단지",
-   "latlng": [
-    37.513117,
-    126.861571
-   ],
-   "pin": "place",
-   "pin_name": "목동신시가지12단지아파트",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20117752",
-   "title": "목동12 재건축 따낸 GS건설, 정비사업 ‘10조 클럽’ 눈앞",
-   "time": "2026-11-23 14:25",
-   "source": "서울경제",
-   "category": "재건축/재개발",
-   "region": "양천구",
-   "summary": "GS건설 목동12단지 1.8조 수주 성공\n올해 정비사업 누적 수주 7.3조 원 달성\n연말 대형 사업지 추가 시 10조 클럽 진입",
-   "place": "양천구 목동신시가지12단지",
-   "latlng": [
-    37.513117,
-    126.861571
-   ],
-   "pin": "place",
-   "pin_name": "목동신시가지12단지아파트",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202611233496i",
-   "title": "대우건설, 목동8단지에 홍보관 열어…'써밋 디아보 목동' 제안",
-   "time": "2026-11-23 14:00",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "양천구",
-   "summary": "대우건설 목동8단지 홍보관 개관 운영\n써밋 디아보 목동 브랜드 단지 제안\n분담금 최대 6년 유예 조건 제시",
-   "place": "양천구 목동신시가지8단지",
-   "latlng": [
-    37.521842,
-    126.867645
-   ],
-   "pin": "place",
-   "pin_name": "목동신시가지8단지아파트",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026111977766",
-   "title": "19.4억 주고 산 마포 아파트, 한 달 만에…집주인들 '술렁' [시장톡]",
-   "time": "2026-11-23 13:25",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "마포구",
-   "summary": "마포 한강변 아파트 매매 호가 급락세\n갈아타기 급매물 증가로 실거래가 하락\n전문가 당분간 추가 가격 조정 가능성 진단",
-   "place": "마포구",
-   "latlng": [
-    37.555941,
-    126.924264
-   ],
-   "pin": "place",
-   "pin_name": "홍대걷고싶은거리",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20117594",
-   "title": "내년 은마 이주에 ‘전세난’…매매 식고 전세 불붙은 강남",
-   "time": "2026-11-23 09:57",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "강남구",
-   "summary": "강남3구 매매가 약세 속 전셋값 가파른 상승\n은마아파트 재건축 이주로 전세 수요 급증\n래미안대치팰리스 전세가 1년 새 4억 상승",
-   "place": "강남구 은마아파트",
-   "latlng": [
-    37.497418,
-    127.065327
-   ],
-   "pin": "place",
-   "pin_name": "은마아파트",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026112331126",
-   "title": "'같은 서울이지만 달라'…'분상제 적용' 로또 청약에 관심 15배",
-   "time": "2026-11-23 09:33",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "서울 분양가상한제 적용 청약 단지 쏠림\n분상제 적용 유무 따라 청약 관심도 15배 차\n서울 분양 시장 내부 양극화 심화",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026112090556",
-   "title": "아파트값 격차 줄었다?…서울 '저가 아파트' 더 비싸졌다 [시장톡]",
-   "time": "2026-11-23 06:31",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "서울 저가 아파트값 상승세\n상위 20% 아파트와 격차 축소\n대출 규제와 전월세 영향",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20117450",
-   "title": "청약통장 이탈에 증시 폭락까지…주택 공급 재원 ‘이중고’",
-   "time": "2026-11-23 06:20",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "주택도시기금 수익률 마이너스\n청약통장 이탈로 여유자금 감소\n공공주택 공급 재원 확보 비상",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20117451",
-   "title": "강남 집값 6억 빠져도 전세는 최고가…강남권 매매·전세 ‘엇박자’ [집슐랭]",
-   "time": "2026-11-23 06:05",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "강남구",
-   "summary": "강남권 매매 하락·전셋값 상승\n대치동 학군지 중심 전세 강세\n재건축 이주로 공급 부족 심화",
-   "place": "강남구 대치동",
-   "latlng": [
-    37.493242,
-    127.056694
-   ],
-   "pin": "place",
-   "pin_name": "대치동",
    "loc_v": 2
   }
  ]

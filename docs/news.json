@@ -1,8 +1,138 @@
 {
- "updated": "2026-11-30 12:13",
+ "updated": "2026-12-01 07:07",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744038",
+   "title": "집값은 뛰는데 상가는 ‘임대 문의’…고덕 단지 상가의 역설",
+   "time": "2026-11-30 18:32",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "평택시",
+   "summary": "평택 고덕 삼성전자 인근 상가가 장기 공실난을 겪고 있음\n아파트값 상승에도 수년째 임차인을 구하지 못한 사례 다수\n대출이자 및 관리비 부담으로 상가 수분양자 시름 심화",
+   "place": "평택시 삼성전자 평택캠퍼스",
+   "latlng": [
+    37.038463,
+    127.056796
+   ],
+   "pin": "place",
+   "pin_name": "삼성전자 평택캠퍼스",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744039",
+   "title": "LH, 5년 간 수도권 공공주택 49만7천 가구 착공…물량·속도·품질↑",
+   "time": "2026-11-30 18:32",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "",
+   "summary": "LH가 2030년까지 수도권 공공주택 49만7천가구를 착공함\n매년 분당신도시 규모의 건설형 공공주택을 공급할 계획\n주택공급 확대와 침체된 건설경기 활성화를 목표로 추진",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744013",
+   "title": "[지방의원에게 듣는다] 장송회 경기도의원 “동북부 광역철도 ‘주민 체감’ 속도내겠다”",
+   "time": "2026-11-30 17:07",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "남양주시",
+   "summary": "장송회 도의원이 경기 동북부 광역철도 조기 추진을 강조함\n남양주 다산 및 왕숙 3기 신도시 교통망 확충 필요성 제기\n발표에 그치지 않고 개통까지 적극 대응하겠다는 입장을 밝힘",
+   "place": "남양주시 왕숙신도시",
+   "latlng": [
+    37.672771,
+    127.164192
+   ],
+   "pin": "place",
+   "pin_name": "남양주왕숙 공공주택지구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744010",
+   "title": "9천억 규모 민간개발 또 무산… 표류하는 동춘공원, 재정사업 전환되나",
+   "time": "2026-11-30 17:02",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천 연수구",
+   "summary": "인천 연수구 동춘공원 민간특례사업이 사업자 철회로 무산됨\n도시계획위의 보완 요구 등에 따라 9천억 민간개발 표류\n인천시는 공원 조성을 위한 재정사업 전환 등을 검토 중",
+   "place": "인천 연수구 동춘공원",
+   "latlng": [
+    37.408914,
+    126.669754
+   ],
+   "pin": "place",
+   "pin_name": "동춘근린공원",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744008",
+   "title": "인천 검단·계양에 첫 ‘국비 지원’ M버스 뚫린다...강남·양재 직결 노선 확정",
+   "time": "2026-11-30 16:46",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천 서구",
+   "summary": "인천 검단 및 계양에서 서울 강남권을 잇는 M버스 노선 확정\n국비 50% 지원을 받는 대광위 준공영제 대상 노선으로 지정됨\n검단 포레스트~강남역, 계양 명현초~양재꽃시장 노선 신설",
+   "place": "인천 서구 검단신도시",
+   "latlng": [
+    37.545,
+    126.676
+   ],
+   "pin": "region",
+   "pin_name": "인천 서구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744007",
+   "title": "인천시의회, ‘천원주택’ 중장기 재정 부담·형평성 지적…“공급 물량 조정 필요”",
+   "time": "2026-11-30 16:45",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "",
+   "summary": "인천시의회가 저출생 주거정책 천원주택의 재정 부담을 지적함\n기존 임대물량 감소 우려와 함께 공급 물량 조정 필요성 제기\n내년 예산안 심사에서 중장기적 형평성 및 사업 재검토 논의",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744001",
+   "title": "인천 남동구 구월3동 추가 편입부지 권리 산정기준일 확정",
+   "time": "2026-11-30 16:41",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "인천 남동구",
+   "summary": "인천 남동구 구월3동 A구역 추가 편입부지 권리산정기준일 확정\n구월동 1160번지 일대 재개발 입안예정 구역 3만여㎡ 추가\n분양권 자격 기준이 되는 권리산정일이 30일로 고시됨",
+   "place": "인천 남동구 구월동 1160",
+   "latlng": [
+    37.446951,
+    126.705271
+   ],
+   "pin": "place",
+   "pin_name": "송정아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743986",
+   "title": "박인서 인천항만공사 사장, 신항 1-2단계 개발 현장 점검",
+   "time": "2026-11-30 14:48",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천 연수구",
+   "summary": "인천항만공사가 인천신항 1-2단계 개발 현장을 점검함\n1조1천527억 원 규모로 컨테이너부두 상부 시설 공사 진행 중\n최대 3만TEU급 선박 접안이 가능한 자동화 터미널 조성 추진",
+   "place": "인천 연수구 인천신항",
+   "latlng": [
+    37.344118,
+    126.636173
+   ],
+   "pin": "place",
+   "pin_name": "인천신항",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363743930",
    "title": "부천 범박·옥길서 서울 양재역까지 한 번에…M6467번 12월 4일 개통",
@@ -278,74 +408,6 @@
    ],
    "pin": "place",
    "pin_name": "운정역 경의중앙선",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743371",
-   "title": "민간에 20억에 매각했던 광교 주차장 부지, 120억에 되사달라는 민원에 수원시 ‘당혹’",
-   "time": "2026-11-23 18:03",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "수원시",
-   "summary": "광교신도시 민간 매각 주차장 부지 재매입 민원 발생\n수원시, 광교2동 일대 공영주차장 건립 사업 수립 추진\n민간 주차장에 대한 재산권 침해 저촉 여부 관심",
-   "place": "수원시 광교2동",
-   "latlng": [
-    37.29222,
-    127.070125
-   ],
-   "pin": "place",
-   "pin_name": "광교2동",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743331",
-   "title": "시흥도시공사, 핵심 개발용지 첫 공급 성과 ‘바이오션시티 월곶’ 개발에 탄력",
-   "time": "2026-11-23 15:41",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "시흥시",
-   "summary": "시흥 월곶역세권 핵심 주상복합용지 A-1 낙찰자 선정\n3만3천845㎡ 규모로 약 1천150세대 주택 공급 예정\n도시개발사업 본격화 발판 마련 및 후속 계약 절차 진행",
-   "place": "시흥시 월곶역세권",
-   "latlng": [
-    37.39247,
-    126.743204
-   ],
-   "pin": "place",
-   "pin_name": "시흥 월곶역세권 도시개발구역",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743303",
-   "title": "[분양] 동탄 신고가 속 ‘아크메르 동탄’ 계약조건 완화",
-   "time": "2026-11-23 13:31",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "화성시",
-   "summary": "동탄 아파트 신고가 이어지는 가운데 아크메르 동탄 분양\n1차 계약금 1천만원 정액제 변경 등 초기 부담 완화\n선착순 동·호 지정 계약 진행으로 수요자 관심 집중",
-   "place": "화성시 아크메르 동탄",
-   "latlng": [
-    37.195981,
-    127.092191
-   ],
-   "pin": "place",
-   "pin_name": "아크메르동탄 견본주택",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743275",
-   "title": "고양시 일산 강촌 통합재건축, 환경평가 항목 공개",
-   "time": "2026-11-23 11:04",
-   "source": "중부일보",
-   "category": "재건축/재개발",
-   "region": "고양시",
-   "summary": "일산 강촌 3·5·7·8단지 통합재건축 전략환경평가 공고\n오는 12월 7일까지 주민 의견 수렴 절차 진행\n평가서 초안 작성 및 관계기관 협의 거쳐 정비계획 검토",
-   "place": "고양시 일산 강촌 3·5·7·8단지",
-   "latlng": [
-    37.65819,
-    126.83195
-   ],
-   "pin": "region",
-   "pin_name": "고양시",
    "loc_v": 2
   }
  ]
