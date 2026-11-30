@@ -1,8 +1,70 @@
 {
- "updated": "2026-11-30 02:29",
+ "updated": "2026-11-30 12:13",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743930",
+   "title": "부천 범박·옥길서 서울 양재역까지 한 번에…M6467번 12월 4일 개통",
+   "time": "2026-11-30 10:15",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "부천시",
+   "summary": "부천 범박·옥길동-서울 양재역 잇는 M6467번 개통\n평일 32회·주말 27회 운행하며 배차간격 30~40분\n출근시간대 좌석 예약제 병행하며 12월 4일 운행",
+   "place": "부천시 부천대학교 소사캠퍼스",
+   "latlng": [
+    37.46358,
+    126.803874
+   ],
+   "pin": "place",
+   "pin_name": "부천대학교 소사캠퍼스",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743913",
+   "title": "부동산·대출 규제에 금리 인상까지… '매물 3분의 1토막' 경기도 전세난 커지나",
+   "time": "2026-11-29 18:29",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "",
+   "summary": "경기지역 아파트 전세 매물 1년 전 대비 28% 감소\n대출 규제와 금리 인상으로 전세난 가중될 우려\n전문가들 지역별 전세 입주 일정 점검 및 공급 조정 조언",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743897",
+   "title": "5차 국가철도망 의견수렴 결과… '경기남부광역철도' 최다 언급",
+   "time": "2026-11-29 16:17",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "",
+   "summary": "5차 국가철도망 의견수렴 응답자 절반 이상 경기 도민\n경기남부광역철도와 위례과천선 의왕 연장 최다 언급\n철도투자 확대 응답 71% 달해 차기 계획 반영 주목",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743842",
+   "title": "행감 엿새 뒤 또 유찰…고양도시公, 빈 상가 해법은?",
+   "time": "2026-11-29 14:02",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "고양시 덕양구",
+   "summary": "고양도시공사 운영 시설 배다리사랑나눔터 등 임대 유찰\n토당어울림센터 3·4층 잇따른 유찰로 장기 공실 우려\n차기 공사 사장 후보 인사청문 앞두고 해결 과제 부상",
+   "place": "고양시 덕양구 토당어울림센터",
+   "latlng": [
+    37.6369,
+    126.8322
+   ],
+   "pin": "region",
+   "pin_name": "고양시 덕양구",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363743749",
    "title": "\"공공주택 입주자 모십니다\"…내년 경기도 4만4천가구 물량 공급",
