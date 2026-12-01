@@ -1,8 +1,93 @@
 {
- "updated": "2026-12-01 07:07",
+ "updated": "2026-12-01 19:33",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744063",
+   "title": "[기자메모] 김포 평화경제특구, 북부권 대도약의 출발점 되길",
+   "time": "2026-12-01 18:51",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "김포시",
+   "summary": "김포 북부권 평화경제특구 후보지 최종 선정.\n한강하구 미래 산업 육성 및 남북 경제협력 기반 마련.\n통일부 최종 지정을 위한 행정력 집중 예정.",
+   "place": "김포시",
+   "latlng": [
+    37.61303,
+    126.711135
+   ],
+   "pin": "place",
+   "pin_name": "김포장릉",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744152",
+   "title": "한난, 파주~평택 잇는 120㎞ 열에너지 하이웨이 완성",
+   "time": "2026-12-01 18:14",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "화성시",
+   "summary": "파주~평택 잇는 120km 광역 열수송망 구축 완료.\n동탄~평택 연계 열수송관 공사 마무리 및 운영 시작.\n수도권 남부 지역 안정적 열 공급 및 에너지 효율 향상.",
+   "place": "화성시 동탄신도시",
+   "latlng": [
+    37.203714,
+    127.06706
+   ],
+   "pin": "place",
+   "pin_name": "동탄1신도시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744148",
+   "title": "영종·검단교육지원청 신설되는데… ‘예산 공백’에 교육사업 가로막히나",
+   "time": "2026-12-01 18:02",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천시",
+   "summary": "내년 3월 영종·검단교육지원청 신설 추진.\n관할 지역 분리에 따른 교육행정 수요 대응.\n일부 교육사업 예산 반영 문제 등 과제 산적.",
+   "place": "인천시",
+   "latlng": [
+    37.456,
+    126.7052
+   ],
+   "pin": "region",
+   "pin_name": "인천시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744139",
+   "title": "정기국회 폐회 D-7…경기도 주요 숙원법안 해 넘기나",
+   "time": "2026-12-01 17:24",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "수원시",
+   "summary": "수원 군공항 이전 등 경기지역 숙원법안 계류.\n1기 신도시 재정비 등 주요 법안 연내 처리 불투명.\n정기국회 종료 앞두고 입법 지연 우려 확산.",
+   "place": "수원시",
+   "latlng": [
+    37.286957,
+    127.011796
+   ],
+   "pin": "place",
+   "pin_name": "수원화성",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744107",
+   "title": "LH-인천도시공사, 인천계양 신도시 광역교통대책 적기 추진 ‘맞손’",
+   "time": "2026-12-01 15:23",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천시",
+   "summary": "인천계양 신도시 광역교통대책 추진 협력.\nLH와 iH, 입주 시기 맞춘 교통망 구축 논의.\n12월 말 입주 본격화 전 교통망 구축 총력.",
+   "place": "인천시 계양구",
+   "latlng": [
+    37.553161,
+    126.714559
+   ],
+   "pin": "place",
+   "pin_name": "계양산",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363744038",
    "title": "집값은 뛰는데 상가는 ‘임대 문의’…고덕 단지 상가의 역설",
