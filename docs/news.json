@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 20:03",
+ "updated": "2026-12-04 06:26",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
@@ -496,34 +496,6 @@
    ],
    "pin": "region",
    "pin_name": "고양시 덕양구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743749",
-   "title": "\"공공주택 입주자 모십니다\"…내년 경기도 4만4천가구 물량 공급",
-   "time": "2026-11-26 19:52",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "",
-   "summary": "내년 경기도 공공주택 4만4천 가구 입주자 모집\n공공분양 2만7천 가구·공공임대 1만7천 가구 공급\n수도권 모집 물량 79% 경기도 집중 및 신규 택지 지정",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743742",
-   "title": "대출 규제에 기준금리 3.25% 인상까지… 내 집 마련 더 멀어지나",
-   "time": "2026-11-26 18:53",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "",
-   "summary": "대출 규제와 기준금리 인상으로 매수 심리 위축 우려\n금융비용 상승으로 내 집 마련 및 전월세난 심화 우려\n대출 문턱 높아져 실수요자 주택 매입 부담 가중",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
    "loc_v": 2
   }
  ]
