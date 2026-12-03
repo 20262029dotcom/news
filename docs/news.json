@@ -1,8 +1,226 @@
 {
- "updated": "2026-12-03 02:18",
+ "updated": "2026-12-03 20:03",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744404",
+   "title": "[사설] 결국 실거주 중심 세제로 개편된 종합부동산세",
+   "time": "2026-12-03 19:00",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "",
+   "summary": "1세대 1주택자 종부세 실거주 차등 적용\n실거주자 공제액 12억에서 14억으로 상향\n장기보유특별공제 거주소득공제로 개편",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744442",
+   "title": "LH 경기북부, 구리갈매역세권 단독주택 등 125필지 공급",
+   "time": "2026-12-03 18:35",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "구리시",
+   "summary": "구리갈매역세권 단독주택용지 112필지 공급\n주거전용 및 점포겸용 용지 총 125필지\n갈매역 인근 위치해 실수요자 관심 집중",
+   "place": "구리시 구리갈매역세권",
+   "latlng": [
+    37.639584,
+    127.115187
+   ],
+   "pin": "place",
+   "pin_name": "구리갈매역세권 공공주택지구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744440",
+   "title": "800만 명의 일상에 스며들다…스타필드 빌리지 운정의 ‘첫돌’",
+   "time": "2026-12-03 18:33",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "파주시",
+   "summary": "스타필드 빌리지 운정 개장 1주년 기록\n누적 방문객 800만 명 돌파하며 지역 명소\n쇼핑·문화·근린생활시설 결합한 플랫폼",
+   "place": "파주시 스타필드 빌리지 운정",
+   "latlng": [
+    37.727926,
+    126.764707
+   ],
+   "pin": "place",
+   "pin_name": "스타필드 빌리지 운정",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744393",
+   "title": "인천 검단구, 금연아파트 51곳 안내 현판 정비…보건소 명칭 변경",
+   "time": "2026-12-03 15:50",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "인천 서구",
+   "summary": "인천 검단구 금연아파트 51곳 현판 정비\n행정체제 개편에 따른 보건소 명칭 변경\n공동주택 내 공용공간 금연구역 관리 강화",
+   "place": "인천 서구 검단구",
+   "latlng": [
+    37.563001,
+    126.606566
+   ],
+   "pin": "place",
+   "pin_name": "검단구지방재정의숲",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744386",
+   "title": "김은혜, KTX 오리역 신설·GTX-F 정자역 유치…핵심 공약 결실 눈앞",
+   "time": "2026-12-03 15:44",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "성남시",
+   "summary": "KTX 오리역 신설 및 GTX-F 정자역 유치\n제5차 국가철도망 구축계획안에 신규 반영\n수서~평택 복복선화로 추진 기반 마련",
+   "place": "성남시 분당구 오리역",
+   "latlng": [
+    37.339831,
+    127.108949
+   ],
+   "pin": "place",
+   "pin_name": "오리역 수인분당선",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744361",
+   "title": "부천 전통시장·골목상권 35곳 ‘통큰 세일’…최대 20% 환급",
+   "time": "2026-12-03 13:33",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "부천시",
+   "summary": "부천 전통시장·골목상권 35곳 할인행사\n4일부터 10일까지 경기 살리기 통큰 세일\n부천페이 결제 시 최대 20% 환급 혜택",
+   "place": "부천시",
+   "latlng": [
+    37.499938,
+    126.744135
+   ],
+   "pin": "place",
+   "pin_name": "웅진플레이도시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744356",
+   "title": "양주경찰서, 겨울철 폭설·도로결빙 대비 취약구간 집중 점검",
+   "time": "2026-12-03 13:03",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "양주시",
+   "summary": "겨울철 폭설·도로결빙 대비 안전점검 실시\n서재말교차로 등 취약구간 시설물 확인\n관계기관 비상연락체계 구축 및 대응 강화",
+   "place": "양주시 서재말교차로",
+   "latlng": [
+    37.838607,
+    127.079769
+   ],
+   "pin": "place",
+   "pin_name": "서재말교차로",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744322",
+   "title": "[분양] 동일토건, ‘용인반도체클러스터 동일하이빌 파크밸리 2단지’ 12월 4일 견본주택 오픈",
+   "time": "2026-12-03 09:08",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "용인시",
+   "summary": "용인반도체클러스터 동일하이빌 2단지 분양\n분양가상한제 적용으로 합리적 가격 책정\n비규제지역으로 전국 청약 가능 단지",
+   "place": "용인시 처인구 원삼면",
+   "latlng": [
+    37.166611,
+    127.313205
+   ],
+   "pin": "place",
+   "pin_name": "원삼면",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744278",
+   "title": "입주기관은 옮기고 부지 매입은 지연…제물포구 송림플라자 정비사업 ‘안갯속’",
+   "time": "2026-12-02 16:59",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "인천 중구",
+   "summary": "제물포구 송림플라자 정비사업 지연\n부지 매입 협상 장기화로 추진 불투명\n주민 다목적 공간 조성 계획 차질 우려",
+   "place": "인천 중구 송림플라자",
+   "latlng": [
+    37.47354,
+    126.62141
+   ],
+   "pin": "region",
+   "pin_name": "인천 중구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744263",
+   "title": "인천시 건의 GTX-D Y자·E 노선, 제5차 국가철도망계획 반영",
+   "time": "2026-12-02 16:32",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천",
+   "summary": "GTX-D Y자 노선 및 E 노선 철도망 반영\n제5차 국가철도망 구축계획 총사업비 증액\n인천 서북부와 수도권 연결성 대폭 개선",
+   "place": "인천",
+   "latlng": [
+    37.456591,
+    126.760605
+   ],
+   "pin": "place",
+   "pin_name": "인천대공원",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744239",
+   "title": "고양시, 출퇴근 30분 단축…도로·신호·버스노선 손본다",
+   "time": "2026-12-02 15:31",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "고양시",
+   "summary": "고양시 출퇴근 시간 30분 단축 추진\nAI 교통신호 도입 및 버스노선 개편\n대규모 건설 대신 효율적 도로 활용",
+   "place": "고양시",
+   "latlng": [
+    37.596101,
+    126.82871
+   ],
+   "pin": "place",
+   "pin_name": "행주산성",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744219",
+   "title": "최종성 성남시의원 “성호시장 개발 12년째 표류…시가 적극 중재 나서야”",
+   "time": "2026-12-02 14:13",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "성남시",
+   "summary": "성남 성호시장 도시개발사업 12년째 표류\n상인 반발로 사업 정상화 난항 지속\n시의회, 시의 적극적인 중재 역할 촉구",
+   "place": "성남시 성호시장",
+   "latlng": [
+    37.438053,
+    127.143132
+   ],
+   "pin": "place",
+   "pin_name": "성호 임시시장",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744210",
+   "title": "[단독] 국방부 매입한 포천 주택·상가 20여채, 2년여째 방치 흉물화",
+   "time": "2026-12-02 13:51",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "포천시",
+   "summary": "국방부 매입 포천 승진훈련장 주변 방치\n주택·상가 20여 채 2년째 흉물로 전락\n보상 절차 지연으로 후속 조치 미비",
+   "place": "포천시 이동면",
+   "latlng": [
+    38.03067,
+    127.367579
+   ],
+   "pin": "place",
+   "pin_name": "이동면",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363744063",
    "title": "[기자메모] 김포 평화경제특구, 북부권 대도약의 출발점 되길",
