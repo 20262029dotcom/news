@@ -1,8 +1,296 @@
 {
- "updated": "2026-12-04 06:30",
+ "updated": "2026-12-04 20:03",
  "region": "서울",
  "source": "서울경제 · 한국경제",
  "items": [
+  {
+   "url": "https://www.sedaily.com/article/20123055",
+   "title": "서울 지하철 2호선 신정지선, 김포까지 연장된다",
+   "time": "2026-12-04 18:49",
+   "source": "서울경제",
+   "category": "도로확장",
+   "region": "양천구",
+   "summary": "제5차 국가철도망 구축계획 반영\n지하철 2호선 신정지선 김포 연장\n김포-서울 강남 출퇴근 편의 개선",
+   "place": "강서구 까치산역",
+   "latlng": [
+    37.532231,
+    126.846444
+   ],
+   "pin": "place",
+   "pin_name": "까치산역 5호선",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120405411",
+   "title": "\"강남까지 18분이면 간다고?\"…103조에 확 바뀌는 교통지도",
+   "time": "2026-12-04 17:56",
+   "source": "한국경제",
+   "category": "도로확장",
+   "region": "",
+   "summary": "제5차 국가철도망에 103조원 투입\n수도권 지하철 2·6·8호선 연장\n3기 신도시 잇는 GTX에 21조 배정",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120406341",
+   "title": "수도권 지하철 2·6·8호선 연장",
+   "time": "2026-12-04 17:54",
+   "source": "한국경제",
+   "category": "도로확장",
+   "region": "",
+   "summary": "수도권 지하철 2·6·8호선 연장 추진\n5차 국가철도망에 총 103조원 투입\n3기 신도시 연결 GTX 21조 반영",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20123008",
+   "title": "이월사업만 132조…국가철도망 사업 실행력 의문",
+   "time": "2026-12-04 17:51",
+   "source": "서울경제",
+   "category": "도로확장",
+   "region": "",
+   "summary": "국가철도망 총 투자 236조원 확정\n신규 사업 103.6조원 역대 최대\n기존 계획 지연으로 132조원 이월",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120404931",
+   "title": "반포삼호가든5차·오류동 현대연립 재건축 '속도'",
+   "time": "2026-12-04 17:21",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "서초구",
+   "summary": "반포 삼호가든5차 통합심의 통과\n오류동 현대연립 층수 완화 정상화\n방배동 내방역세권 256가구 개발",
+   "place": "서초구 반포 삼호가든5차",
+   "latlng": [
+    37.503945,
+    127.011486
+   ],
+   "pin": "place",
+   "pin_name": "삼호가든맨션5차아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120404901",
+   "title": "'디에이치 반포124' 분양가 9768만원",
+   "time": "2026-12-04 17:20",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "서초구",
+   "summary": "디에이치 반포124 분양가 확정\n3.3㎡당 9768만원 상한제 역대 최고\n총 1801가구 대상 연내 청약 진행",
+   "place": "서초구 반포주공1단지",
+   "latlng": [
+    37.501652,
+    126.989856
+   ],
+   "pin": "place",
+   "pin_name": "디에이치반포124반포국제공인중개사사무소",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120404951",
+   "title": "성수동에 11층 IT 업무시설…게임 등 정보통신 업종 거점",
+   "time": "2026-12-04 17:20",
+   "source": "한국경제",
+   "category": "상권개발",
+   "region": "성동구",
+   "summary": "성동구 성수동에 11층 IT시설 구축\n게임 및 정보통신 업종 거점 조성\n지역 내 업무 중심지 개발 가속",
+   "place": "성동구 성수동",
+   "latlng": [
+    37.541725,
+    127.043351
+   ],
+   "pin": "place",
+   "pin_name": "성수동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120404961",
+   "title": "\"소득명세서 뽑아오세요\"…강남 아파트 사려다 벌어진 일",
+   "time": "2026-12-04 17:19",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "강남구",
+   "summary": "대출규제 장기화로 집주인 대출 확산\n강남·서초·송파 주요 아파트 중심\n매수 거래 조건 까다로워진 시장",
+   "place": "",
+   "latlng": [
+    37.5177,
+    127.0473
+   ],
+   "pin": "region",
+   "pin_name": "강남구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120404971",
+   "title": "'호반써밋 에디션 위례' 576실 분양",
+   "time": "2026-12-04 17:19",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "송파구",
+   "summary": "호반써밋 에디션 위례 576실 분양\n프리미엄 브랜드 에디션 첫 적용\n위례신도시 내 신규 공급 본격화",
+   "place": "송파구 호반써밋 에디션 위례",
+   "latlng": [
+    37.5145,
+    127.1058
+   ],
+   "pin": "region",
+   "pin_name": "송파구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20122968",
+   "title": "‘디에이치 반포124’ 분양가 평당 9768만 원 확정…상한제 역대 최고",
+   "time": "2026-12-04 17:18",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "서초구",
+   "summary": "디에이치 반포124 분양가 확정\n평당 9768만원으로 상한제 최고가\n지연되던 연내 일반분양 속도",
+   "place": "서초구 반포주공1단지",
+   "latlng": [
+    37.501652,
+    126.989856
+   ],
+   "pin": "place",
+   "pin_name": "디에이치반포124반포국제공인중개사사무소",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612040389i",
+   "title": "디에이치 반포124 연내 분양한다…3.3㎡당 9768만원",
+   "time": "2026-12-04 16:52",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "서초구",
+   "summary": "디에이치 반포124 연내 분양 진행\n3.3㎡당 분양가 9768만원 확정\n분양가상한제 적용 단지 중 최고",
+   "place": "서초구 반포주공1단지",
+   "latlng": [
+    37.501652,
+    126.989856
+   ],
+   "pin": "place",
+   "pin_name": "디에이치반포124반포국제공인중개사사무소",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20122772",
+   "title": "부천~강남 55분에서 18분으로…5차 국가철도망 밑그림 나왔다",
+   "time": "2026-12-04 11:21",
+   "source": "서울경제",
+   "category": "도로확장",
+   "region": "",
+   "summary": "5차 국가철도망 신규 75개 확정\nGTX D·E·F 포함 103.6조 투입\n부천-강남 이동시간 18분 단축",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612049067H",
+   "title": "7만원이 75만원 됐다…1년 만에 10배 뛴 종부세 고지서 '발칵'",
+   "time": "2026-12-04 10:29",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "올해 종부세 고지 대상 72만명\n전년 대비 대상 34% 및 세액 증가\n보유세 부담 확대로 반발 증가",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20122727",
+   "title": "역대 최장 95주 만에 꺾인 서울 집값…전월세는 불장",
+   "time": "2026-12-04 10:25",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 아파트값 95주 만에 하락\n금리 인상과 세제 개편 여파\n매매 하락 속 전월세 시장은 과열",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612049020i",
+   "title": "반포 삼호가든5차 통합심의 통과…168가구서 316가구로",
+   "time": "2026-12-04 10:00",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "서초구",
+   "summary": "반포 삼호가든5차 통합심의 통과\n기존 168가구에서 316가구로\n서초구 정비사업 추진 탄력",
+   "place": "서초구 반포 삼호가든5차",
+   "latlng": [
+    37.503945,
+    127.011486
+   ],
+   "pin": "place",
+   "pin_name": "삼호가든맨션5차아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612049047i",
+   "title": "오류동 현대연립, 층수 제한 완화로 재건축 정상화…25층·529가구로 재건축",
+   "time": "2026-12-04 10:00",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "구로구",
+   "summary": "오류동 현대연립 층수 제한 완화\n최고 25층·529가구로 재건축\n정비사업 사업성 개선으로 정상화",
+   "place": "구로구 오류동 현대연립",
+   "latlng": [
+    37.489787,
+    126.837377
+   ],
+   "pin": "place",
+   "pin_name": "현대빌라",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612048999i",
+   "title": "방배동 내방역 역세권 개발 속도…256가구·업무시설 조성",
+   "time": "2026-12-04 10:00",
+   "source": "한국경제",
+   "category": "토지/개발",
+   "region": "서초구",
+   "summary": "방배동 내방역 역세권 개발 가속\n주택 256가구 및 업무시설 조성\n역세권 정비 및 주거 공급 확대",
+   "place": "서초구 내방역",
+   "latlng": [
+    37.487659,
+    126.9936
+   ],
+   "pin": "place",
+   "pin_name": "내방역 7호선",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120489056",
+   "title": "'남부터미널역 도보 1분 소형 신축'…서초 롯데캐슬 아트팰리스 분양 돌입",
+   "time": "2026-12-04 09:11",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "서초구",
+   "summary": "서초 롯데캐슬 아트팰리스 분양\n남부터미널역 도보 1분 입지\n소형 신축 단지 분양 돌입",
+   "place": "서초구 서초 롯데캐슬 아트팰리스",
+   "latlng": [
+    37.482344,
+    127.016626
+   ],
+   "pin": "place",
+   "pin_name": "서초롯데캐슬아트팰리스아파트 (2027년02월예정)",
+   "loc_v": 2
+  },
   {
    "url": "https://www.sedaily.com/article/20122569",
    "title": "서울 아파트값 역대 최장 상승세 끝…강남서 한강벨트까지 번진 집값 조정[집슐랭]",
