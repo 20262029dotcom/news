@@ -1,8 +1,25 @@
 {
- "updated": "2026-12-05 12:25",
+ "updated": "2026-12-06 02:49",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744521",
+   "title": "여주 흥천농협 로컬푸드 복합문화센터 준공…농산물 판로 확대·지역경제 활성화 기대",
+   "time": "2026-12-05 13:06",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "여주시",
+   "summary": "흥천농협 로컬푸드 복합문화센터 4일 준공\n총 37억 원 투입 3층 연면적 1천257㎡ 규모\n미니마켓·로컬푸드·카페 및 교육장 등 조성",
+   "place": "여주시 흥천농협 로컬푸드 복합문화센터",
+   "latlng": [
+    37.348459,
+    127.495246
+   ],
+   "pin": "place",
+   "pin_name": "흥천농협 로컬푸드복합문화센터(2026년 예정)",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363744500",
    "title": "인천발 KTX 공항 연장, 국가철도망 계획안 반영…김찬진 제물포구청장 환영",

@@ -1,8 +1,22 @@
 {
- "updated": "2026-12-05 12:26",
+ "updated": "2026-12-06 02:50",
  "region": "서울",
- "source": "한국경제 · 서울경제",
+ "source": "서울경제 · 한국경제",
  "items": [
+  {
+   "url": "https://www.sedaily.com/article/20123143",
+   "title": "‘제5차 국가철도망’ 계획 공개…신규 철도 75개 확충",
+   "time": "2026-12-05 16:11",
+   "source": "서울경제",
+   "category": "도로확장",
+   "region": "",
+   "summary": "제5차 국가철도망 계획으로 신규 철도 75개 확충\n2호선 신정지선 김포 연장 및 GTX-D·E·F 추진\n김포~강동 35분, 부천~강남 18분으로 단축",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
   {
    "url": "https://www.hankyung.com/article/2026120377776",
    "title": "\"내 생애 재건축 될까 했는데\"…집주인들 표정부터 바뀐 동네 [이슬기의 새집다오]",
@@ -2417,37 +2431,6 @@
    "category": "시장동향",
    "region": "",
    "summary": "상위 50개 고가 아파트값 최대폭 하락.\n대출 규제와 보유세 부담 증가 영향.\n금리 인상으로 인한 급매물 증가.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026112738476",
-   "title": "\"새 아파트 받고 4억 받는다고?\"…집주인들 조용히 웃는 동네 [이슬기의 새집다오]",
-   "time": "2026-11-28 10:30",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "양천구",
-   "summary": "양천구 목동 재건축 동일 평형 이동 시 환급금 기대\n용적률 100% 초반으로 분양가 급등에 사업성 확보\n재건축 초과이익 환수제 부담금이 마지막 변수로 작용",
-   "place": "양천구 목동",
-   "latlng": [
-    37.530436,
-    126.870989
-   ],
-   "pin": "place",
-   "pin_name": "목동",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20120089",
-   "title": "매입확약 전면 확대해 민간 공급 살린다…LH가 미분양 위험 부담[집슐랭]",
-   "time": "2026-11-28 06:34",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "정부, 미분양 매입확약 제도를 민간택지까지 확대\n수도권 인허가 후 미착공 3만 8천가구 위험 경감\n민간 주택 공급 촉진 및 사업 재개 유도 구상",
    "place": "",
    "latlng": null,
    "pin": "region",
