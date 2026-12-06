@@ -1,8 +1,195 @@
 {
- "updated": "2026-12-06 12:02",
+ "updated": "2026-12-07 02:43",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744613",
+   "title": "LH 경기북부, 의정부법조타운 898가구 첫 공공분양 공급",
+   "time": "2026-12-06 16:59",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "의정부시",
+   "summary": "의정부법조타운 S-1·S-3블록 공공분양 898가구 모집공고\n분양가상한제 적용으로 무주택 실수요자 관심 집결\n51만㎡ 부지에 주택·법조·행정·상업 복합단지 조성",
+   "place": "의정부시 의정부법조타운",
+   "latlng": [
+    37.72529,
+    127.096516
+   ],
+   "pin": "place",
+   "pin_name": "의정부법조타운 공공주택지구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744596",
+   "title": "국비 풀 커진 M버스 준공영제...인천시, 진짜 승부는 ‘내년 노선 선정’",
+   "time": "2026-12-06 15:54",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천시",
+   "summary": "계양·검단 신설 M버스 2개 노선 국비 18억9천만 원 반영\n인천시의 기존 운행 노선 준공영제 편입 추진에 청신호\n실제 국비 지원 확정은 내년 노선 선정 결과가 관건",
+   "place": "인천 서구 검단신도시",
+   "latlng": [
+    37.456,
+    126.7052
+   ],
+   "pin": "region",
+   "pin_name": "인천시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744592",
+   "title": "국가철도망 계획에 인천 사업 5개 모두 반영… 2개 노선 ‘경제성 확보’ 과제",
+   "time": "2026-12-06 15:52",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천시",
+   "summary": "GTX-D·E 및 KTX 인천공항 연장 3개 노선 신규 반영\n대장홍대선 청라연장·인천신항선은 추가검토사업 분류\n추가검토 노선은 민간투자사업 전환 등 우회 추진 검토",
+   "place": "인천 서구 청라국제도시",
+   "latlng": [
+    37.456,
+    126.7052
+   ],
+   "pin": "region",
+   "pin_name": "인천시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744582",
+   "title": "김정중 안양시의원, ‘수암천 정비사업’ 공기 연장·사업비 증가 철저 관리 촉구",
+   "time": "2026-12-06 15:28",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "안양시 만안구",
+   "summary": "수암천 하천정비 및 주차장·공원 조성 사업추진 점검\n1천10억 원 규모 사업의 공기 연장과 재정 부담 지적\n건천화 방지 및 유수량 확보 등 철저한 사업관리 촉구",
+   "place": "안양시 만안구 수암천",
+   "latlng": [
+    37.37206,
+    126.904868
+   ],
+   "pin": "place",
+   "pin_name": "수암천",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744581",
+   "title": "군포시 제안 신분당선 광교~반월 연장, 국가철도망 계획안 ‘추가 검토’",
+   "time": "2026-12-06 15:27",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "군포시",
+   "summary": "신분당선 광교~반월 연장안 제5차 국가철도망 추가검토 반영\n광교역서 이목지구·의왕역·3기신도시 지나 반월역 연결\n3기 신도시 광역교통 수요 대응 및 철도망 구축 추진",
+   "place": "군포시 반월역",
+   "latlng": [
+    37.36152,
+    126.9349
+   ],
+   "pin": "region",
+   "pin_name": "군포시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744580",
+   "title": "과천청사에서 의왕역까지…위례~과천선 연장, 국가철도망 계획안에 반영",
+   "time": "2026-12-06 15:27",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "의왕시",
+   "summary": "위례~과천선 의왕 연장안 제5차 국가철도망 신규사업 반영\n과천청사역서 과천지식정보타운·백운밸리 지나 의왕역 연장\n남북 생활권 연결 및 3기 신도시 교통 수요 분산 기대",
+   "place": "의왕시 백운밸리",
+   "latlng": [
+    37.34491,
+    126.96899
+   ],
+   "pin": "region",
+   "pin_name": "의왕시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744579",
+   "title": "안성 지나는 3개 철도 노선, 제5차 국가철도망 계획안에 포함",
+   "time": "2026-12-06 15:26",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "안성시",
+   "summary": "수도권내륙선·평택부발선·경강선 연장 안성 3개 노선 반영\n제5차 국가철도망 계획안에 기존 4차 반영 노선 재포함\n동탄~청주공항 광역철도 포함 안성 철도 구축 추진",
+   "place": "",
+   "latlng": [
+    37.00777,
+    127.27997
+   ],
+   "pin": "region",
+   "pin_name": "안성시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744576",
+   "title": "강득구 의원, ‘만안 주민과 함께하는 재개발·재건축 정책 설명회’ 개최",
+   "time": "2026-12-06 15:11",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "안양시 만안구",
+   "summary": "안양 만안구 주민 대상 재개발·재건축 정책 설명회 개최\n정비사업 정책 방향과 현장 공공지원 제도 등 공유\n조합 운영 투명성 확보 및 단계별 절차 집중 안내",
+   "place": "안양시 만안구 만안구청",
+   "latlng": [
+    37.386704,
+    126.93251
+   ],
+   "pin": "place",
+   "pin_name": "만안구청",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744573",
+   "title": "김원기 의정부시장 “8호선 연장·GTX-F 국가계획반영은 북부 균형발전과 도시 자족 기능 강화”",
+   "time": "2026-12-06 15:07",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "의정부시",
+   "summary": "지하철 8호선 의정부 연장 및 GTX-F 국가철도망 반영\n경기 북부 균형발전 및 의정부 도시 자족 기능 강화 기대\n시민 숙원 철도사업 확정으로 교통 인프라 확충 계기 마련",
+   "place": "",
+   "latlng": [
+    37.73807,
+    127.03397
+   ],
+   "pin": "region",
+   "pin_name": "의정부시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744569",
+   "title": "GTX-D·E·F에 서울 2호선까지…김포·부천 광역철도망 확충 탄력",
+   "time": "2026-12-06 14:22",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "김포시",
+   "summary": "GTX-D 및 서울 2호선 신정지선 김포 연장 신규 반영\n제5차 국가철도망 계획안에 김포·부천 광역철도망 포함\n김포 서울 접근성 개선 및 부천 3기 신도시 교통망 확충",
+   "place": "",
+   "latlng": [
+    37.61557,
+    126.71578
+   ],
+   "pin": "region",
+   "pin_name": "김포시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744541",
+   "title": "하루 55만t 물 내주고 혜택은 전무…여주시민 ‘용수공급 강력 반발’",
+   "time": "2026-12-06 13:10",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "여주시",
+   "summary": "용인반도체클러스터 공업용수 여주 남한강 공급에 강력 반발\n지역 상생대책 없는 공업용수 관로 매설 거부 집단행동\n수십년 규제 희생에 상응하는 합당한 상생안 마련 촉구",
+   "place": "여주시 남한강",
+   "latlng": [
+    37.301326,
+    127.650789
+   ],
+   "pin": "place",
+   "pin_name": "일성남한강콘도&리조트",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363744521",
    "title": "여주 흥천농협 로컬푸드 복합문화센터 준공…농산물 판로 확대·지역경제 활성화 기대",
@@ -587,51 +774,6 @@
    ],
    "pin": "place",
    "pin_name": "부천대학교 소사캠퍼스",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743913",
-   "title": "부동산·대출 규제에 금리 인상까지… '매물 3분의 1토막' 경기도 전세난 커지나",
-   "time": "2026-11-29 18:29",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "",
-   "summary": "경기지역 아파트 전세 매물 1년 전 대비 28% 감소\n대출 규제와 금리 인상으로 전세난 가중될 우려\n전문가들 지역별 전세 입주 일정 점검 및 공급 조정 조언",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743897",
-   "title": "5차 국가철도망 의견수렴 결과… '경기남부광역철도' 최다 언급",
-   "time": "2026-11-29 16:17",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "",
-   "summary": "5차 국가철도망 의견수렴 응답자 절반 이상 경기 도민\n경기남부광역철도와 위례과천선 의왕 연장 최다 언급\n철도투자 확대 응답 71% 달해 차기 계획 반영 주목",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743842",
-   "title": "행감 엿새 뒤 또 유찰…고양도시公, 빈 상가 해법은?",
-   "time": "2026-11-29 14:02",
-   "source": "중부일보",
-   "category": "상권개발",
-   "region": "고양시 덕양구",
-   "summary": "고양도시공사 운영 시설 배다리사랑나눔터 등 임대 유찰\n토당어울림센터 3·4층 잇따른 유찰로 장기 공실 우려\n차기 공사 사장 후보 인사청문 앞두고 해결 과제 부상",
-   "place": "고양시 덕양구 토당어울림센터",
-   "latlng": [
-    37.6369,
-    126.8322
-   ],
-   "pin": "region",
-   "pin_name": "고양시 덕양구",
    "loc_v": 2
   }
  ]
