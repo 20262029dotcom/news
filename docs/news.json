@@ -1,8 +1,175 @@
 {
- "updated": "2026-12-07 12:05",
+ "updated": "2026-12-08 07:37",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744718",
+   "title": "추미애표 ‘경기국제공항’ 국가계획안 첫 명시…후보지마다 엇갈린 민심",
+   "time": "2026-12-07 18:07",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "",
+   "summary": "경기국제공항이 국토부 공항개발 종합계획안에 명시됨\n수도권 항공수요 및 주민 수용성 등을 종합 검토 예정\n사업 타당성 입증과 후보지 주민 반발 등 과제 남아",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744712",
+   "title": "LH, 의정부 우정지구 준주거·근생 12필지 공급",
+   "time": "2026-12-07 18:00",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "의정부시",
+   "summary": "LH가 의정부우정지구 준주거·근생 용지 12필지 공급\n지하철 1호선 녹양역 인근으로 약 4천 가구 조성 예정\n경쟁입찰 방식으로 준주거 6필지·근생 6필지 매각",
+   "place": "의정부시 의정부우정 공공주택지구",
+   "latlng": [
+    37.765401,
+    127.039366
+   ],
+   "pin": "place",
+   "pin_name": "의정부우정 공공주택지구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744710",
+   "title": "[우리동네 부동산] 지하철역 코앞인데 공실에 허우적… 초역세권 상가의 역설",
+   "time": "2026-12-07 17:59",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "수원시 팔달구",
+   "summary": "수원시청역 초역세권 상가가 장기간 공실에 시달림\n팔달구 인계동 파비오더씨타 등 임차인 확보 난항\n과잉 공급과 높은 고정비 등으로 상가 수요 위축",
+   "place": "수원시 팔달구 파비오더씨타",
+   "latlng": [
+    37.260954,
+    127.032234
+   ],
+   "pin": "place",
+   "pin_name": "파비오더씨타",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744709",
+   "title": "일산테크노밸리 산업용지 분양률 1%…‘고양 AI 복합센터’ 대안 부상",
+   "time": "2026-12-07 17:58",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "고양시 일산서구",
+   "summary": "일산테크노밸리 산업시설용지 분양률이 1%에 머뭄\n고양도시관리공사 부채비율 상승 전망에 대안 모색\n앵커기업 유치 위해 고양 AI 복합센터 조성이 제시됨",
+   "place": "고양시 일산테크노밸리",
+   "latlng": [
+    37.648933,
+    126.902436
+   ],
+   "pin": "place",
+   "pin_name": "삼송테크노밸리",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744692",
+   "title": "리모델링 갈등 휘말린 용인 수지 한 아파트… 교회 공유지분 ‘쟁점’",
+   "time": "2026-12-07 16:47",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "용인시 수지구",
+   "summary": "용인 수지구 아파트 리모델링 추진 중 교회와 갈등\n교회 토지 공유지분이 용적률 산정에 포함돼 반발\n교회 측 재산권 침해 주장하며 민원 제기 및 구제 요청",
+   "place": "",
+   "latlng": [
+    37.32229,
+    127.09721
+   ],
+   "pin": "region",
+   "pin_name": "용인시 수지구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744689",
+   "title": "제5차 광역교통시행계획 8일 공청회...인천 운연~신천 도로 ‘기대’",
+   "time": "2026-12-07 16:35",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천 남동구",
+   "summary": "제5차 광역교통시행계획 공청회서 도로 반영 관심\n인천 운연~시흥 신천 광역도로는 반영 가능성 커짐\n제2영흥대교는 사업비 증가 및 협의 난항으로 불투명",
+   "place": "인천 남동구 운연동",
+   "latlng": [
+    37.438126,
+    126.763422
+   ],
+   "pin": "place",
+   "pin_name": "운연동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744688",
+   "title": "경인선 지하화·GTX-D·E 발판 마련… ‘재원 조달·예타 통과’ 산 넘어 산",
+   "time": "2026-12-07 16:22",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천 중구",
+   "summary": "경인선 지하화와 GTX-D·E 노선이 국가계획에 반영됨\n인천역~온수역 22.7㎞ 구간 철도지하화 선도사업 대상\n수조 원대 사업비 조달과 예타 통과 등 과제 산적",
+   "place": "인천 중구 인천역",
+   "latlng": [
+    37.47354,
+    126.62141
+   ],
+   "pin": "region",
+   "pin_name": "인천 중구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744652",
+   "title": "의왕 아파트·학교 옆에 군부대, 주민불편 가중… 이전 협의만 3년째",
+   "time": "2026-12-07 14:07",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "의왕시",
+   "summary": "의왕 내손동 모락산 일대 군부대 이전 협의 지연\n예비군훈련장 등 26만㎡ 부지 재배치 논의 3년째\n주거지·학교 인근 위치로 주민 불만 및 민원 지속",
+   "place": "의왕시 모락산",
+   "latlng": [
+    37.370514,
+    126.978661
+   ],
+   "pin": "place",
+   "pin_name": "모락산",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744650",
+   "title": "한국교통연구원 “인천공항 제5활주로·제3여객터미널 확장 검토 필요”",
+   "time": "2026-12-07 14:00",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천 중구",
+   "summary": "인천공항 제5활주로·제3여객터미널 확장 검토 제안\n한국교통연구원이 5단계 시설 확장 필요성 제시\n항공수요 및 관제 여건 고려해 사업 시기 검토 추진",
+   "place": "인천 중구 인천국제공항",
+   "latlng": [
+    37.47354,
+    126.62141
+   ],
+   "pin": "region",
+   "pin_name": "인천 중구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744644",
+   "title": "[인터뷰] 백영현 포천시장 “옛6군단 내 시유지 일부 부지 교환, 포천시(안)으로 해야”",
+   "time": "2026-12-07 13:52",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "포천시",
+   "summary": "옛 6군단 부지 내 시유지 부지 교환 협의 지연\n포천시의회 원형 반환 주장에 백영현 시장 반대\n국도 43호선 연결 부지 교환 등 현실적 방안 제시",
+   "place": "포천시 6군단",
+   "latlng": [
+    37.89483,
+    127.20073
+   ],
+   "pin": "region",
+   "pin_name": "포천시",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363744613",
    "title": "LH 경기북부, 의정부법조타운 898가구 첫 공공분양 공급",
@@ -627,153 +794,6 @@
    ],
    "pin": "place",
    "pin_name": "계양산",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744038",
-   "title": "집값은 뛰는데 상가는 ‘임대 문의’…고덕 단지 상가의 역설",
-   "time": "2026-11-30 18:32",
-   "source": "중부일보",
-   "category": "상권개발",
-   "region": "평택시",
-   "summary": "평택 고덕 삼성전자 인근 상가가 장기 공실난을 겪고 있음\n아파트값 상승에도 수년째 임차인을 구하지 못한 사례 다수\n대출이자 및 관리비 부담으로 상가 수분양자 시름 심화",
-   "place": "평택시 삼성전자 평택캠퍼스",
-   "latlng": [
-    37.038463,
-    127.056796
-   ],
-   "pin": "place",
-   "pin_name": "삼성전자 평택캠퍼스",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744039",
-   "title": "LH, 5년 간 수도권 공공주택 49만7천 가구 착공…물량·속도·품질↑",
-   "time": "2026-11-30 18:32",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "",
-   "summary": "LH가 2030년까지 수도권 공공주택 49만7천가구를 착공함\n매년 분당신도시 규모의 건설형 공공주택을 공급할 계획\n주택공급 확대와 침체된 건설경기 활성화를 목표로 추진",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744013",
-   "title": "[지방의원에게 듣는다] 장송회 경기도의원 “동북부 광역철도 ‘주민 체감’ 속도내겠다”",
-   "time": "2026-11-30 17:07",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "남양주시",
-   "summary": "장송회 도의원이 경기 동북부 광역철도 조기 추진을 강조함\n남양주 다산 및 왕숙 3기 신도시 교통망 확충 필요성 제기\n발표에 그치지 않고 개통까지 적극 대응하겠다는 입장을 밝힘",
-   "place": "남양주시 왕숙신도시",
-   "latlng": [
-    37.672771,
-    127.164192
-   ],
-   "pin": "place",
-   "pin_name": "남양주왕숙 공공주택지구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744010",
-   "title": "9천억 규모 민간개발 또 무산… 표류하는 동춘공원, 재정사업 전환되나",
-   "time": "2026-11-30 17:02",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "인천 연수구",
-   "summary": "인천 연수구 동춘공원 민간특례사업이 사업자 철회로 무산됨\n도시계획위의 보완 요구 등에 따라 9천억 민간개발 표류\n인천시는 공원 조성을 위한 재정사업 전환 등을 검토 중",
-   "place": "인천 연수구 동춘공원",
-   "latlng": [
-    37.408914,
-    126.669754
-   ],
-   "pin": "place",
-   "pin_name": "동춘근린공원",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744008",
-   "title": "인천 검단·계양에 첫 ‘국비 지원’ M버스 뚫린다...강남·양재 직결 노선 확정",
-   "time": "2026-11-30 16:46",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "인천 서구",
-   "summary": "인천 검단 및 계양에서 서울 강남권을 잇는 M버스 노선 확정\n국비 50% 지원을 받는 대광위 준공영제 대상 노선으로 지정됨\n검단 포레스트~강남역, 계양 명현초~양재꽃시장 노선 신설",
-   "place": "인천 서구 검단신도시",
-   "latlng": [
-    37.545,
-    126.676
-   ],
-   "pin": "region",
-   "pin_name": "인천 서구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744007",
-   "title": "인천시의회, ‘천원주택’ 중장기 재정 부담·형평성 지적…“공급 물량 조정 필요”",
-   "time": "2026-11-30 16:45",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "",
-   "summary": "인천시의회가 저출생 주거정책 천원주택의 재정 부담을 지적함\n기존 임대물량 감소 우려와 함께 공급 물량 조정 필요성 제기\n내년 예산안 심사에서 중장기적 형평성 및 사업 재검토 논의",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744001",
-   "title": "인천 남동구 구월3동 추가 편입부지 권리 산정기준일 확정",
-   "time": "2026-11-30 16:41",
-   "source": "중부일보",
-   "category": "재건축/재개발",
-   "region": "인천 남동구",
-   "summary": "인천 남동구 구월3동 A구역 추가 편입부지 권리산정기준일 확정\n구월동 1160번지 일대 재개발 입안예정 구역 3만여㎡ 추가\n분양권 자격 기준이 되는 권리산정일이 30일로 고시됨",
-   "place": "인천 남동구 구월동 1160",
-   "latlng": [
-    37.446951,
-    126.705271
-   ],
-   "pin": "place",
-   "pin_name": "송정아파트",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743986",
-   "title": "박인서 인천항만공사 사장, 신항 1-2단계 개발 현장 점검",
-   "time": "2026-11-30 14:48",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "인천 연수구",
-   "summary": "인천항만공사가 인천신항 1-2단계 개발 현장을 점검함\n1조1천527억 원 규모로 컨테이너부두 상부 시설 공사 진행 중\n최대 3만TEU급 선박 접안이 가능한 자동화 터미널 조성 추진",
-   "place": "인천 연수구 인천신항",
-   "latlng": [
-    37.344118,
-    126.636173
-   ],
-   "pin": "place",
-   "pin_name": "인천신항",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363743930",
-   "title": "부천 범박·옥길서 서울 양재역까지 한 번에…M6467번 12월 4일 개통",
-   "time": "2026-11-30 10:15",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "부천시",
-   "summary": "부천 범박·옥길동-서울 양재역 잇는 M6467번 개통\n평일 32회·주말 27회 운행하며 배차간격 30~40분\n출근시간대 좌석 예약제 병행하며 12월 4일 운행",
-   "place": "부천시 부천대학교 소사캠퍼스",
-   "latlng": [
-    37.46358,
-    126.803874
-   ],
-   "pin": "place",
-   "pin_name": "부천대학교 소사캠퍼스",
    "loc_v": 2
   }
  ]
