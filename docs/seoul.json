@@ -1,8 +1,313 @@
 {
- "updated": "2026-12-07 02:46",
+ "updated": "2026-12-07 12:06",
  "region": "서울",
  "source": "서울경제 · 한국경제",
  "items": [
+  {
+   "url": "https://www.sedaily.com/article/20123536",
+   "title": "현대건설, 마천5구역 시공권 확보…도시정비 누적 14.4조 수주",
+   "time": "2026-12-07 11:12",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "송파구",
+   "summary": "현대건설 송파구 마천5구역 수주\n공사비 1조1148억원 규모 재개발\n올해 도시정비 수주 실적 확대",
+   "place": "송파구 마천5구역",
+   "latlng": [
+    37.49866,
+    127.147142
+   ],
+   "pin": "place",
+   "pin_name": "마천5재정비촉진구역재개발조합",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20123520",
+   "title": "쏟아지는 경매 매물, 식어가는 서울 열기…낙찰가율 1년 9개월만 최저치",
+   "time": "2026-12-07 10:41",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "전국 경매 진행건수 4000건 돌파\n서울 등 주요 지역 낙찰가율 하락\n금리 인상 영향으로 매수 심리 위축",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612073385H",
+   "title": "국평 전세 5억 아래 찾는다면…서울 아래 도봉구만 남았다",
+   "time": "2026-12-07 10:12",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "도봉구",
+   "summary": "서울 국평 평균 전셋값 급등세 지속\n국평 5억원 이하 자치구 도봉구 유일\n59㎡ 평균도 12개 구에서 5억원 넘겨",
+   "place": "",
+   "latlng": [
+    37.6686,
+    127.0466
+   ],
+   "pin": "region",
+   "pin_name": "도봉구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120730346",
+   "title": "\"가격 더 내렸네요\"…강남 3구 두 달째 하락 거래 더 많았다",
+   "time": "2026-12-07 08:43",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "강남구",
+   "summary": "서울 아파트 상승 거래 비중 절반 미만\n강남 3구 두 달째 하락 거래 우세\n서남권·금관구 등 지역별 흐름 갈려",
+   "place": "",
+   "latlng": [
+    37.5177,
+    127.0473
+   ],
+   "pin": "region",
+   "pin_name": "강남구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20123268",
+   "title": "“경매시장은 집값 바로미터…2022년 조정 장세 재연 가능성 커”",
+   "time": "2026-12-07 07:30",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "송파구",
+   "summary": "송파구 헬리오시티 감정가 밑 낙찰\n서울 아파트 경매 시장 조정세 나타나\n2022년 집값 조정 장세 재연 우려",
+   "place": "송파구 헬리오시티",
+   "latlng": [
+    37.49961,
+    127.111611
+   ],
+   "pin": "place",
+   "pin_name": "헬리오시티아파트 상가",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20123354",
+   "title": "심화하는 전월세난…갱신권 쓰지 않은 전세 보증금 인상률 12% ‘껑충’[집슐랭]",
+   "time": "2026-12-07 07:09",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 전세 재계약 보증금 부담 급증\n갱신권 미사용 계약 인상률 12%대\n내년 상반기 갱신권 만기 물량 대기",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20123349",
+   "title": "GS건설, 정비사업 9조 눈앞…‘자이’ 단일 브랜드 전략 통했다",
+   "time": "2026-12-07 07:05",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "영등포구",
+   "summary": "GS건설 올해 정비사업 수주 9조 육박\n여의도 삼익 및 사가정역 사업지 수주\n11년 만에 연간 수주 최대 기록 달성",
+   "place": "영등포구 여의도 삼익아파트",
+   "latlng": [
+    37.519727,
+    126.93425
+   ],
+   "pin": "place",
+   "pin_name": "삼익아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120499766",
+   "title": "\"대세 하락기와는 다르다\"…부동산 전문가 진단 이유 보니 [시장톡]",
+   "time": "2026-12-07 06:30",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 아파트값 95주 만에 상승 멈춤\n전셋값 강세 지속으로 대세 하락은 미지수\n유동성 및 경제 성장률 견조 분석",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120623911",
+   "title": "아파트값도 강남 찬바람, 강북은 고공행진",
+   "time": "2026-12-06 18:06",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "강남 3구 아파트값 하락세 전환\n강북 지역 상승세 유지하며 양극화\n꼬마빌딩 이어 아파트 시장도 탈동조화",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20123322",
+   "title": "‘자이’의 힘…GS건설, 정비사업 수주 11년 만에 최대",
+   "time": "2026-12-06 17:57",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "영등포구",
+   "summary": "GS건설 도시정비 수주 역대 최대 기록\n여의도 삼익·은하아파트 시공사 선정\n중랑구 사가정역 도심복합사업 수주",
+   "place": "영등포구 여의도 은하아파트",
+   "latlng": [
+    37.518751,
+    126.935206
+   ],
+   "pin": "place",
+   "pin_name": "은하아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20123321",
+   "title": "‘디에이치 반포124’ 분상제 최고가...3.3㎡당 9768만원 확정",
+   "time": "2026-12-06 17:56",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "서초구",
+   "summary": "디에이치 반포124 분양가 확정\n3.3㎡당 9768만원으로 분상제 최고가\n지연되던 연내 일반분양 일정 추진",
+   "place": "서초구 디에이치 반포124",
+   "latlng": [
+    37.503289,
+    126.987443
+   ],
+   "pin": "place",
+   "pin_name": "디에이치반포124아파트 (예정)",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20123320",
+   "title": "갱신권 안 쓴 전세, 보증금 12% 넘게 올랐다",
+   "time": "2026-12-06 17:56",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 전세 갱신계약 인상률 12% 기록\n보증금 10% 이상 올린 계약 40% 넘어\n내년 상반기 갱신권 사용 계약 만기 대기",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120623931",
+   "title": "'강남도 아닌데' 평당 9000만원 넘었다…요즘 뜨는 동네",
+   "time": "2026-12-06 17:46",
+   "source": "한국경제",
+   "category": "상권개발",
+   "region": "종로구",
+   "summary": "외국인 방문 늘며 강북 상권 활성화\n북촌·서촌 빌딩 매매가 48% 급등\n삼청동·용산·성수동 빌딩값 상승세",
+   "place": "종로구 북촌",
+   "latlng": [
+    37.581768,
+    126.984812
+   ],
+   "pin": "place",
+   "pin_name": "북촌한옥마을",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120623941",
+   "title": "강남 빌딩에 140억 쏟아부었는데…2년도 안 돼 '날벼락'",
+   "time": "2026-12-06 17:39",
+   "source": "한국경제",
+   "category": "상권개발",
+   "region": "강남구",
+   "summary": "강남 꼬마빌딩 가격지수 9% 하락\n고금리와 상권 위축에 일반상가 공실 증가\n외국인 특수 누린 강북과 빌딩 양극화",
+   "place": "",
+   "latlng": [
+    37.5177,
+    127.0473
+   ],
+   "pin": "region",
+   "pin_name": "강남구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120623991",
+   "title": "'강남 불패' 꼬마빌딩, 13년 만에 꺾였다",
+   "time": "2026-12-06 17:38",
+   "source": "한국경제",
+   "category": "상권개발",
+   "region": "강남구",
+   "summary": "강남 꼬마빌딩 가격지수 13년 만에 하락\n고금리와 상권 위축으로 임대수익 악화\n강북은 외국인 특수로 빌딩 시장 양극화",
+   "place": "",
+   "latlng": [
+    37.5177,
+    127.0473
+   ],
+   "pin": "region",
+   "pin_name": "강남구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20123279",
+   "title": "GS건설, 이틀새 1.6조 따내…정비사업 수주 11년 만에 최대",
+   "time": "2026-12-06 17:21",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "영등포구",
+   "summary": "GS건설 이틀간 1.6조원 정비사업 수주\n여의도 삼익아파트 재건축 시공권 확보\n사가정역 인근 도심복합사업도 수주",
+   "place": "영등포구 여의도 삼익아파트",
+   "latlng": [
+    37.519727,
+    126.93425
+   ],
+   "pin": "place",
+   "pin_name": "삼익아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20123275",
+   "title": "“내 집 마련 기회 왔다” 집 안 팔리고 전세는 전멸인데…전문가가 무주택자에게 강조한 ‘이것’",
+   "time": "2026-12-06 16:55",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 아파트값 94주 만에 하락 전환\n전세 매물 품귀 현상으로 전세난 지속\n전문가가 진단한 무주택자 대응 전략",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20123223",
+   "title": "시세 반값 ‘서초 롯데캐슬 아트팰리스’ 분양",
+   "time": "2026-12-06 14:03",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "서초구",
+   "summary": "서초 롯데캐슬 아트팰리스 분양 시작\n분양가상한제 적용 소형 146가구 공급\n후분양 단지로 내년 2월 입주 예정",
+   "place": "서초구 서초 롯데캐슬 아트팰리스",
+   "latlng": [
+    37.482344,
+    127.016626
+   ],
+   "pin": "place",
+   "pin_name": "서초롯데캐슬아트팰리스아파트 (2027년02월예정)",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120250146",
+   "title": "서울 집값 95주만에 꺾였다…만기 앞둔 세입자 '비상' [이송렬의 부동산한입]",
+   "time": "2026-12-06 12:00",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "송파구",
+   "summary": "서울 아파트값 95주 만에 상승 정지\n송파구 집값 하락하고 마포구 상승 멈춤\n전세 갱신권 만기 다가와 세입자 비상",
+   "place": "",
+   "latlng": [
+    37.5145,
+    127.1058
+   ],
+   "pin": "region",
+   "pin_name": "송파구",
+   "loc_v": 2
+  },
   {
    "url": "https://www.sedaily.com/article/20123143",
    "title": "‘제5차 국가철도망’ 계획 공개…신규 철도 75개 확충",
