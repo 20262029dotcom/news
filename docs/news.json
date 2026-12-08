@@ -1,8 +1,144 @@
 {
- "updated": "2026-12-08 07:37",
+ "updated": "2026-12-08 16:28",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744789",
+   "title": "의왕도시공사, 오전역세권 복합개발 사업 ‘재검토’",
+   "time": "2026-12-08 16:11",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "의왕시",
+   "summary": "의왕 오전역세권 복합개발사업 재검토 결정.\n시의회 특위서 도시공사 출자 동의안 부결.\n사업 일정 조정 및 향후 추진 방향 재설정.",
+   "place": "의왕시 오전역",
+   "latlng": [
+    37.34491,
+    126.96899
+   ],
+   "pin": "region",
+   "pin_name": "의왕시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744783",
+   "title": "‘크린넷’에 준공 막혔던 인천 영종 운남성당…설치 계약금 일부 반환",
+   "time": "2026-12-08 15:35",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천 중구",
+   "summary": "영종하늘도시 내 운남성당 크린넷 설치 문제 해결.\n업체와 비용 정산 합의 후 계약금 일부 반환.\n건축물 사용승인 이후 관련 분쟁 마무리.",
+   "place": "인천 중구 영종하늘도시",
+   "latlng": [
+    37.47354,
+    126.62141
+   ],
+   "pin": "region",
+   "pin_name": "인천 중구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744778",
+   "title": "고양동 주민들 “70년 희생했는데 철도마저 소외…이제는 우리 차례”",
+   "time": "2026-12-08 14:32",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "고양시",
+   "summary": "고양동 주민들 교외선 벽제역 정차 요구.\n고양신사선 고양동 연장 등 철도망 확충 촉구.\n장사시설 수용에 따른 교통 소외 해소 주장.",
+   "place": "고양시 벽제역",
+   "latlng": [
+    37.680384,
+    126.893702
+   ],
+   "pin": "place",
+   "pin_name": "벽제역 (폐역)",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744772",
+   "title": "화성특례시, 반도체산업발전협의회 열고 반도체산업 육성 종합계획 보고",
+   "time": "2026-12-08 14:12",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "화성시",
+   "summary": "화성시 반도체산업 육성 종합계획 수립 추진.\n기업·대학·연구기관 협력체계 강화.\n국가 공모사업 대응 및 기업 지원 정책 발굴.",
+   "place": "화성시",
+   "latlng": [
+    37.211724,
+    126.990969
+   ],
+   "pin": "place",
+   "pin_name": "화성융릉과건릉",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744769",
+   "title": "“무민공원에 무민 남겨야” 82.4%...의왕시, 사용권 연장 검토",
+   "time": "2026-12-08 14:03",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "의왕시",
+   "summary": "의왕무민공원 캐릭터 사용권 연장 검토.\n시민 설문 결과 82.4%가 유지 희망.\n비용 및 시설 활용 가치 종합적 판단 예정.",
+   "place": "의왕시 의왕무민공원",
+   "latlng": [
+    37.376308,
+    127.006692
+   ],
+   "pin": "place",
+   "pin_name": "의왕무민공원",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744767",
+   "title": "인천 상상플랫폼, 정기대관 신청 잇따라… 공실 해소 기대",
+   "time": "2026-12-08 13:57",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "인천 중구",
+   "summary": "인천 상상플랫폼 정기대관 신청 다수 접수.\n공실 해소 및 시설 활용도 제고 기대.\n연내 계약 체결 후 운영 본격화 예정.",
+   "place": "인천 중구 상상플랫폼",
+   "latlng": [
+    37.47354,
+    126.62141
+   ],
+   "pin": "region",
+   "pin_name": "인천 중구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744742",
+   "title": "파주시, 철도파업대비 비상수송대책 상황실 운영해 시민불편 최소화",
+   "time": "2026-12-08 10:44",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "파주시",
+   "summary": "철도노조 파업 대비 비상수송대책 가동.\n경의중앙선 운행 차질 최소화 방안 마련.\n대체 교통수단 홍보 및 상황실 운영.",
+   "place": "파주시 경의중앙선",
+   "latlng": [
+    37.725602,
+    126.767163
+   ],
+   "pin": "place",
+   "pin_name": "운정역 경의중앙선",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744728",
+   "title": "3호선 연장 무산 딛고…이상일 용인시장 주도 ‘경기남부광역철도’ 결실",
+   "time": "2026-12-08 09:48",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "용인시",
+   "summary": "경기남부광역철도 제5차 국가철도망 반영.\n서울~성남~용인~수원~화성 50.7km 연결.\n4개 도시 교통 편의 증진 및 철도기금 조성.",
+   "place": "용인시",
+   "latlng": [
+    37.259615,
+    127.119801
+   ],
+   "pin": "place",
+   "pin_name": "한국민속촌",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363744718",
    "title": "추미애표 ‘경기국제공항’ 국가계획안 첫 명시…후보지마다 엇갈린 민심",

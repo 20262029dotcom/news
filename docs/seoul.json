@@ -1,8 +1,132 @@
 {
- "updated": "2026-12-08 07:39",
+ "updated": "2026-12-08 16:29",
  "region": "서울",
- "source": "한국경제 · 서울경제",
+ "source": "서울경제 · 한국경제",
  "items": [
+  {
+   "url": "https://www.sedaily.com/article/20124196",
+   "title": "북촌·서촌 리테일 매출 비중 2배 급증…‘맛집’ 넘어 ‘쇼룸 상권’으로 진화",
+   "time": "2026-12-08 16:00",
+   "source": "서울경제",
+   "category": "상권개발",
+   "region": "종로구",
+   "summary": "북촌·서촌 상권 소비 지형 변화\n식음료 중심에서 리테일로 재편\n외국인 및 내국인 수요로 매출 급증",
+   "place": "종로구 북촌",
+   "latlng": [
+    37.581768,
+    126.984812
+   ],
+   "pin": "place",
+   "pin_name": "북촌한옥마을",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20124164",
+   "title": "수도권 광역대중교통 분담률 50%로 향상…출퇴근 시간 10% 단축",
+   "time": "2026-12-08 15:15",
+   "source": "서울경제",
+   "category": "도로확장",
+   "region": "",
+   "summary": "수도권 광역대중교통 분담률 50% 목표\nGTX D·E·F 등 11개 광역철도 신설\n환승센터 확충으로 출퇴근 시간 단축",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20124154",
+   "title": "3분기 전국 지식산업센터 거래량 34.8% 급감…2개 분기 연속 하락",
+   "time": "2026-12-08 15:01",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "전국 지식산업센터 거래량 34.8% 급감\n2개 분기 연속 거래 위축 흐름 지속\n서울은 거래량 감소에도 가격은 상승",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20124148",
+   "title": "집값 하락 번진 서울…12월 분양전망지수 86.1로 올들어 최저치",
+   "time": "2026-12-08 14:56",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 아파트 분양전망지수 하락세\n12월 86.1로 올해 들어 최저치 기록\n집값 하락과 대출금리 상승 영향",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20124040",
+   "title": "IPARK현대산업개발, 용산 강변강서아파트에 ‘원타워’ 설계 제안",
+   "time": "2026-12-08 11:28",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "용산구",
+   "summary": "이촌동 강변강서아파트 재건축 추진\n현대산업개발 원타워 특화설계 제안\n2개 동을 1개로 합쳐 한강 조망 극대화",
+   "place": "용산구 강변강서아파트",
+   "latlng": [
+    37.5323,
+    126.99
+   ],
+   "pin": "region",
+   "pin_name": "용산구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20124006",
+   "title": "서울 아파트 절반 이상 직전 거래보다 싸게 팔렸다",
+   "time": "2026-12-08 11:00",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "",
+   "summary": "서울 도심복합사업 11곳 속도 가속\n마천5구역 등 정비사업 수주 활발\n공공·민간 공급 확대 움직임 가시화",
+   "place": "송파구 마천5구역",
+   "latlng": [
+    37.49866,
+    127.147142
+   ],
+   "pin": "place",
+   "pin_name": "마천5재정비촉진구역재개발조합",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612085844i",
+   "title": "IPARK현대산업개발, 강변강서에 '원타워' 제안",
+   "time": "2026-12-08 09:44",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "용산구",
+   "summary": "강변강서아파트 재건축 원타워 제안\n조합원 전 가구 한강 조망 설계 추진\n인허가 비용 시공사 부담 조건 제시",
+   "place": "용산구 강변강서아파트",
+   "latlng": [
+    37.5323,
+    126.99
+   ],
+   "pin": "region",
+   "pin_name": "용산구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120855616",
+   "title": "\"반포보다 흑석이 2억 비싸\"…뒤집힌 서울 분양가 지도",
+   "time": "2026-12-08 08:38",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 평균 분양가 2019년의 두 배 상회\n강남·용산 분상제 단지 경쟁률 15배\n흑석 등 주요 지역 분양가 상승세",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
   {
    "url": "https://www.hankyung.com/article/2026120738486",
    "title": "올해 서울 '첫 집' 산 30대 56% 늘었다…가장 많이 산 곳은 [시장톡]",
@@ -88,6 +212,23 @@
    "latlng": null,
    "pin": "region",
    "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120748151",
+   "title": "\"객실 모자란다\"…글로벌 큰손들, 오피스 뜯어고쳐 호텔로 개조",
+   "time": "2026-12-07 17:54",
+   "source": "한국경제",
+   "category": "상권개발",
+   "region": "영등포구",
+   "summary": "글로벌 투자사 오피스 호텔 개조 활발\n양평동 힐튼 호텔 등 오피스 전환 사례\n객실 부족 현상에 따른 투자 증가",
+   "place": "영등포구 양평동",
+   "latlng": [
+    37.528217,
+    126.885714
+   ],
+   "pin": "place",
+   "pin_name": "양평동",
    "loc_v": 2
   },
   {
