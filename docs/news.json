@@ -1,8 +1,90 @@
 {
- "updated": "2026-12-08 16:28",
+ "updated": "2026-12-09 06:13",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744824",
+   "title": "올해 무산된 경기도 신혼부부 임차보증금 이자 지원…내년 상반기도 불투명",
+   "time": "2026-12-08 19:09",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "",
+   "summary": "신혼부부 임차보증금 이자 지원 사업 차질\n시·군 예산 분담 문제로 내년 하반기 시행 전망\n무주택 신혼부부 전월세 대출 부담 가중 우려",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744822",
+   "title": "엇갈린 철도 성적표… 의정부·남양주 웃고 군포·안산·안양 울고",
+   "time": "2026-12-08 18:21",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "군포시",
+   "summary": "제5차 대도시권 광역교통시행계획안 공개\n군포·안산·의왕 신분당선 연장 추가검토 분류\n수도권 광역철도 사업 추진 시점 엇갈려",
+   "place": "",
+   "latlng": [
+    37.36152,
+    126.9349
+   ],
+   "pin": "region",
+   "pin_name": "군포시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744820",
+   "title": "신계용 과천시장, ‘NEXT 과천’ 향한 2027년 시정 운영 방향 제시",
+   "time": "2026-12-08 18:18",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "과천시",
+   "summary": "과천시 2027년도 시정 운영 방향 발표\n정부의 과천경마공원 일대 추가 공급 반대\n기존 공공주택지구 인프라 우선 확충 강조",
+   "place": "과천시 과천경마공원",
+   "latlng": [
+    37.446997,
+    127.015998
+   ],
+   "pin": "place",
+   "pin_name": "렛츠런파크서울 포니랜드",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744798",
+   "title": "인천시·LH 엇박자에 계양신도시 철도 공전…대광위 막판 조율 나설까",
+   "time": "2026-12-08 16:45",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천 계양구",
+   "summary": "대장홍대선 계양 연장 사업 연내 확정 조율\n인천시와 LH 간 노선·사업비 갈등 지연 우려\n제5차 광역교통계획 공청회서 대광위 조정 나서",
+   "place": "인천 계양구 계양신도시",
+   "latlng": [
+    37.554489,
+    126.760212
+   ],
+   "pin": "place",
+   "pin_name": "인천계양 테크노밸리 공공주택지구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744796",
+   "title": "인천공항 5단계 확장 ‘추진’이냐 ‘배제’냐... 정부 모호한 입장에 해석 난무",
+   "time": "2026-12-08 16:39",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천 중구",
+   "summary": "인천공항 5단계 확장사업 추진 여부 관심\n제5활주로 및 제3여객터미널 건설 검토\n항공 수요 및 수용 가능성 고려 시기 결정",
+   "place": "인천 중구 인천국제공항",
+   "latlng": [
+    37.47354,
+    126.62141
+   ],
+   "pin": "region",
+   "pin_name": "인천 중구",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363744789",
    "title": "의왕도시공사, 오전역세권 복합개발 사업 ‘재검토’",
@@ -845,91 +927,6 @@
    ],
    "pin": "place",
    "pin_name": "이동면",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744063",
-   "title": "[기자메모] 김포 평화경제특구, 북부권 대도약의 출발점 되길",
-   "time": "2026-12-01 18:51",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "김포시",
-   "summary": "김포 북부권 평화경제특구 후보지 최종 선정.\n한강하구 미래 산업 육성 및 남북 경제협력 기반 마련.\n통일부 최종 지정을 위한 행정력 집중 예정.",
-   "place": "김포시",
-   "latlng": [
-    37.61303,
-    126.711135
-   ],
-   "pin": "place",
-   "pin_name": "김포장릉",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744152",
-   "title": "한난, 파주~평택 잇는 120㎞ 열에너지 하이웨이 완성",
-   "time": "2026-12-01 18:14",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "화성시",
-   "summary": "파주~평택 잇는 120km 광역 열수송망 구축 완료.\n동탄~평택 연계 열수송관 공사 마무리 및 운영 시작.\n수도권 남부 지역 안정적 열 공급 및 에너지 효율 향상.",
-   "place": "화성시 동탄신도시",
-   "latlng": [
-    37.203714,
-    127.06706
-   ],
-   "pin": "place",
-   "pin_name": "동탄1신도시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744148",
-   "title": "영종·검단교육지원청 신설되는데… ‘예산 공백’에 교육사업 가로막히나",
-   "time": "2026-12-01 18:02",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "인천시",
-   "summary": "내년 3월 영종·검단교육지원청 신설 추진.\n관할 지역 분리에 따른 교육행정 수요 대응.\n일부 교육사업 예산 반영 문제 등 과제 산적.",
-   "place": "인천시",
-   "latlng": [
-    37.456,
-    126.7052
-   ],
-   "pin": "region",
-   "pin_name": "인천시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744139",
-   "title": "정기국회 폐회 D-7…경기도 주요 숙원법안 해 넘기나",
-   "time": "2026-12-01 17:24",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "수원시",
-   "summary": "수원 군공항 이전 등 경기지역 숙원법안 계류.\n1기 신도시 재정비 등 주요 법안 연내 처리 불투명.\n정기국회 종료 앞두고 입법 지연 우려 확산.",
-   "place": "수원시",
-   "latlng": [
-    37.286957,
-    127.011796
-   ],
-   "pin": "place",
-   "pin_name": "수원화성",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744107",
-   "title": "LH-인천도시공사, 인천계양 신도시 광역교통대책 적기 추진 ‘맞손’",
-   "time": "2026-12-01 15:23",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "인천시",
-   "summary": "인천계양 신도시 광역교통대책 추진 협력.\nLH와 iH, 입주 시기 맞춘 교통망 구축 논의.\n12월 말 입주 본격화 전 교통망 구축 총력.",
-   "place": "인천시 계양구",
-   "latlng": [
-    37.553161,
-    126.714559
-   ],
-   "pin": "place",
-   "pin_name": "계양산",
    "loc_v": 2
   }
  ]
