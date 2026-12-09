@@ -1,8 +1,59 @@
 {
- "updated": "2026-12-09 06:13",
+ "updated": "2026-12-09 15:31",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744886",
+   "title": "성남시, 수내교 신설 교량 11일 개통…서울방향 차량 통행로 변경",
+   "time": "2026-12-09 14:41",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "성남시 분당구",
+   "summary": "성남 분당구 수내교 신설 교량 11일 통행 개통\n서울방향 차량은 노후 교량 대신 신설 4차로 이용\n총사업비 387억 원 투입해 8차로 재건설 진행 중",
+   "place": "성남시 분당구 수내교",
+   "latlng": [
+    37.382761,
+    127.115587
+   ],
+   "pin": "place",
+   "pin_name": "수내교",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744880",
+   "title": "[단독] 경매로 사들여 길 막는 ‘알박기’…포천시 토지수용·법제화 추진",
+   "time": "2026-12-09 14:35",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "포천시",
+   "summary": "포천 사유지 도로 경매 낙찰 후 펜스 설치로 통행 차단\n포천시, 주민 통행권 확보 위해 토지수용 절차 추진\n알박기 문제 근절 위한 관련 법제화 건의 방침",
+   "place": "포천시 내촌면 내리 248-7",
+   "latlng": [
+    37.78553,
+    127.228658
+   ],
+   "pin": "place",
+   "pin_name": "군인아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744868",
+   "title": "박진호 국힘 김포갑 당협위원장 “GTX-D·2호선 김포 연장, 이제는 착공이다”",
+   "time": "2026-12-09 14:04",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "김포시",
+   "summary": "GTX-D·서울 2호선 김포 연장, 철도망계획 반영\n조속한 예비타당성조사 착수 및 조기 착공 촉구\n고촌 정거장 확보 등 김포 지역 철도 숙원 추진",
+   "place": "김포시 고촌역",
+   "latlng": [
+    37.601213,
+    126.770326
+   ],
+   "pin": "place",
+   "pin_name": "고촌역 김포골드라인",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363744824",
    "title": "올해 무산된 경기도 신혼부부 임차보증금 이자 지원…내년 상반기도 불투명",

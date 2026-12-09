@@ -1,8 +1,180 @@
 {
- "updated": "2026-12-09 06:14",
+ "updated": "2026-12-09 15:32",
  "region": "서울",
  "source": "서울경제 · 한국경제",
  "items": [
+  {
+   "url": "https://www.sedaily.com/article/20124694",
+   "title": "내년 1분기 수도권 2만7661가구 집들이…서울 6360가구",
+   "time": "2026-12-09 15:30",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "내년 1분기 수도권 2만7661가구 입주\n서울 입주 예정 물량은 6360가구\n전월세 시장 수급 불균형 완화 기대",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20124691",
+   "title": "5년 만에 최대 거래 찍은 소형 아파트…청약 경쟁률도 고공행진",
+   "time": "2026-12-09 15:29",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "전용 60㎡ 이하 소형 아파트 인기 지속\n상반기 거래량 5년 내 최대치 경신\n입주 물량 감소로 수급 불균형 심화",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20124689",
+   "title": "송현문화공원 내년 하반기 착공…공영주차장 320면 조성",
+   "time": "2026-12-09 15:25",
+   "source": "서울경제",
+   "category": "토지/개발",
+   "region": "종로구",
+   "summary": "종로구 송현문화공원 내년 하반기 착공\n지하 320면 규모 공영주차장 함께 조성\n건축심의 통과로 사업 추진에 속도",
+   "place": "종로구 송현문화공원",
+   "latlng": [
+    37.58069,
+    126.9828
+   ],
+   "pin": "region",
+   "pin_name": "종로구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612099163i",
+   "title": "북악산 자락 정릉동, 높이 규제 완화…885가구 숲세권 단지 조성",
+   "time": "2026-12-09 13:59",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "성북구",
+   "summary": "북악산 자락 정릉동 최고 높이 규제 완화\n총 885가구 규모 숲세권 단지 조성\n재개발 정비사업 추진으로 주거환경 개선",
+   "place": "성북구 정릉동",
+   "latlng": [
+    37.618581,
+    126.995483
+   ],
+   "pin": "place",
+   "pin_name": "정릉동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612098522i",
+   "title": "전세사기 피해 누적 4.3만건…LH, 피해주택 1.2만채 매입",
+   "time": "2026-12-09 13:47",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "전세사기 피해 인정 누적 4.3만 건\nLH 피해주택 1.2만 채 매입 추진\n피해자 주거 안정을 위한 구제 정책",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612099121i",
+   "title": "상가 줄이고 아파트 늘린다…온수역·시흥사거리역에 2247가구 공급",
+   "time": "2026-12-09 13:45",
+   "source": "한국경제",
+   "category": "토지/개발",
+   "region": "구로구",
+   "summary": "온수역·시흥사거리역 상가 비율 축소\n아파트 비중 늘려 2247가구 공급\n역세권 고밀 개발로 주택 공급 확대",
+   "place": "구로구 온수역",
+   "latlng": [
+    37.491968,
+    126.823848
+   ],
+   "pin": "place",
+   "pin_name": "온수역 7호선",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612098960i",
+   "title": "LH, 서울 신축매입약정 1만가구 돌파…2년 안에 입주 가능",
+   "time": "2026-12-09 11:49",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "LH 서울 신축매입약정 1만가구 돌파\n청년주택 9200가구 포함 2년 내 입주\n영등포구에만 1100가구 신축약정 체결",
+   "place": "영등포구",
+   "latlng": [
+    37.525089,
+    126.947545
+   ],
+   "pin": "place",
+   "pin_name": "한강",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20124499",
+   "title": "강남보다 비싼 동작·종로…분상제가 만든 서울 ‘분양가 역전’",
+   "time": "2026-12-09 11:00",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "동작구",
+   "summary": "분양가상한제 미적용 지역 분양가 상승\n동작·종로 신축 분양가가 강남 상회\n서초 반포 분양가가 동작보다 저렴",
+   "place": "서초구 오티에르 반포",
+   "latlng": [
+    37.50926,
+    127.014318
+   ],
+   "pin": "place",
+   "pin_name": "오티에르반포아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120982276",
+   "title": "로즈데일빌딩 업무·상업시설 2700억에 팔렸다",
+   "time": "2026-12-09 08:56",
+   "source": "한국경제",
+   "category": "상권개발",
+   "region": "강남구",
+   "summary": "수서 로즈데일빌딩 2700억원에 매각\n스틱얼터너티브자산운용이 인수 완료\n낮은 공실률 기반 7년 만에 손바뀜",
+   "place": "강남구 로즈데일빌딩",
+   "latlng": [
+    37.487327,
+    127.103142
+   ],
+   "pin": "place",
+   "pin_name": "로즈데일오피스텔",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120982056",
+   "title": "'국민평형' 부담스러워 눈 돌렸더니…인기 폭발한 아파트",
+   "time": "2026-12-09 08:52",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "국민평형 부담에 소형 아파트 수요 쏠림\n상반기 소형 거래 12만여 건으로 최다\n청약 시장에서도 소형 경쟁률 고공행진",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20124326",
+   "title": "지식산업센터 거래 35% 급감…서울은 거래 반토막에도 가격 13% 상승[코주부]",
+   "time": "2026-12-09 06:47",
+   "source": "서울경제",
+   "category": "상권개발",
+   "region": "",
+   "summary": "전국 지식산업센터 거래 30% 이상 급감\n서울은 거래 반토막에도 가격 13% 상승\n수도권·지방 간 매매 시장 양극화 심화",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
   {
    "url": "https://www.sedaily.com/article/20124325",
    "title": "강남보다 비싼 비강남 분양가…분상제가 만든 ‘가격 역전’[코주부]",
