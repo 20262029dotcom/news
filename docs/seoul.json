@@ -1,8 +1,163 @@
 {
- "updated": "2026-12-10 08:58",
+ "updated": "2026-12-10 19:15",
  "region": "서울",
- "source": "서울경제 · 한국경제",
+ "source": "한국경제 · 서울경제",
  "items": [
+  {
+   "url": "https://www.hankyung.com/article/2026121026061",
+   "title": "37억 하던 아파트가 31억에 팔렸다…집주인들 '속앓이'",
+   "time": "2026-12-10 18:19",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 25개 구 중 8곳 집값 하락세 전환\n과천·분당·용인 등 수도권 집값도 하락\n동탄·기흥 등 반도체벨트 상승세 둔화",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121028431",
+   "title": "과천·분당·용인 집값도 떨어졌다",
+   "time": "2026-12-10 18:17",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 25개 구 중 8곳 집값 하락 전환\n과천·분당·용인 등 수도권 집값 하락\n동탄·기흥 지역 아파트 상승세 둔화",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612062622i",
+   "title": "같은 단지 같은 크기인데… 윗집은 수억 비싼 이유",
+   "time": "2026-12-10 17:24",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "4베이 판상형 구조 청약 경쟁률 3배 차이\n층수 차이에 따라 종부세 부과 여부 갈려\n한강 조망 여부로 집값 최대 13% 차이",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121026041",
+   "title": "민간 미분양 매입가격, 착공 빠르면 올라간다",
+   "time": "2026-12-10 17:22",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "수도권 민간 미분양 매입확약 기준 공개\n착공 빠른 단지 매입가격 높게 책정\n미분양 매입가격 차등화로 사업 촉진",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121025991",
+   "title": "재개발 '공공전환' 유도…인센티브 확대할 듯",
+   "time": "2026-12-10 17:21",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "영등포구",
+   "summary": "재개발 사업의 공공전환 유도 대책 추진\n영등포역 방문해 공공 재개발 관련 언급\n동의율 완화 및 사업 절차 간소화 예상",
+   "place": "영등포구 영등포역",
+   "latlng": [
+    37.515683,
+    126.907878
+   ],
+   "pin": "place",
+   "pin_name": "영등포역",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121026001",
+   "title": "은마 상가 \"관리처분 총회 미뤄달라\"",
+   "time": "2026-12-10 17:20",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "강남구",
+   "summary": "은마아파트 상가 조합원 총회 연기 요구\n상가지분 43% 현금청산 선택하며 갈등\n총회 강행 시 인가 보류 신청 및 소송 예고",
+   "place": "강남구 은마아파트",
+   "latlng": [
+    37.497418,
+    127.065327
+   ],
+   "pin": "place",
+   "pin_name": "은마아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121013026",
+   "title": "서울 집값 꺾였다는데…'전셋값은 한두 푼이냐' 쏟아진 한숨",
+   "time": "2026-12-10 14:00",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 아파트 매매가격 2주 연속 하락\n성북·동대문·강서 등 상승폭 축소\n수도권 전셋값은 지속적인 상승세 유지",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612101580i",
+   "title": "친일재산 처분대금 환수법 시행…스위스그랜드호텔 1300가구 개발 '촉각'",
+   "time": "2026-12-10 11:30",
+   "source": "한국경제",
+   "category": "토지/개발",
+   "region": "서대문구",
+   "summary": "친일재산 처분대금 환수 특별법 시행\n스위스그랜드호텔 부지 1300가구 개발\n용적률 두 배 종상향 추진 및 영향 주목",
+   "place": "서대문구 스위스그랜드호텔",
+   "latlng": [
+    37.588819,
+    126.934132
+   ],
+   "pin": "place",
+   "pin_name": "스위스 그랜드 호텔",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612101261i",
+   "title": "신반포2차, 통합심의 8개월 만에 사업시행인가… 한강변 랜드마크 조성 속도",
+   "time": "2026-12-10 10:16",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "서초구",
+   "summary": "신반포2차 재건축 사업시행인가 획득\n최고 48층 2056가구 한강변 단지 조성\n프리츠커상 건축가 협업 특화설계 추진",
+   "place": "서초구 신반포2차",
+   "latlng": [
+    37.509685,
+    127.000916
+   ],
+   "pin": "place",
+   "pin_name": "신반포2차아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612101071i",
+   "title": "강남역~서초역 건축물 높이 제한 완화…이동노동자 쉼터 설치 땐 용적률 혜택",
+   "time": "2026-12-10 10:00",
+   "source": "한국경제",
+   "category": "상권개발",
+   "region": "서초구",
+   "summary": "강남역~서초역 구간 건축물 높이 완화\n이동노동자 쉼터 설치 시 용적률 혜택\n업무 및 상업기능 강화를 위한 기준 개정",
+   "place": "서초구 강남역",
+   "latlng": [
+    37.491994,
+    127.028878
+   ],
+   "pin": "place",
+   "pin_name": "아크로텔강남역오피스텔",
+   "loc_v": 2
+  },
   {
    "url": "https://www.sedaily.com/article/20124858",
    "title": "압구정 ‘급급매’ 속출…현대3차 82㎡ 호가 38억으로 뚝[집슐랭]",
