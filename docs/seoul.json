@@ -1,8 +1,197 @@
 {
- "updated": "2026-12-11 11:25",
+ "updated": "2026-12-11 20:28",
  "region": "서울",
  "source": "서울경제 · 한국경제",
  "items": [
+  {
+   "url": "https://www.sedaily.com/article/20125831",
+   "title": "평균 자산 9억이라는데 “서울 산다고 다 부자 아니네”…속사정 봤더니",
+   "time": "2026-12-11 19:21",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 가구 평균 자산 9억 원 달성\n중앙값은 평균 절반 미만 수준\n고가 주택 보유가 평균 자산 견인",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125771",
+   "title": "고가 아파트 60~70%대 낙찰…“대출한도·전입 의무 따져 접근을” [S머니+]",
+   "time": "2026-12-11 17:58",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 핵심지 고가 아파트 경매 낙찰가 하락\n대출 규제와 세제 개편으로 경쟁 약화\n일부 단지 감정가 60~70%대 낙찰",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121149591",
+   "title": "직업체험·키움센터까지…'양육친화형 주거공간' 나온다",
+   "time": "2026-12-11 17:15",
+   "source": "한국경제",
+   "category": "토지/개발",
+   "region": "영등포구",
+   "summary": "서울시 당산 아이사랑홈 의결 완료\n380가구 규모 양육친화 주거공간\n내년 하반기 착공 진행 예정",
+   "place": "영등포구 당산 아이사랑홈",
+   "latlng": [
+    37.5262,
+    126.8959
+   ],
+   "pin": "region",
+   "pin_name": "영등포구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121149641",
+   "title": "연희동에 모아타운 550가구 짓는다",
+   "time": "2026-12-11 17:15",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "서대문구",
+   "summary": "서대문구 연희동 모아타운 심의 통과\n총 550가구 규모 주택 공급 추진\n용적률 240% 최고 17층 적용",
+   "place": "서대문구 연희동 모아타운",
+   "latlng": [
+    37.57907,
+    126.93679
+   ],
+   "pin": "region",
+   "pin_name": "서대문구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612114372H",
+   "title": "장기 공실이었는데…'244억' 손예진 역삼동 빌딩 반전 근황 [집코노미-핫!부동산]",
+   "time": "2026-12-11 15:29",
+   "source": "한국경제",
+   "category": "상권개발",
+   "region": "강남구",
+   "summary": "역삼동 244억 빌딩 신축 후 통임대 전환\n장기 공실 해소하고 임대 방식 변경\n강남구 역삼동 상업용 건물 사례",
+   "place": "강남구 역삼동",
+   "latlng": [
+    37.495367,
+    127.033065
+   ],
+   "pin": "place",
+   "pin_name": "역삼동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125651",
+   "title": "현대건설, 잠실 장미아파트 재건축 수주전 참여",
+   "time": "2026-12-11 15:04",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "송파구",
+   "summary": "현대건설 잠실 장미 재건축 참여\n송파구 잠실 장미1·2·3차 수주전\n조합 11일 입찰공고내고 절차 착수",
+   "place": "송파구 잠실 장미아파트",
+   "latlng": [
+    37.519285,
+    127.099558
+   ],
+   "pin": "place",
+   "pin_name": "장미1차아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125650",
+   "title": "한성숙 “한 채라도 하루라도 더 빨리 주택 공급”",
+   "time": "2026-12-11 15:02",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "정부 주택 공급 속도전 강력 주문\n인허가 및 착공 지연 사업지 밀착 관리\n주택공급 통합지원센터 개소식 개최",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121145536",
+   "title": "'한강변 대어' 잠실 장미, 재건축 시공사 찾는다…현대건설도 출사표",
+   "time": "2026-12-11 14:52",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "송파구",
+   "summary": "송파구 잠실 장미 재건축 시공사 선정\n현대건설 재건축 수주전 출사표\n한강변 대형 재건축 사업 본격화",
+   "place": "송파구 잠실 장미아파트",
+   "latlng": [
+    37.519285,
+    127.099558
+   ],
+   "pin": "place",
+   "pin_name": "장미1차아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125607",
+   "title": "“25억 넘으면 대출 싹 막힌다”...내년 주담대 역대급 ‘돈줄 죄기’",
+   "time": "2026-12-11 14:20",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "25억 초과 주담대 위험가중치 대폭 상향\n내년 1분기부터 대출 자본규제 강화\n매수세 급랭 및 주택시장 위축 우려",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125602",
+   "title": "“여기가 이런 데가 아닌데” 바글바글하던 사람들 싹 사라졌다…건물값도 ‘반토막’",
+   "time": "2026-12-11 14:14",
+   "source": "서울경제",
+   "category": "상권개발",
+   "region": "서대문구",
+   "summary": "신촌 상권 상업용 건물 경매 잇따라\n서대문구 창천동 명물거리 감정가 반토막\n대학가 상권 투자 매력 급감 영향",
+   "place": "서대문구 창천동 명물거리",
+   "latlng": [
+    37.57907,
+    126.93679
+   ],
+   "pin": "region",
+   "pin_name": "서대문구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612114197i",
+   "title": "재건축·재개발 속도 붙을까…신탁사 발목 잡던 제도 손질",
+   "time": "2026-12-11 11:35",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "",
+   "summary": "신탁 방식 정비사업 관련 제도 손질\n시공사 부도시 신탁사 고유재산 보호\n규제 완화로 재건축·재개발 속도 기대",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612113898i",
+   "title": "서대문구 연희동에 모아타운 550가구 공급 추진",
+   "time": "2026-12-11 11:16",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "서대문구",
+   "summary": "서대문구 연희동 모아타운 사업 추진\n총 550가구 규모 주택 공급 계획\n서대문구 연희동 일대 정비사업",
+   "place": "서대문구 연희동 모아타운",
+   "latlng": [
+    37.57907,
+    126.93679
+   ],
+   "pin": "region",
+   "pin_name": "서대문구",
+   "loc_v": 2
+  },
   {
    "url": "https://www.sedaily.com/article/20125521",
    "title": "HUG, 신탁사 정비사업 책임 범위 신탁재산으로 한정",
