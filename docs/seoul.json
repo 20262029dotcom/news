@@ -1,8 +1,53 @@
 {
- "updated": "2026-12-10 19:15",
+ "updated": "2026-12-11 11:25",
  "region": "서울",
- "source": "한국경제 · 서울경제",
+ "source": "서울경제 · 한국경제",
  "items": [
+  {
+   "url": "https://www.sedaily.com/article/20125521",
+   "title": "HUG, 신탁사 정비사업 책임 범위 신탁재산으로 한정",
+   "time": "2026-12-11 10:23",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "",
+   "summary": "HUG, 신탁사 정비사업대출 보증책임 범위 축소\n신탁사 고유재산 제외, 신탁재산으로 상환 한정\n신탁사 정비사업 참여 확대로 주택공급 지원",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125317",
+   "title": "수도권 민간 주택공급 속도전…조기 착공하면 미분양 기준가 최대 100%까지 매입 [코주부]",
+   "time": "2026-12-11 06:20",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "수도권 민간주택 미분양 매입확약 대상 확대\n조기 착공 등 인센티브 반영 시 최대 100% 매입\n규제지역 공공·민간택지 공급 속도전 추진",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125319",
+   "title": "강남서 시작된 고가 아파트 가격 하락세, 분당·과천까지 번졌다 [집슐랭]",
+   "time": "2026-12-11 06:05",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "강남구",
+   "summary": "서울 고가 아파트 급매물 증가로 하락세 가속\n강남 재건축 조정, 반포·잠실·한강벨트로 확산\n수도권 집값 견인하던 분당·과천도 하락 전환",
+   "place": "강남구 압구정현대아파트",
+   "latlng": [
+    37.528049,
+    127.024498
+   ],
+   "pin": "place",
+   "pin_name": "현대아파트",
+   "loc_v": 2
+  },
   {
    "url": "https://www.hankyung.com/article/2026121026061",
    "title": "37억 하던 아파트가 31억에 팔렸다…집주인들 '속앓이'",
@@ -29,6 +74,23 @@
    "latlng": null,
    "pin": "region",
    "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125355",
+   "title": "서울 집값 낙폭 더 커지고…‘준강남’ 분당·과천도 하락 전환",
+   "time": "2026-12-10 18:00",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 아파트 매매 시장 고가주택 위주 낙폭 확대\n강남권 재건축 조정이 한강벨트로 빠르게 번져\n분당·과천 등 수도권 주요 지역도 하락세 전환",
+   "place": "강남구 압구정현대아파트",
+   "latlng": [
+    37.528049,
+    127.024498
+   ],
+   "pin": "place",
+   "pin_name": "현대아파트",
    "loc_v": 2
   },
   {
@@ -94,6 +156,37 @@
    "loc_v": 2
   },
   {
+   "url": "https://www.sedaily.com/article/20125175",
+   "title": "신사역 강남대로변에 18·19층 업무·상업복합시설",
+   "time": "2026-12-10 14:28",
+   "source": "서울경제",
+   "category": "상권개발",
+   "region": "서초구",
+   "summary": "신사역 강남대로변에 18·19층 복합시설 조성\n제3종일반주거에서 일반상업지역으로 용도 상향\n서울시 도시·건축공동위 고밀·복합개발 안건 통과",
+   "place": "서초구 신사역",
+   "latlng": [
+    37.514492,
+    127.019532
+   ],
+   "pin": "place",
+   "pin_name": "투루파킹 신사역멀버리힐스점 주차장",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125166",
+   "title": "미분양 매입확약률 85~89%…일찍 착공하면 100%까지",
+   "time": "2026-12-10 14:10",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "정부, 수도권 아파트 미분양 매입확약 기준 발표\n기본 매입확약률 85~89% 적용, 조기착공 시 우대\n인센티브 최대 적용 시 100%까지 사들여",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
    "url": "https://www.hankyung.com/article/2026121013026",
    "title": "서울 집값 꺾였다는데…'전셋값은 한두 푼이냐' 쏟아진 한숨",
    "time": "2026-12-10 14:00",
@@ -101,6 +194,20 @@
    "category": "시장동향",
    "region": "",
    "summary": "서울 아파트 매매가격 2주 연속 하락\n성북·동대문·강서 등 상승폭 축소\n수도권 전셋값은 지속적인 상승세 유지",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125150",
+   "title": "서울 아파트값 2주 연속 하락…분당·과천도 약세 전환",
+   "time": "2026-12-10 14:00",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 아파트 매매가격 2주 연속 하락세 기록\n강남3구 하락폭 확대 및 한강변·도심 약세\n수도권 선호 지역인 분당·과천도 하락 전환",
    "place": "",
    "latlng": null,
    "pin": "region",
@@ -122,6 +229,37 @@
    ],
    "pin": "place",
    "pin_name": "스위스 그랜드 호텔",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125050",
+   "title": "금리 인상에 잔금 마련 부담…아파트 입주전망지수 급락",
+   "time": "2026-12-10 11:00",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 아파트 입주전망지수 1년 만에 90 하회\n고금리·매매가 하락에 잔금 마련 및 거래 차질\n전국 입주전망지수도 7개월 만에 최저 수준 기록",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125056",
+   "title": "강남 재건축 ‘마지노선’ 붕괴…압구정 1년 새 22억 뚝",
+   "time": "2026-12-10 10:31",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "강남구",
+   "summary": "압구정 현대3차 82㎡ 호가 38억 원까지 하락\n1년 만에 22억 7000만 원 하락하며 방어선 붕괴\n재초환 부담금·금리 상승 등으로 투자심리 위축",
+   "place": "강남구 압구정 현대3차",
+   "latlng": [
+    37.532358,
+    127.0326
+   ],
+   "pin": "place",
+   "pin_name": "현대3차아파트",
    "loc_v": 2
   },
   {
@@ -1884,533 +2022,6 @@
    "category": "재건축/재개발",
    "region": "",
    "summary": "서울 고가 재개발 입주권 프리미엄이 하락세다.\n아파트 매매 거래절벽으로 갈아타기 수요가 줄었다.\n공사비 상승에 따른 추가분담금 부담도 커졌다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202612025721i",
-   "title": "금천구, 독산동 공군부대 부지와 시흥동 정비사업 기대",
-   "time": "2026-12-03 18:00",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "금천구",
-   "summary": "금천구 독산동 공군부대 부지 개발이 기대된다.\n시흥동 일대 정비사업 추진이 활발하다.\n지역 내 주거 환경 개선에 대한 관심이 높다.",
-   "place": "금천구 독산동",
-   "latlng": [
-    37.468143,
-    126.899393
-   ],
-   "pin": "place",
-   "pin_name": "독산동",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122535",
-   "title": "프리미엄 수억씩 떨어져…고가 재개발 시장도 ‘흔들’",
-   "time": "2026-12-03 17:58",
-   "source": "서울경제",
-   "category": "재건축/재개발",
-   "region": "",
-   "summary": "서울 고가 재개발 입주권 프리미엄이 하락했다.\n매수 심리 위축으로 관망세가 확산 중이다.\n기존 주택 처분 지연으로 갈아타기가 어렵다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026120383281",
-   "title": "전셋집은 없어서 못 구할 판",
-   "time": "2026-12-03 17:54",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "서울 전세 가격이 0.09% 상승하며 지속된다.\n전세 매물 부족 현상이 심화되고 있다.\n당분간 수요가 공급을 웃돌 것으로 보인다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026120383301",
-   "title": "아파트 아니면 안 된다더니…\"몸테크 기꺼이 할게요\" 대반전",
-   "time": "2026-12-03 17:54",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "",
-   "summary": "서울 빌라 거래량이 10월 기준 5% 증가했다.\n재개발을 염두에 둔 몸테크 수요가 늘었다.\n아파트 외 주거지로 관심이 이동하고 있다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026120383271",
-   "title": "42억 찍었던 은마아파트마저 꺾였다…심상찮은 서울 집값",
-   "time": "2026-12-03 17:53",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "강남구",
-   "summary": "서울 아파트값이 95주 만에 하락 전환했다.\n강남 은마아파트 등 주요 단지 가격이 꺾였다.\n세금 부담과 재초환 회피 매물이 증가했다.",
-   "place": "강남구 은마아파트",
-   "latlng": [
-    37.497418,
-    127.065327
-   ],
-   "pin": "place",
-   "pin_name": "은마아파트",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122512",
-   "title": "집값 식었지만 전월세는 ‘불장’…성북·노원구 올해만 17% 올라",
-   "time": "2026-12-03 17:47",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "성북구",
-   "summary": "서울 집값 상승세는 꺾였으나 중저가는 유지된다.\n노도강, 금관구 지역은 여전히 상승세다.\n공급 부족으로 임대차 시장 불안이 지속된다.",
-   "place": "성북구",
-   "latlng": [
-    37.580797,
-    127.008636
-   ],
-   "pin": "place",
-   "pin_name": "서울한양도성 낙산구간2코스",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122507",
-   "title": "마포도 141주 만에 꺾였다…“세금·금리 압박에 조정 길어질 것”",
-   "time": "2026-12-03 17:45",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "마포구",
-   "summary": "마포구 아파트값이 141주 만에 하락했다.\n강남 3구 하락세가 한강벨트로 확산 중이다.\n세금과 금리 압박으로 조정기가 길어질 전망.",
-   "place": "마포구",
-   "latlng": [
-    37.555941,
-    126.924264
-   ],
-   "pin": "place",
-   "pin_name": "홍대걷고싶은거리",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122506",
-   "title": "‘불패’ 서울 집값, 95주 만에 하락",
-   "time": "2026-12-03 17:45",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "서울 아파트값이 95주 만에 하락세로 돌아섰다.\n고강도 규제와 금리 인상이 직격탄이 되었다.\n2년 가까운 상승세가 변곡점을 맞았다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026120382701",
-   "title": "집값 95주만에 하락…전셋값 95주째 상승",
-   "time": "2026-12-03 17:40",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "서울 집값은 하락했으나 전셋값은 상승 중이다.\n강남 3구 하락세가 한강벨트로 번지고 있다.\n재초환 회피 매물이 늘며 시장이 불안하다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026120380791",
-   "title": "자금조달 부담에…도심복합사업 줄줄이 유찰",
-   "time": "2026-12-03 17:15",
-   "source": "한국경제",
-   "category": "토지/개발",
-   "region": "중랑구",
-   "summary": "도심복합사업이 자금조달 문제로 유찰된다.\n상봉, 불광 등 주요 사업지 무응찰이 발생했다.\n주택 공급 차질에 대한 우려가 커지고 있다.",
-   "place": "중랑구 상봉동",
-   "latlng": [
-    37.596769,
-    127.088754
-   ],
-   "pin": "place",
-   "pin_name": "상봉동",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026120380731",
-   "title": "내년 호텔·데이터센터 유망…수도권 물류센터 공실률 하락",
-   "time": "2026-12-03 17:14",
-   "source": "한국경제",
-   "category": "상권개발",
-   "region": "",
-   "summary": "내년 호텔과 데이터센터 시장이 유망하다.\n수도권 물류센터 공실률이 하락세다.\n신축 오피스 위주로 임대료 상승이 예상된다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026120380751",
-   "title": "'공사비 해결' 방배13·수색8, 연내 착공",
-   "time": "2026-12-03 17:13",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "서초구",
-   "summary": "방배13구역과 수색8구역이 연내 착공한다.\n공사비 갈등을 해결하고 사업을 재개했다.\n조합과 시공사가 공사비 합의에 도달했다.",
-   "place": "서초구 방배13구역",
-   "latlng": [
-    37.477978,
-    126.993443
-   ],
-   "pin": "place",
-   "pin_name": "방배13구역",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202612037587i",
-   "title": "주민 동의율 75% 넘겼다…개봉동 모아타운 선정 여부 촉각",
-   "time": "2026-12-03 16:27",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "구로구",
-   "summary": "구로구 개봉동 모아타운 주민 동의율 75% 달성.\n주민제안서를 제출하고 선정 여부를 기다린다.\n노후 주택 정비에 대한 기대감이 높다.",
-   "place": "구로구 개봉동",
-   "latlng": [
-    37.493012,
-    126.857747
-   ],
-   "pin": "place",
-   "pin_name": "개봉동",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122426",
-   "title": "홍지선, 서울 집값 하락에 “달아올랐던 시장 제 속도 찾아”",
-   "time": "2026-12-03 16:17",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "국토부 장관이 서울 집값 하락을 언급했다.\n시장이 제 속도를 찾아가는 과정이라 평가했다.\n공급 확대와 시장 안정에 집중할 계획이다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202612037748i",
-   "title": "SM그룹, 서울 정비사업 첫 수주…현저동에 362가구 조성",
-   "time": "2026-12-03 15:42",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "서대문구",
-   "summary": "SM그룹이 서울 정비사업을 첫 수주했다.\n서대문구 현저동에 362가구를 조성한다.\n정비사업 시장 진출을 본격화한다.",
-   "place": "서대문구 현저동",
-   "latlng": [
-    37.573785,
-    126.954072
-   ],
-   "pin": "place",
-   "pin_name": "현저동",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122403",
-   "title": "HUG, 인허가와 PF보증 동시 진행...심사 2개월 단축",
-   "time": "2026-12-03 15:41",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "HUG가 PF보증 심사 기간을 단축했다.\n인허가와 보증 심사를 통합해 2개월 줄였다.\n신속한 주택 공급을 위한 조치이다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026120374106",
-   "title": "데이터센터 허가, 지방이 수도권 앞질렀다…부지값 가르는 '전력'",
-   "time": "2026-12-03 14:40",
-   "source": "한국경제",
-   "category": "상권개발",
-   "region": "",
-   "summary": "데이터센터 건축허가가 지방이 수도권을 앞질렀다.\n전력 확보가 사업성과 부지값을 결정한다.\n지중 전력선 비용 등 인프라가 중요하다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122313",
-   "title": "신영에셋 “내년 상업용부동산 우량 자산·기관투자 중심 재편”",
-   "time": "2026-12-03 14:13",
-   "source": "서울경제",
-   "category": "상권개발",
-   "region": "",
-   "summary": "내년 상업용 부동산은 우량 자산 위주로 재편된다.\n기관투자 중심의 선별적 투자가 이어질 전망.\n오피스, 물류센터 등 5개 섹터가 유망하다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026120366196",
-   "title": "서울 아파트값 95주 만에 꺾였다…강남 '급급급매'까지 속출",
-   "time": "2026-12-03 14:00",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "강남구",
-   "summary": "서울 아파트값이 95주 만에 하락했다.\n강남 3구와 한강벨트 위주로 하락세다.\n외곽 지역은 상승폭이 둔화되는 추세다.",
-   "place": "강남구",
-   "latlng": [
-    37.509111,
-    127.048929
-   ],
-   "pin": "place",
-   "pin_name": "서울선릉과정릉",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122293",
-   "title": "서울 집값 95주 만에 하락 전환…고강도 대출 규제에 금리 인상 직격탄",
-   "time": "2026-12-03 14:00",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "마포구",
-   "summary": "서울 아파트값이 95주 만에 하락 전환했다.\n강남 3구에서 마용성으로 하락세가 확산 중이다.\n대출 규제와 금리 인상이 주요 원인이다.",
-   "place": "마포구",
-   "latlng": [
-    37.555941,
-    126.924264
-   ],
-   "pin": "place",
-   "pin_name": "홍대걷고싶은거리",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122232",
-   "title": "국토부 내년 예산 역대 최대 69.4조…공적주택에만 30.5조 투입",
-   "time": "2026-12-03 11:37",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "국토부 내년 예산이 역대 최대 규모다.\n공적주택 공급에 30조 원 이상 투입한다.\n21만 8천 가구 공급을 목표로 한다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202612036489i",
-   "title": "공사비 두 배 올려달라던 방배13구역…서울시 중재로 평당 192만원 낮췄다",
-   "time": "2026-12-03 11:15",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "서초구",
-   "summary": "방배13구역 공사비 갈등이 해결되었다.\n서울시 중재로 평당 192만 원을 낮췄다.\n사업 정상화에 속도가 붙을 전망이다.",
-   "place": "서초구 방배13구역",
-   "latlng": [
-    37.477978,
-    126.993443
-   ],
-   "pin": "place",
-   "pin_name": "방배13구역",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122219",
-   "title": "공사비 갈등 풀었다…방배13·수색8 정비사업 재개 속도",
-   "time": "2026-12-03 11:15",
-   "source": "서울경제",
-   "category": "재건축/재개발",
-   "region": "서초구",
-   "summary": "방배13구역과 수색8구역 정비사업이 재개된다.\n서울시 중재로 공사비 증액 갈등을 풀었다.\n방배13구역은 연내 착공을 추진한다.",
-   "place": "서초구 방배13구역",
-   "latlng": [
-    37.477978,
-    126.993443
-   ],
-   "pin": "place",
-   "pin_name": "방배13구역",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122207",
-   "title": "서울시 정비사업 평가 최우수상은 ‘112일 기록’ 송파구…최우수 사업장은?",
-   "time": "2026-12-03 10:57",
-   "source": "서울경제",
-   "category": "재건축/재개발",
-   "region": "송파구",
-   "summary": "송파구 송파한양1차가 조합설립인가를 받았다.\n신청 사흘 만에 인가되어 최단 기록을 세웠다.\n송파구가 정비사업 평가에서 1위를 차지했다.",
-   "place": "송파구 송파한양1차",
-   "latlng": [
-    37.506021,
-    127.11424
-   ],
-   "pin": "place",
-   "pin_name": "한양1차아파트",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122200",
-   "title": "아내가 9억 짜리 두 채 보유하면 종부세 부과, 부부가 한 채씩 가지면 비과세…인별 과세 형평성 논란",
-   "time": "2026-12-03 10:43",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "종부세 인별 과세 체계가 형평성 논란이다.\n부부 공동 소유와 단독 소유 간 세금 차이가 있다.\n기본공제 방식에 따른 조세 불균형 문제다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122185",
-   "title": "‘재초환’ 대상 34.2% 비서울…뿔난 지방 재건축 조합 집회 예고",
-   "time": "2026-12-03 10:30",
-   "source": "서울경제",
-   "category": "재건축/재개발",
-   "region": "",
-   "summary": "재초환 폐지 요구가 전국으로 확산 중이다.\n지방 재건축 조합들이 집회를 예고했다.\n가구당 수천만 원의 부담금이 갈등 요인이다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202612036458i",
-   "title": "조합설립인가 사흘 만에 처리…송파구, 서울 정비사업 평가 1위",
-   "time": "2026-12-03 09:33",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "송파구",
-   "summary": "송파구가 서울 정비사업 평가에서 1위다.\n조합설립인가를 사흘 만에 처리하는 성과를 냈다.\n신속한 행정 지원이 사업 속도를 높였다.",
-   "place": "송파구",
-   "latlng": [
-    37.511131,
-    127.09812
-   ],
-   "pin": "place",
-   "pin_name": "롯데월드 어드벤처",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202612036404i",
-   "title": "공실 넘쳐나던 곳인데…부동산 큰손들 수천억씩 쏟아붓는 이유",
-   "time": "2026-12-03 09:28",
-   "source": "한국경제",
-   "category": "상권개발",
-   "region": "",
-   "summary": "수도권 물류센터에 투자가 몰리고 있다.\n공급 절벽으로 인해 우량 자산 가치가 상승했다.\n큰손들이 수천억 원을 투자하고 있다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026120363436",
-   "title": "10년 만에 씨마른 서울 전세…무주택자는 어디로",
-   "time": "2026-12-03 09:24",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "서울 전세 매물이 10년 만에 씨가 말랐다.\n전세난으로 무주택자의 주거 불안이 커졌다.\n공급 부족이 장기화될 우려가 있다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202611261186i",
-   "title": "“무조건 큰 단지?”…숫자 뒤에 숨은 대단지 공식",
-   "time": "2026-12-03 08:00",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "대단지 아파트에 대한 프리미엄이 강해진다.\n입지와 관리비 등은 꼼꼼히 따져봐야 한다.\n단순 규모만 보고 결정해서는 안 된다.",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122071",
-   "title": "김포~강남 직결·위례신사선 하남 연장에 출근길 바뀌나[코주부]",
-   "time": "2026-12-03 06:49",
-   "source": "서울경제",
-   "category": "도로확장",
-   "region": "강남구",
-   "summary": "GTX-D 노선이 국가철도망 계획에 포함됐다.\n김포에서 강남까지 환승 없이 연결된다.\n위례신사선 하남 연장도 추진될 예정이다.",
-   "place": "강남구",
-   "latlng": [
-    37.509111,
-    127.048929
-   ],
-   "pin": "place",
-   "pin_name": "서울선릉과정릉",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122014",
-   "title": "깊어지는 거래절벽...11월 서울 집합건물 매매 30% 뚝",
-   "time": "2026-12-03 06:43",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "강남구",
-   "summary": "11월 서울 집합건물 매매가 30% 감소했다.\n20개월 만에 최저치를 기록하며 거래절벽이다.\n강남구도 400건 미만으로 거래가 줄었다.",
-   "place": "강남구",
-   "latlng": [
-    37.509111,
-    127.048929
-   ],
-   "pin": "place",
-   "pin_name": "서울선릉과정릉",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122067",
-   "title": "달랑 아파트 한 채 있는데 “종부세 1524만원”…어디 살길래 “제발 집값 좀 잡아주세요”",
-   "time": "2026-12-03 06:23",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "송파구",
-   "summary": "서울 잠실 아파트 종부세 고지서가 화제다.\n1주택자 종부세 부담이 전년보다 늘었다.\n세금 부담에 대한 실수요자 불만이 크다.",
-   "place": "송파구 잠실",
-   "latlng": [
-    37.511131,
-    127.09812
-   ],
-   "pin": "place",
-   "pin_name": "롯데월드 어드벤처",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20122008",
-   "title": "공공이 ‘세 낀 아파트’도 산다…무주택자에 최장 20년 임대 [집슐랭]",
-   "time": "2026-12-03 05:15",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "정부가 도심 기존 주택을 매입해 임대한다.\n최장 20년간 시세보다 낮게 공급할 계획이다.\n아파트도 매입 대상에 포함해 공급을 늘린다.",
    "place": "",
    "latlng": null,
    "pin": "region",

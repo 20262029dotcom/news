@@ -1,8 +1,76 @@
 {
- "updated": "2026-12-10 19:14",
+ "updated": "2026-12-11 11:24",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745089",
+   "title": "국토부 “인천공항 5단계 확장 ‘의도적 제외’ 사실 아냐...항공수요·공역 등 고려해 시기 정할 것”",
+   "time": "2026-12-11 10:23",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천 중구",
+   "summary": "국토부가 인천공항 5단계 확장 의도적 제외 보도를 반박함\n제7차 공항개발 종합계획에 5단계 사업을 포함했다고 밝힘\n항공수요와 공역 여건 등을 고려해 추진 시기를 정할 예정",
+   "place": "인천 중구 인천국제공항",
+   "latlng": [
+    37.47354,
+    126.62141
+   ],
+   "pin": "region",
+   "pin_name": "인천 중구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745065",
+   "title": "인천 가현구역 도시개발 주도권 갈등…30일 조합 임시총회",
+   "time": "2026-12-10 17:44",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천 서구",
+   "summary": "인천 대곡동 가현구역 도시개발사업이 집행부 갈등을 겪음\n대곡동 일원에 공동주택 6천500가구를 환지 방식으로 조성함\n조합원 간 갈등으로 오는 30일 임시총회가 열릴 예정임",
+   "place": "인천 서구 가현구역",
+   "latlng": [
+    37.545,
+    126.676
+   ],
+   "pin": "region",
+   "pin_name": "인천 서구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745006",
+   "title": "인천 아파트값 하락세 지속...연수·부평구만 소폭 상승",
+   "time": "2026-12-10 14:00",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "인천 연수구",
+   "summary": "인천지역 주간 아파트값이 2주 연속 하락세를 나타냄\n제물포구와 남동구 주요 단지 위주로 집값이 떨어짐\n연수구와 부평구는 소폭 상승세를 유지함",
+   "place": "",
+   "latlng": [
+    37.4098,
+    126.6787
+   ],
+   "pin": "region",
+   "pin_name": "인천 연수구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744973",
+   "title": "“한남정맥 42ｍ 절토안 철회하라”…인천 시민단체, 봉오~경명도로 재검토 촉구",
+   "time": "2026-12-10 10:15",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천 계양구",
+   "summary": "시민단체가 봉오~경명도로 42m 절토안 철회를 촉구함\n계양구 효성동과 서구 공촌동을 잇는 2.94km 도로 사업임\n환경 영향 재검토와 터널 및 절토 구간 계획 철회를 요구함",
+   "place": "인천 계양구 효성동",
+   "latlng": [
+    37.532409,
+    126.712126
+   ],
+   "pin": "place",
+   "pin_name": "효성동",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363744952",
    "title": "[사설] 경인선 지하화에 거는 기대",
@@ -856,139 +924,6 @@
    ],
    "pin": "region",
    "pin_name": "인천 서구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744404",
-   "title": "[사설] 결국 실거주 중심 세제로 개편된 종합부동산세",
-   "time": "2026-12-03 19:00",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "",
-   "summary": "1세대 1주택자 종부세 실거주 차등 적용\n실거주자 공제액 12억에서 14억으로 상향\n장기보유특별공제 거주소득공제로 개편",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744442",
-   "title": "LH 경기북부, 구리갈매역세권 단독주택 등 125필지 공급",
-   "time": "2026-12-03 18:35",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "구리시",
-   "summary": "구리갈매역세권 단독주택용지 112필지 공급\n주거전용 및 점포겸용 용지 총 125필지\n갈매역 인근 위치해 실수요자 관심 집중",
-   "place": "구리시 구리갈매역세권",
-   "latlng": [
-    37.639584,
-    127.115187
-   ],
-   "pin": "place",
-   "pin_name": "구리갈매역세권 공공주택지구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744440",
-   "title": "800만 명의 일상에 스며들다…스타필드 빌리지 운정의 ‘첫돌’",
-   "time": "2026-12-03 18:33",
-   "source": "중부일보",
-   "category": "상권개발",
-   "region": "파주시",
-   "summary": "스타필드 빌리지 운정 개장 1주년 기록\n누적 방문객 800만 명 돌파하며 지역 명소\n쇼핑·문화·근린생활시설 결합한 플랫폼",
-   "place": "파주시 스타필드 빌리지 운정",
-   "latlng": [
-    37.727926,
-    126.764707
-   ],
-   "pin": "place",
-   "pin_name": "스타필드 빌리지 운정",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744393",
-   "title": "인천 검단구, 금연아파트 51곳 안내 현판 정비…보건소 명칭 변경",
-   "time": "2026-12-03 15:50",
-   "source": "중부일보",
-   "category": "재건축/재개발",
-   "region": "인천 서구",
-   "summary": "인천 검단구 금연아파트 51곳 현판 정비\n행정체제 개편에 따른 보건소 명칭 변경\n공동주택 내 공용공간 금연구역 관리 강화",
-   "place": "인천 서구 검단구",
-   "latlng": [
-    37.563001,
-    126.606566
-   ],
-   "pin": "place",
-   "pin_name": "검단구지방재정의숲",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744386",
-   "title": "김은혜, KTX 오리역 신설·GTX-F 정자역 유치…핵심 공약 결실 눈앞",
-   "time": "2026-12-03 15:44",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "성남시",
-   "summary": "KTX 오리역 신설 및 GTX-F 정자역 유치\n제5차 국가철도망 구축계획안에 신규 반영\n수서~평택 복복선화로 추진 기반 마련",
-   "place": "성남시 분당구 오리역",
-   "latlng": [
-    37.339831,
-    127.108949
-   ],
-   "pin": "place",
-   "pin_name": "오리역 수인분당선",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744361",
-   "title": "부천 전통시장·골목상권 35곳 ‘통큰 세일’…최대 20% 환급",
-   "time": "2026-12-03 13:33",
-   "source": "중부일보",
-   "category": "상권개발",
-   "region": "부천시",
-   "summary": "부천 전통시장·골목상권 35곳 할인행사\n4일부터 10일까지 경기 살리기 통큰 세일\n부천페이 결제 시 최대 20% 환급 혜택",
-   "place": "부천시",
-   "latlng": [
-    37.499938,
-    126.744135
-   ],
-   "pin": "place",
-   "pin_name": "웅진플레이도시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744356",
-   "title": "양주경찰서, 겨울철 폭설·도로결빙 대비 취약구간 집중 점검",
-   "time": "2026-12-03 13:03",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "양주시",
-   "summary": "겨울철 폭설·도로결빙 대비 안전점검 실시\n서재말교차로 등 취약구간 시설물 확인\n관계기관 비상연락체계 구축 및 대응 강화",
-   "place": "양주시 서재말교차로",
-   "latlng": [
-    37.838607,
-    127.079769
-   ],
-   "pin": "place",
-   "pin_name": "서재말교차로",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744322",
-   "title": "[분양] 동일토건, ‘용인반도체클러스터 동일하이빌 파크밸리 2단지’ 12월 4일 견본주택 오픈",
-   "time": "2026-12-03 09:08",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "용인시",
-   "summary": "용인반도체클러스터 동일하이빌 2단지 분양\n분양가상한제 적용으로 합리적 가격 책정\n비규제지역으로 전국 청약 가능 단지",
-   "place": "용인시 처인구 원삼면",
-   "latlng": [
-    37.166611,
-    127.313205
-   ],
-   "pin": "place",
-   "pin_name": "원삼면",
    "loc_v": 2
   }
  ]
