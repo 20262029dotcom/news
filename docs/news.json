@@ -1,8 +1,25 @@
 {
- "updated": "2026-12-12 11:15",
+ "updated": "2026-12-12 20:46",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745126",
+   "title": "용인특례시, 철도기금 조례안 입법예고...최대 1조원 규모 조성 ‘시동’",
+   "time": "2026-12-12 17:01",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "용인시",
+   "summary": "용인시 최대 1조 원 규모 철도기금 조례안 입법예고\n철도망 확충 및 주요 철도사업 재정 기반 선제 마련\n광역·도시철도 시비 분담 및 용인경전철 교체 준비",
+   "place": "",
+   "latlng": [
+    37.24057,
+    127.17856
+   ],
+   "pin": "region",
+   "pin_name": "용인시",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363745114",
    "title": "박찬대, 대광위에 ‘대장홍대선 계양역 연장’ 최종 의견 제출…갈등 딛고 속도전",
