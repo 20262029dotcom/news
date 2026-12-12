@@ -1,8 +1,59 @@
 {
- "updated": "2026-12-11 20:27",
+ "updated": "2026-12-12 11:15",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745114",
+   "title": "박찬대, 대광위에 ‘대장홍대선 계양역 연장’ 최종 의견 제출…갈등 딛고 속도전",
+   "time": "2026-12-11 18:10",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천 계양구",
+   "summary": "박찬대 시장이 대장홍대선 계양역 연장안을 대광위에 최종 제출함.\n3기 신도시 계양테크노밸리의 교통 공백 해소를 위해 추진됨.\n계양역 연결 및 재원 분담 협의가 본격화될 것으로 전망됨.",
+   "place": "인천 계양구 계양역",
+   "latlng": [
+    37.571771,
+    126.736274
+   ],
+   "pin": "place",
+   "pin_name": "계양역 공항철도",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745106",
+   "title": "구리 수택A구역, 전국 최초 민간 도심복합개발 본격화",
+   "time": "2026-12-11 14:54",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "구리시",
+   "summary": "구리시 수택A구역 도심복합개발사업 입안제안이 수용됨.\n전국 최초 민간 주도 도심복합개발로 최고 49층 아파트가 들어섬.\n주택 공급과 함께 교통 및 공원 등 도시기반시설이 확장됨.",
+   "place": "구리시 수택A구역",
+   "latlng": [
+    37.598307,
+    127.144247
+   ],
+   "pin": "place",
+   "pin_name": "수택A구역재개발정비산업사무소",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745095",
+   "title": "경기도 3기 신도시 입주 코앞… 교통대책 93% 착공도 못했다",
+   "time": "2026-12-11 13:32",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "부천시",
+   "summary": "경기도 3기 신도시 입주를 앞두고 광역교통대책 93%가 미착공 상태임.\n내년 부천대장·고양창릉을 시작으로 17만5천 가구가 공급될 예정임.\n교통망 부족과 자족용지 미분양으로 베드타운화 우려가 제기됨.",
+   "place": "부천시 부천대장지구",
+   "latlng": [
+    37.537571,
+    126.776106
+   ],
+   "pin": "place",
+   "pin_name": "부천대장 공공주택지구",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363745089",
    "title": "국토부 “인천공항 5단계 확장 ‘의도적 제외’ 사실 아냐...항공수요·공역 등 고려해 시기 정할 것”",
@@ -805,125 +856,6 @@
    ],
    "pin": "place",
    "pin_name": "흥천농협 로컬푸드복합문화센터(2026년 예정)",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744500",
-   "title": "인천발 KTX 공항 연장, 국가철도망 계획안 반영…김찬진 제물포구청장 환영",
-   "time": "2026-12-04 17:29",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "인천 중구",
-   "summary": "인천발 KTX 공항 연장 제5차 국가철도망 계획안 반영\n김찬진 제물포구청장 국토부에 사전 건의하며 환영\n인천공항과 전국 주요 도시 간 철도 접근성 개선 기대",
-   "place": "인천 중구 인천국제공항",
-   "latlng": [
-    37.47354,
-    126.62141
-   ],
-   "pin": "region",
-   "pin_name": "인천 중구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744498",
-   "title": "“경기남부광역철도 반영 기쁨을 ‘개통 감동’으로”… 수원·용인 도의원 환영",
-   "time": "2026-12-04 17:07",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "수원시",
-   "summary": "경기남부광역철도 제5차 국가철도망 구축계획안 반영\n수원·용인 지역 경기도의원들 적극 환영 의사 밝혀\n서울~성남~용인~수원~화성 연결 50.7㎞ 철도망 구축",
-   "place": "수원시 경기남부광역철도",
-   "latlng": [
-    37.26333,
-    127.02875
-   ],
-   "pin": "region",
-   "pin_name": "수원시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744479",
-   "title": "의정부시, 8호선 연장·GTX-F 국가계획안 동시 반영",
-   "time": "2026-12-04 15:05",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "의정부시",
-   "summary": "지하철 8호선 의정부 연장 및 GTX-F 국가계획안 반영\n제5차 국가철도망 구축계획 공청회서 주요 과제로 포함\n경기북부 철도 접근성 및 수도권 출퇴근 편의 개선 기대",
-   "place": "의정부시 8호선 연장선",
-   "latlng": [
-    37.73807,
-    127.03397
-   ],
-   "pin": "region",
-   "pin_name": "의정부시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744471",
-   "title": "민주당 경기도당, 경기남부광역철도 국가철도망 계획안 반영 환영…“개통까지 책임질 것”",
-   "time": "2026-12-04 14:16",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "수원시",
-   "summary": "경기남부광역철도 및 GTX-D·E·F 국가철도망 계획 반영\n민주당 경기도당 개통까지 책임지고 추진 의지 표명\n수도권 외곽 주민 서울 접근성 향상 및 출퇴근 부담 경감",
-   "place": "수원시 경기도의회",
-   "latlng": [
-    37.288841,
-    127.054221
-   ],
-   "pin": "place",
-   "pin_name": "경기도의회",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744466",
-   "title": "추미애 경기지사 “제1호 공약 교통혁신 성과… GTX-D·E·F 등 29개 사업 신규 반영”",
-   "time": "2026-12-04 13:46",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "수원시",
-   "summary": "GTX-D·E·F 등 경기도 철도사업 29개 국가계획 반영\n추미애 지사 1호 공약인 교통혁신의 가시적 성과로 평가\n국토부·기획예산처 장관 설득으로 도내 철도망 확충 결실",
-   "place": "수원시 경기도청",
-   "latlng": [
-    37.289006,
-    127.053461
-   ],
-   "pin": "place",
-   "pin_name": "경기도청",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744460",
-   "title": "고양신사선·고양은평선 일산 연장, 제5차 국가철도망 계획안 반영",
-   "time": "2026-12-04 11:23",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "고양시",
-   "summary": "고양신사선 및 고양은평선 일산 연장 국가철도망 반영\n식사·풍동 소외 해소 및 삼송·신원 강남 접근성 강화\n인천2호선 고양 연장 사업도 차기 국가계획에 포함",
-   "place": "고양시 일산동구 식사동",
-   "latlng": [
-    37.67734,
-    126.813707
-   ],
-   "pin": "place",
-   "pin_name": "식사동",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744456",
-   "title": "인천 건의 5개 철도 노선, 제5차 국가철도망 계획 전원 입성",
-   "time": "2026-12-04 10:34",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "인천 서구",
-   "summary": "인천시 건의 5개 철도 노선 제5차 국가철도망 계획 반영\nGTX-D·E 및 인천발 KTX 공항 연장 신규사업 포함\n대장홍대선 청라 연장선과 인천신항선은 추가검토사업 선정",
-   "place": "인천 서구 청라국제도시",
-   "latlng": [
-    37.545,
-    126.676
-   ],
-   "pin": "region",
-   "pin_name": "인천 서구",
    "loc_v": 2
   }
  ]
