@@ -1,8 +1,262 @@
 {
- "updated": "2026-12-13 09:58",
+ "updated": "2026-12-13 18:33",
  "region": "서울",
- "source": "서울경제 · 한국경제",
+ "source": "한국경제 · 서울경제",
  "items": [
+  {
+   "url": "https://www.hankyung.com/article/2026121367581",
+   "title": "불안 증폭 vs 시장 척도…'주간 집값 통계' 수술대 오르나",
+   "time": "2026-12-13 18:03",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "한국부동산원 주간 가격동향 조사 존폐 기로\n아파트값 변동 시마다 통계 신뢰성 논란\n정부 통계 개편 및 공론화 움직임 본격화",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20126125",
+   "title": "압구정2구역 60평대 희망자 40% 미달…30평대는 수요 초과",
+   "time": "2026-12-13 18:01",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "강남구",
+   "summary": "압구정2구역 조합원 평형 선호도 조사 결과\n60평대 희망자 40% 미달로 수요 감소\n중대형보다 실속 있는 중소형 선호 뚜렷",
+   "place": "강남구 압구정2구역",
+   "latlng": [
+    37.5177,
+    127.0473
+   ],
+   "pin": "region",
+   "pin_name": "강남구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121367571",
+   "title": "한국부동산원-KB부동산, 엇갈리는 통계 왜",
+   "time": "2026-12-13 18:00",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "한국부동산원과 KB부동산 통계 격차 발생\n두 기관의 집값 통계 수치 엇갈림\n실수요자들의 시장 판단 혼란 가중",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20126124",
+   "title": "뒤바뀐 금리 인상기 매수 공식…30대 버티고 40대 발 뺐다",
+   "time": "2026-12-13 17:59",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "금리 인상기 매수 주체 변화 발생\n30대 매수세 유지하고 40대 관망세 전환\n전월세 가격 상승으로 인한 내 집 마련 수요",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20126113",
+   "title": "‘서초 롯데캐슬 아트팰리스’ 등 전국 8곳 1821가구 청약 [분양캘린더]",
+   "time": "2026-12-13 17:54",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "서초구",
+   "summary": "12월 셋째 주 전국 8개 단지 청약 진행\n수도권 물량 90% 이상 집중 공급\n분양가상한제 적용 서초 단지 관심 집중",
+   "place": "서초구 서초 롯데캐슬 아트팰리스",
+   "latlng": [
+    37.482344,
+    127.016626
+   ],
+   "pin": "place",
+   "pin_name": "서초롯데캐슬아트팰리스아파트 (2027년02월예정)",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20126106",
+   "title": "고금리·세금·분담금 3중 악재…‘큰 집’의 추락",
+   "time": "2026-12-13 17:51",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "대출 규제 및 금리 인상으로 중대형 위축\n분양가 상승과 보유세 부담 가중\n큰 집 대신 작은 집 선택하는 다운사이징",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121367691",
+   "title": "'전·월세 안전판' 민간임대 착공 40% 급감",
+   "time": "2026-12-13 17:50",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "민간임대주택 착공 실적 40% 급감\n공사비 상승으로 인한 사업 수익성 악화\n주택 공급 감소로 인한 시장 불안 우려",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20126098",
+   "title": "국토장관 “서울 주택시장 안정 아냐”…토허제 연장 무게",
+   "time": "2026-12-13 17:47",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "서울",
+   "summary": "서울 집값 하락세에도 안정 판단은 일러\n매입임대주택 활용한 공급 속도 제고\n토지거래허가구역 연장 가능성 시사",
+   "place": "",
+   "latlng": [
+    37.56668,
+    126.97829
+   ],
+   "pin": "region",
+   "pin_name": "서울",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121367011",
+   "title": "서울 올 민간임대 착공 142가구뿐…주거 불안 커진다",
+   "time": "2026-12-13 17:24",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "서울",
+   "summary": "서울 민간임대 착공 물량 142가구 불과\n공사비 상승으로 인한 수익성 악화\n전월세 시장 불안 가중 우려",
+   "place": "",
+   "latlng": [
+    37.56668,
+    126.97829
+   ],
+   "pin": "region",
+   "pin_name": "서울",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121367021",
+   "title": "기업형 임대주택 속도 못내는 까닭",
+   "time": "2026-12-13 17:23",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "기업형 임대주택 사업 추진 난항\n취득세 중과 등 세금 부담 가중\n임대료 인상 및 매각 제한으로 수익성 저하",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121367031",
+   "title": "홍지선 \"서울 집값, 안정세 정착됐단 판단 일러\"…토허제 재지정에 무게",
+   "time": "2026-12-13 17:23",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "서울",
+   "summary": "서울 집값 안정세 판단 시기상조\n내년 매입임대 6.3만 가구 공급 계획\n토지거래허가구역 재지정 검토 중",
+   "place": "",
+   "latlng": [
+    37.56668,
+    126.97829
+   ],
+   "pin": "region",
+   "pin_name": "서울",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121366941",
+   "title": "서울은 꺾였는데…군포·의왕 아파트값 뜀박질",
+   "time": "2026-12-13 17:19",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "강남구",
+   "summary": "서울 집값 하락세와 달리 경기 일부 강세\n군포·의왕 등 수도권 아파트값 상승\n강남구 대치 미도 아파트 신고가 거래",
+   "place": "강남구 대치 미도아파트",
+   "latlng": [
+    37.493393,
+    127.067353
+   ],
+   "pin": "place",
+   "pin_name": "한보미도맨션1,2차아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121365397",
+   "title": "\"아들·딸에 집 6채씩 줬다\"…윤문식, 재혼 전 재산 나눈 이유",
+   "time": "2026-12-13 14:40",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "서울",
+   "summary": "서울 주택 증여 및 상속 자금 5조 돌파\n재혼 등 가족 관계 변화에 따른 사전 증여\n자산 이전 수요 지속적 증가",
+   "place": "",
+   "latlng": [
+    37.56668,
+    126.97829
+   ],
+   "pin": "region",
+   "pin_name": "서울",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121364827",
+   "title": "李 \"나라 망치는 불법 투기 행위, 투기이익 이상 환수하겠다\"",
+   "time": "2026-12-13 13:31",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "서울",
+   "summary": "불법 투기 행위 처벌 전담 기구 설치\n투기 이익 이상 환수 방침 발표\n서울 주요 지역 내년 종부세 감소 예상",
+   "place": "",
+   "latlng": [
+    37.56668,
+    126.97829
+   ],
+   "pin": "region",
+   "pin_name": "서울",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121135536",
+   "title": "\"보증금 1000만원에 월세 30만원\"…강남 아파트에 무슨 일이 [이송렬의 부동산한입]",
+   "time": "2026-12-13 12:00",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "강남구",
+   "summary": "강남 고가 아파트 신고가 경신 지속\n개포주공6·7단지 이주 등 정비사업 진행\n청담르엘 등 신축 단지 관리 이슈 발생",
+   "place": "강남구 도곡동 타워팰리스",
+   "latlng": [
+    37.488223,
+    127.054437
+   ],
+   "pin": "place",
+   "pin_name": "타워팰리스1차아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121363157",
+   "title": "유재석, 현금 198억에 강남 땅 두 곳 사더니…이유 있었다 [집코노미-핫!부동산]",
+   "time": "2026-12-13 10:49",
+   "source": "한국경제",
+   "category": "상권개발",
+   "region": "강남구",
+   "summary": "강남 논현동 일대 토지 및 건물 매입\n두 필지 합쳐 신축 건물 개발 추진\n소속사 사옥 이전 가능성 제기",
+   "place": "강남구 논현동",
+   "latlng": [
+    37.512645,
+    127.030155
+   ],
+   "pin": "place",
+   "pin_name": "논현동",
+   "loc_v": 2
+  },
   {
    "url": "https://www.sedaily.com/article/20125958",
    "title": "“월세 인상폭 5%로 제한돼 있는데, 집주인이 한 방에 33% 올려달라네요”",
@@ -11,6 +265,37 @@
    "category": "시장동향",
    "region": "",
    "summary": "계약갱신요구권 행사 시 월세 인상률 5% 제한\n기존 월세 60만 원에서 80만 원으로 인상 요구\n임대차법 상 증액 제한 둘러싼 임대인·임차인 갈등",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121361127",
+   "title": "100억에 압구정 아파트 입성한 김동현…석 달 만에 무슨 일? [집코노미-핫!부동산]",
+   "time": "2026-12-13 07:55",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "강남구",
+   "summary": "압구정 아파트 매수 후 시장 분위기 변화\n대출 활용 레버리지 투자 여건 악화\n고가 아파트 시장의 투자 심리 위축",
+   "place": "강남구 압구정동",
+   "latlng": [
+    37.530669,
+    127.030809
+   ],
+   "pin": "place",
+   "pin_name": "압구정동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612113761i",
+   "title": "정부 말만 믿고 임대주택 했는데…양도세 폭탄이라고요? [김용우의 각개전투]",
+   "time": "2026-12-13 07:00",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "임대주택 사업자 양도세 중과 주의 필요\n법정 기한 내 처분 시 중과 배제 혜택\n조정대상지역 매입임대 비과세 특례 유지",
    "place": "",
    "latlng": null,
    "pin": "region",
