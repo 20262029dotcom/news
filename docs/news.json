@@ -1,8 +1,90 @@
 {
- "updated": "2026-12-14 09:38",
+ "updated": "2026-12-14 18:54",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745293",
+   "title": "노선 따라 두 갈래로 나뉜 대장홍대선 연장 요구… 이틀 연속 시청 앞 집회 예고",
+   "time": "2026-12-14 17:10",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천 계양구",
+   "summary": "대장홍대선 인천 연장 요구 시위 이틀간 예고\n계양신도시 및 작전·효성동 노선 따라 입장 갈려\n인천시 수천억 원 시비 부담 재정 딜레마 직면",
+   "place": "계양구 계양신도시",
+   "latlng": [
+    37.554489,
+    126.760212
+   ],
+   "pin": "place",
+   "pin_name": "인천계양 테크노밸리 공공주택지구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745292",
+   "title": "안양시, ‘시청사 부지 기업허브 조성사업 설명회’ 개최",
+   "time": "2026-12-14 17:09",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "안양시 동안구",
+   "summary": "안양시 시청사 부지 기업허브 조성 설명회 개최\n민간사업자 대상 공모 배경 및 평가 기준 안내\n우수 기업 유치 및 상권 활성화 등 추진",
+   "place": "안양시 동안구 안양시청",
+   "latlng": [
+    37.394259,
+    126.956861
+   ],
+   "pin": "place",
+   "pin_name": "안양시청",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745287",
+   "title": "지식산업센터 주거전환, 공실 해소책 될까…“입지·수요 한계”",
+   "time": "2026-12-14 17:05",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "",
+   "summary": "정부 지식산업센터 주거전환 대책 실효성 논란\n소음·인프라 부족 및 내부 변경 비용 부담 우려\n입지 분석 없는 전환 시 또 다른 공실 우려",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745289",
+   "title": "전국 신혼부부 30% 경기도에…화성·수원·용인·고양·성남서 산다",
+   "time": "2026-12-14 17:05",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "화성시",
+   "summary": "전국 신혼부부 30% 경기도 거주 확인\n화성·수원·용인·고양·성남 상위 5개 지역 집중\n화성시 신혼부부 거주 비중 가장 높은 것으로 집계",
+   "place": "",
+   "latlng": [
+    37.19947,
+    126.83126
+   ],
+   "pin": "region",
+   "pin_name": "화성시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745225",
+   "title": "고양시 원당1구역 재개발에 인근 주민들 “건물 균열·안전 위협”",
+   "time": "2026-12-14 10:37",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "고양시 덕양구",
+   "summary": "고양 원당1구역 재개발 공사 관련 주민 집회\n인근 빌라 내외벽 균열 및 소음·누수 피해 호소\n건축물 정밀안전진단 및 실질적 피해보상 요구",
+   "place": "고양시 덕양구 원당1구역",
+   "latlng": [
+    37.6369,
+    126.8322
+   ],
+   "pin": "region",
+   "pin_name": "고양시 덕양구",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363745219",
    "title": "인천경제청, 송도 워터프런트 1-2단계 건설폐기물 재활용...12억 절감",
