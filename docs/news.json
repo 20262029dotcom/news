@@ -1,8 +1,127 @@
 {
- "updated": "2026-12-14 18:54",
+ "updated": "2026-12-15 15:16",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745371",
+   "title": "부천시, 소규모 주거용 위반건축물 양성화…위반 건축물 합법화 된다",
+   "time": "2026-12-15 15:12",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "부천시",
+   "summary": "부천시가 소규모 주거용 위반건축물을 한시 양성화함\n2028년 6월까지 18개월간 양성화 신청을 접수함\n연면적 50% 이상 주거용 사용 건축물이 대상임",
+   "place": "",
+   "latlng": [
+    37.50144,
+    126.76601
+   ],
+   "pin": "region",
+   "pin_name": "부천시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745363",
+   "title": "고양시, 앵커기업 최대 50억 지원…3종 인센티브 중복 허용 추진",
+   "time": "2026-12-15 14:16",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "고양시",
+   "summary": "고양시가 앵커기업 유치를 위해 최대 50억 원을 지원함\n일산테크노밸리 입주기업 인센티브 중복 지급을 추진함\n향후 5년간 투자유치기금 250억 원을 추가 적립함",
+   "place": "고양시 일산테크노밸리",
+   "latlng": [
+    37.648933,
+    126.902436
+   ],
+   "pin": "place",
+   "pin_name": "삼송테크노밸리",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745360",
+   "title": "화성시, 동탄트램 1단계 실시설계 착수…2027년 하반기 착공 목표",
+   "time": "2026-12-15 14:04",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "화성시",
+   "summary": "화성시가 동탄 트램 건설 1단계 실시설계에 착수함\nDL이앤씨 컨소시엄이 2027년 6월까지 설계를 진행함\n2027년 하반기 본공사 착공을 목표로 사업을 추진함",
+   "place": "화성시 동탄트램",
+   "latlng": [
+    37.169706,
+    127.119225
+   ],
+   "pin": "place",
+   "pin_name": "동탄트램프라자",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745359",
+   "title": "구리시, 민선 9기 공약 113건 점검…76건 본격 추진",
+   "time": "2026-12-15 14:02",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "구리시",
+   "summary": "구리시가 민선 9기 공약사업 113건 추진상황을 점검함\n2027년 말까지 공약 52건 완료를 목표로 계획을 추진함\n구리토평2 공공주택지구 조성 등 현안도 함께 논의함",
+   "place": "구리시 구리토평2 공공주택지구",
+   "latlng": [
+    37.581643,
+    127.141938
+   ],
+   "pin": "place",
+   "pin_name": "구리토평2 공공주택지구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745343",
+   "title": "시흥·광명·금천·관악, 신천신림선 국가철도망 신규사업 반영 건의",
+   "time": "2026-12-15 13:42",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "시흥시",
+   "summary": "수도권 4개 지자체가 신천신림선 신규사업 반영을 건의함\n신천신림선을 제5차 국가철도망 계획에 포함을 요청함\n시흥 신천역에서 광명, 금천을 거쳐 관악을 잇는 노선임",
+   "place": "시흥시 신천역",
+   "latlng": [
+    37.439246,
+    126.786785
+   ],
+   "pin": "place",
+   "pin_name": "신천역 서해선",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745339",
+   "title": "LH 인천본부, 내년 4조1천억 투입 주택 공급 속도전...총 4838호 계획",
+   "time": "2026-12-15 13:30",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "인천 계양구",
+   "summary": "LH 인천본부가 내년 4조 1천억 원 투입 계획을 수립함\n인천계양과 부천대장 3기 신도시 건설을 본격화함\n총 4천838호 규모의 주택 공급 속도전에 나섬",
+   "place": "인천 계양구 계양신도시",
+   "latlng": [
+    37.554489,
+    126.760212
+   ],
+   "pin": "place",
+   "pin_name": "인천계양 테크노밸리 공공주택지구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745318",
+   "title": "이상식 국회의원 “JTX와 신분당선 처인 연장이 용인 처인구 철도 해법...강력 추진할 것”",
+   "time": "2026-12-15 09:03",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "용인시 처인구",
+   "summary": "이상식 의원이 JTX와 신분당선 처인 연장 추진을 밝힘\n제5차 국가철도망 계획 경강선 연장 제외 대응책임\n서울 잠실과 용인 처인을 거쳐 청주공항을 잇는 노선임",
+   "place": "용인시 처인구",
+   "latlng": [
+    37.293101,
+    127.202198
+   ],
+   "pin": "place",
+   "pin_name": "에버랜드",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363745293",
    "title": "노선 따라 두 갈래로 나뉜 대장홍대선 연장 요구… 이틀 연속 시청 앞 집회 예고",
@@ -66,6 +185,23 @@
    ],
    "pin": "region",
    "pin_name": "화성시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745281",
+   "title": "공모 탈락에 계양구 반대까지… 인천 작전역세권 개발 좌초 위기",
+   "time": "2026-12-14 16:50",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "인천 계양구",
+   "summary": "인천 작전역세권 개발사업이 국토부 공모에서 탈락함\n인천시가 구역 확대를 검토하나 계양구가 반대함\n작전동 876번지 일원 역세권 개발이 좌초 위기에 처함",
+   "place": "인천 계양구 작전역",
+   "latlng": [
+    37.530271,
+    126.722561
+   ],
+   "pin": "place",
+   "pin_name": "작전역 인천1호선",
    "loc_v": 2
   },
   {
@@ -703,173 +839,6 @@
    ],
    "pin": "place",
    "pin_name": "한국민속촌",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744718",
-   "title": "추미애표 ‘경기국제공항’ 국가계획안 첫 명시…후보지마다 엇갈린 민심",
-   "time": "2026-12-07 18:07",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "",
-   "summary": "경기국제공항이 국토부 공항개발 종합계획안에 명시됨\n수도권 항공수요 및 주민 수용성 등을 종합 검토 예정\n사업 타당성 입증과 후보지 주민 반발 등 과제 남아",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744712",
-   "title": "LH, 의정부 우정지구 준주거·근생 12필지 공급",
-   "time": "2026-12-07 18:00",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "의정부시",
-   "summary": "LH가 의정부우정지구 준주거·근생 용지 12필지 공급\n지하철 1호선 녹양역 인근으로 약 4천 가구 조성 예정\n경쟁입찰 방식으로 준주거 6필지·근생 6필지 매각",
-   "place": "의정부시 의정부우정 공공주택지구",
-   "latlng": [
-    37.765401,
-    127.039366
-   ],
-   "pin": "place",
-   "pin_name": "의정부우정 공공주택지구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744710",
-   "title": "[우리동네 부동산] 지하철역 코앞인데 공실에 허우적… 초역세권 상가의 역설",
-   "time": "2026-12-07 17:59",
-   "source": "중부일보",
-   "category": "상권개발",
-   "region": "수원시 팔달구",
-   "summary": "수원시청역 초역세권 상가가 장기간 공실에 시달림\n팔달구 인계동 파비오더씨타 등 임차인 확보 난항\n과잉 공급과 높은 고정비 등으로 상가 수요 위축",
-   "place": "수원시 팔달구 파비오더씨타",
-   "latlng": [
-    37.260954,
-    127.032234
-   ],
-   "pin": "place",
-   "pin_name": "파비오더씨타",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744709",
-   "title": "일산테크노밸리 산업용지 분양률 1%…‘고양 AI 복합센터’ 대안 부상",
-   "time": "2026-12-07 17:58",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "고양시 일산서구",
-   "summary": "일산테크노밸리 산업시설용지 분양률이 1%에 머뭄\n고양도시관리공사 부채비율 상승 전망에 대안 모색\n앵커기업 유치 위해 고양 AI 복합센터 조성이 제시됨",
-   "place": "고양시 일산테크노밸리",
-   "latlng": [
-    37.648933,
-    126.902436
-   ],
-   "pin": "place",
-   "pin_name": "삼송테크노밸리",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744692",
-   "title": "리모델링 갈등 휘말린 용인 수지 한 아파트… 교회 공유지분 ‘쟁점’",
-   "time": "2026-12-07 16:47",
-   "source": "중부일보",
-   "category": "재건축/재개발",
-   "region": "용인시 수지구",
-   "summary": "용인 수지구 아파트 리모델링 추진 중 교회와 갈등\n교회 토지 공유지분이 용적률 산정에 포함돼 반발\n교회 측 재산권 침해 주장하며 민원 제기 및 구제 요청",
-   "place": "",
-   "latlng": [
-    37.32229,
-    127.09721
-   ],
-   "pin": "region",
-   "pin_name": "용인시 수지구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744689",
-   "title": "제5차 광역교통시행계획 8일 공청회...인천 운연~신천 도로 ‘기대’",
-   "time": "2026-12-07 16:35",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "인천 남동구",
-   "summary": "제5차 광역교통시행계획 공청회서 도로 반영 관심\n인천 운연~시흥 신천 광역도로는 반영 가능성 커짐\n제2영흥대교는 사업비 증가 및 협의 난항으로 불투명",
-   "place": "인천 남동구 운연동",
-   "latlng": [
-    37.438126,
-    126.763422
-   ],
-   "pin": "place",
-   "pin_name": "운연동",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744688",
-   "title": "경인선 지하화·GTX-D·E 발판 마련… ‘재원 조달·예타 통과’ 산 넘어 산",
-   "time": "2026-12-07 16:22",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "인천 중구",
-   "summary": "경인선 지하화와 GTX-D·E 노선이 국가계획에 반영됨\n인천역~온수역 22.7㎞ 구간 철도지하화 선도사업 대상\n수조 원대 사업비 조달과 예타 통과 등 과제 산적",
-   "place": "인천 중구 인천역",
-   "latlng": [
-    37.47354,
-    126.62141
-   ],
-   "pin": "region",
-   "pin_name": "인천 중구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744652",
-   "title": "의왕 아파트·학교 옆에 군부대, 주민불편 가중… 이전 협의만 3년째",
-   "time": "2026-12-07 14:07",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "의왕시",
-   "summary": "의왕 내손동 모락산 일대 군부대 이전 협의 지연\n예비군훈련장 등 26만㎡ 부지 재배치 논의 3년째\n주거지·학교 인근 위치로 주민 불만 및 민원 지속",
-   "place": "의왕시 모락산",
-   "latlng": [
-    37.370514,
-    126.978661
-   ],
-   "pin": "place",
-   "pin_name": "모락산",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744650",
-   "title": "한국교통연구원 “인천공항 제5활주로·제3여객터미널 확장 검토 필요”",
-   "time": "2026-12-07 14:00",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "인천 중구",
-   "summary": "인천공항 제5활주로·제3여객터미널 확장 검토 제안\n한국교통연구원이 5단계 시설 확장 필요성 제시\n항공수요 및 관제 여건 고려해 사업 시기 검토 추진",
-   "place": "인천 중구 인천국제공항",
-   "latlng": [
-    37.47354,
-    126.62141
-   ],
-   "pin": "region",
-   "pin_name": "인천 중구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363744644",
-   "title": "[인터뷰] 백영현 포천시장 “옛6군단 내 시유지 일부 부지 교환, 포천시(안)으로 해야”",
-   "time": "2026-12-07 13:52",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "포천시",
-   "summary": "옛 6군단 부지 내 시유지 부지 교환 협의 지연\n포천시의회 원형 반환 주장에 백영현 시장 반대\n국도 43호선 연결 부지 교환 등 현실적 방안 제시",
-   "place": "포천시 6군단",
-   "latlng": [
-    37.89483,
-    127.20073
-   ],
-   "pin": "region",
-   "pin_name": "포천시",
    "loc_v": 2
   }
  ]
