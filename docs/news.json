@@ -1,8 +1,144 @@
 {
- "updated": "2026-12-16 13:12",
+ "updated": "2026-12-16 18:46",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745535",
+   "title": "[우리동네 부동산]불 꺼진 평택 지식산업센터…텅 빈 사무실에 입주율 10%대도",
+   "time": "2026-12-16 18:26",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "평택시",
+   "summary": "평택 지식산업센터 입주율 10%대 심각한 공실 발생\n삼성전자 평택캠퍼스 등 산단 입주 수요 기대치 미달\n상가·오피스 텅 빈 채 임대 문의 안내판만 방치",
+   "place": "평택시 삼성전자 평택캠퍼스",
+   "latlng": [
+    37.038463,
+    127.056796
+   ],
+   "pin": "place",
+   "pin_name": "삼성전자 평택캠퍼스",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745524",
+   "title": "666억 들여 되살린 인천 굴포천…복원 1년 만에 가보니",
+   "time": "2026-12-16 17:37",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천 부평구",
+   "summary": "666억 원 투입 복원된 굴포천 1년 만에 주민 쉼터 정착\n부평구 수변공간 조성으로 산책 및 운동 공간 마련\n내년 초 한국환경공단 보수 작업 완료 후 인수인계 예정",
+   "place": "인천 부평구 굴포천",
+   "latlng": [
+    37.50702,
+    126.72201
+   ],
+   "pin": "region",
+   "pin_name": "인천 부평구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745523",
+   "title": "인천~강원 잇는 ‘동서평화물류고속도로’, 제3차 고속도로 건설계획 포함",
+   "time": "2026-12-16 17:36",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천 강화군",
+   "summary": "동서평화물류고속도로 제3차 고속도로 건설계획 반영\n문산~연천 28㎞ 구간 조건부 신규 신설 노선 채택\n강화·인천 영종도~경기 북부~강원 고성 잇는 노선",
+   "place": "인천 강화군 동서평화물류고속도로",
+   "latlng": [
+    37.746,
+    126.488
+   ],
+   "pin": "region",
+   "pin_name": "인천 강화군",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745517",
+   "title": "대규모 광명·중규모 수원…돔구장 2차 관문 넘은 경기 지자체, 지역균형발전 논리 속 불이익 가능성 우려",
+   "time": "2026-12-16 17:19",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "광명시",
+   "summary": "광명시와 수원시 연말 돔구장 대상지 선정 유치전 본격화\n높은 경제성과 발전 가능성 우위에도 배제 우려 제기\n지역균형발전 논리로 도내 지자체 불이익 가능성 우려",
+   "place": "광명시 돔구장",
+   "latlng": [
+    37.47855,
+    126.86439
+   ],
+   "pin": "region",
+   "pin_name": "광명시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745511",
+   "title": "청라7호선 ‘2029년 개통’ 변수 산적…시운전 이견에 2단계 구간은 반복 지반침하",
+   "time": "2026-12-16 17:03",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천 서구",
+   "summary": "서울 7호선 청라연장선 1단계 2029년 개통 목표\n시험운행 기간 단축 관련 관계기관 이견으로 변수 발생\n청라국제도시역 연결 2단계 지반침하로 2032년 개통 지연",
+   "place": "인천 서구 청라국제도시역",
+   "latlng": [
+    37.545,
+    126.676
+   ],
+   "pin": "region",
+   "pin_name": "인천 서구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745487",
+   "title": "[단독] 3기 신도시에 밀린 의왕 왕송호수 레일바이크, 역사 속으로 사라지나",
+   "time": "2026-12-16 15:23",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "의왕시",
+   "summary": "의왕 왕송호수 레일바이크 3기 신도시 개발로 철거 위기\nLH 의왕·군포·안산 공공주택지구 공원 조성계획 영향\n운영 협약 2031년까지 연장했으나 착공 전 운행 중단",
+   "place": "의왕시 왕송호수",
+   "latlng": [
+    37.34491,
+    126.96899
+   ],
+   "pin": "region",
+   "pin_name": "의왕시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745479",
+   "title": "용인 반도체 용수 17만t 추가 공급 추진… 여주시 \"상생 협약 이행은?\" 불만 증폭",
+   "time": "2026-12-16 15:08",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "용인시",
+   "summary": "용인 반도체클러스터 하루 17만t 공업용수 추가 공급 추진\n여주시 기존 상생 협약 미이행 및 사전 협의 부재 반발\n여주보 인근 SK 취수장 앞 대규모 총궐기 대회 개최 예정",
+   "place": "용인시 용인 반도체클러스터",
+   "latlng": [
+    37.24057,
+    127.17856
+   ],
+   "pin": "region",
+   "pin_name": "용인시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745476",
+   "title": "“내 지역 상권 우리가 지킨다”…이천 율면상인회, 공식 출범",
+   "time": "2026-12-16 14:54",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "이천시",
+   "summary": "이천시 율면 주민들 율면상인회 공식 출범\n지역 상권 활성화 및 경제 발전을 공동 목표로 협력\n창립총회 열고 김광제 창립회장 선출해 본격 활동",
+   "place": "이천시 율면",
+   "latlng": [
+    37.28088,
+    127.44291
+   ],
+   "pin": "region",
+   "pin_name": "이천시",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363745446",
    "title": "김포 풍곡IC 오는 30일 개통… 이기형 시장 막바지 현장점검",
