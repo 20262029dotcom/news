@@ -1,8 +1,115 @@
 {
- "updated": "2026-12-17 04:21",
+ "updated": "2026-12-17 11:09",
  "region": "서울",
  "source": "서울경제 · 한국경제",
  "items": [
+  {
+   "url": "https://www.sedaily.com/article/20127848",
+   "title": "입주 물량 감소에…10명 중 7명 “내년에도 월세 오를 것”",
+   "time": "2026-12-17 10:59",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "내년 월세 가격 상승 전망 70% 돌파\n전세 가격 상승 전망도 59.6% 달성\n입주 물량 감소 우려에 임대차 시장 불안",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20127817",
+   "title": "재초환 폐지 촉구 삭발 투쟁…“미실현 이익에 수억원 웬말”",
+   "time": "2026-12-17 10:36",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "서초구",
+   "summary": "전국 재건축 조합 청와대 앞 삭발 투쟁\n반포현대·은마 등 수억 원 부담금 통보\n미실현 이익 과다 부과에 법적 대응 예고",
+   "place": "서초구 반포현대",
+   "latlng": [
+    37.497593,
+    126.997286
+   ],
+   "pin": "place",
+   "pin_name": "반포현대빌라",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121753296",
+   "title": "\"내년 월세 오른다\" 10명 중 7명…이사 앞둔 64% \"주거비 안 늘려\"",
+   "time": "2026-12-17 08:54",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "내년 월세 오를 것이라 응답 70% 초과\n전셋값 상승 전망도 59.6%로 높게 나타나\n이사 예정자 64%는 주거비 고수 방침",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20127679",
+   "title": "토허구역 실거주, 휴대전화로 확인…내년 5월 서울 전역 도입",
+   "time": "2026-12-17 07:16",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 토지거래허가구역 실거주 비대면 조사\n내년 5월부터 모바일 위치 인증 방식 도입\n방문 조사 대신 휴대전화로 본인 인증 진행",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121631496",
+   "title": "압구정 36억·반포 22억 '뚝'…강남 분위기 심상치 않다 [시장톡]",
+   "time": "2026-12-17 06:30",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "강남구",
+   "summary": "강남 3구 매물 1년 새 89.3% 대폭 급증\n압구정·반포·잠실 아파트 매매가 거래 감소\n대출 부담 심화로 하락 거래 및 관망세",
+   "place": "서초구 래미안원베일리",
+   "latlng": [
+    37.506545,
+    126.998705
+   ],
+   "pin": "place",
+   "pin_name": "래미안원베일리아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20127610",
+   "title": "서울 정비사업 증가분 56% 강남권 쏠려...실제 착공 비중은 5% [집슐랭]",
+   "time": "2026-12-17 06:00",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "강남구",
+   "summary": "서울 정비사업 물량 증가분 56% 강남 쏠림\n올해 강남권 실제 착공 비중은 5% 불과\n공사비 갈등 및 수주 차질로 본계약 연기",
+   "place": "",
+   "latlng": [
+    37.5177,
+    127.0473
+   ],
+   "pin": "region",
+   "pin_name": "강남구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20127612",
+   "title": "청와대 앞 재건축조합 한겨울 삭발 “재초환 폐지하라”",
+   "time": "2026-12-17 05:40",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "",
+   "summary": "전국 재건축 조합원 재초환 폐지 촉구\n납부고지 앞두고 청와대 앞 삭발 투쟁\n미실현 이익 부담금 부과에 법적 대응",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
   {
    "url": "https://www.sedaily.com/article/20127553",
    "title": "강남권 정비사업 반년새 2만가구 늘렸지만…올해 착공은 1335가구뿐",

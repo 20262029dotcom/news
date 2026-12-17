@@ -1,8 +1,73 @@
 {
- "updated": "2026-12-17 04:20",
+ "updated": "2026-12-17 11:07",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745561",
+   "title": "경기도 도로망 확 바뀐다…8조8천억 규모 23개 사업 국가계획 반영",
+   "time": "2026-12-17 10:44",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "",
+   "summary": "8조8천억 원 규모 도로사업 23개 국가계획 반영\n제3차 고속도로·제6차 국도국지도 건설계획 확정\n경기 북부 접경지역 및 남부 반도체 도로망 구축",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745553",
+   "title": "김포시, 인하대 메디컬캠퍼스 조성 본격화…전담 TF 가동",
+   "time": "2026-12-17 09:57",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "김포시",
+   "summary": "김포시 인하대 메디컬캠퍼스 조성 전담 TF 가동\n병상 확보 및 대학 위치 변경 승인 인허가 논의\n관계기관 협력체계 구축 통해 개발 현안 해결",
+   "place": "김포시 풍무역세권개발",
+   "latlng": [
+    37.616319,
+    126.73336
+   ],
+   "pin": "place",
+   "pin_name": "김포 풍무역세권 도시개발사업",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745550",
+   "title": "김포 국도 48호선 태리IC 개량사업 확정…국비 530억 투입",
+   "time": "2026-12-17 09:53",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "김포시",
+   "summary": "국도 48호선 태리IC 개량사업 국가계획 확정\n총사업비 530억 원 전액 국비 투입 진행\n2.5km 구간 개량으로 상습 교통정체 해소",
+   "place": "김포시 태리IC",
+   "latlng": [
+    37.60777,
+    126.744299
+   ],
+   "pin": "place",
+   "pin_name": "장곡IC",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745542",
+   "title": "인천공항 첨단복합항공단지 ‘부품지원 부지’ 자유무역지역 운영 개시...MRO 핵심 기반 갖춰",
+   "time": "2026-12-17 09:07",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천 중구",
+   "summary": "인천공항 첨단복합항공단지 부품지원 부지 자유무역지역 운영\n엔진·부품 관세 부담 없는 정비·보관·재수출 환경 조성\n기체·부품 정비 아우르는 원스톱 MRO 클러스터 구축",
+   "place": "인천 중구 인천공항 첨단복합항공단지",
+   "latlng": [
+    37.47354,
+    126.62141
+   ],
+   "pin": "region",
+   "pin_name": "인천 중구",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363745535",
    "title": "[우리동네 부동산]불 꺼진 평택 지식산업센터…텅 빈 사무실에 입주율 10%대도",
