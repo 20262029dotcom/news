@@ -1,8 +1,22 @@
 {
- "updated": "2026-12-19 00:44",
+ "updated": "2026-12-19 10:08",
  "region": "서울",
- "source": "한국경제 · 서울경제",
+ "source": "서울경제 · 한국경제",
  "items": [
+  {
+   "url": "https://www.sedaily.com/article/20128649",
+   "title": "월세 250 내는 김과장, 서울 집값 하락기에 집을 사야 할까[윤수민의 부동산 Insight]",
+   "time": "2026-12-19 07:00",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 아파트 월세 고비용에 내집마련 고민\n집값 하락 기조 속 적정 매수 시점 관망\n토지거래허가구역 등 규제 상황 종합 고려",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
   {
    "url": "https://www.hankyung.com/article/202612189548i",
    "title": "위례과천선·CTX 민자철도사업 본격화…내년 상반기 우선협상",
@@ -415,6 +429,65 @@
    ],
    "pin": "place",
    "pin_name": "자양7구역",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121760076",
+   "title": "\"72억 아파트가 58억에\"…서울 집값 '하락 도미노' 시작되나",
+   "time": "2026-12-17 14:00",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 강남 및 한강변 아파트값 하락세 전환\n서초·송파·마포·용산 주요 단지 낙폭 확대\n서울 외곽과 경기 남부 지역도 상승세 둔화",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20127927",
+   "title": "서울 아파트값 하락폭 두 배로…광진·중구도 하락 전환",
+   "time": "2026-12-17 14:00",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 아파트값 하락세 광진·중구로 확대\n노도강 등 서울 외곽 아파트 상승폭 반토막\n서울 전역으로 매수세 위축 현상 가속화",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612175730i",
+   "title": "광진구 자양7구역 최고 45층 1065가구로 재건축",
+   "time": "2026-12-17 12:57",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "광진구",
+   "summary": "광진구 자양7구역 최고 45층 1065가구 재건축\n강동구 고덕강일1역세권에 199가구 공급 추진\n서울 시내 정비사업을 통한 주택 공급 확대",
+   "place": "광진구 자양7구역",
+   "latlng": [
+    37.531803,
+    127.073378
+   ],
+   "pin": "place",
+   "pin_name": "자양7구역",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612175758i",
+   "title": "주택연금·안심신탁 동시가입 허용…월 463만원 '따박따박'",
+   "time": "2026-12-17 11:00",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "주택연금과 안심신탁 동시 가입 허용\n고령층 수령액 증대 및 주거 안정성 강화\n실수요자 자금 지원 위한 주택 금융 제도 개편",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
    "loc_v": 2
   },
   {
