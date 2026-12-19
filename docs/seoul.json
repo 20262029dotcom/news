@@ -1,8 +1,36 @@
 {
- "updated": "2026-12-19 10:08",
+ "updated": "2026-12-20 00:00",
  "region": "서울",
- "source": "서울경제 · 한국경제",
+ "source": "한국경제 · 서울경제",
  "items": [
+  {
+   "url": "https://www.hankyung.com/article/202612188211i",
+   "title": "20년 보유한 아파트, 이제는 양도세 혜택이 없다고? [고인선의 택스인사이트]",
+   "time": "2026-12-19 14:00",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "국회 본회의서 소득세법 개정안 의결\n1세대 1주택 장기보유특별공제율 조정\n2028년부터 10년 이상 실거주해야 최대 공제",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20128723",
+   "title": "고금리·보유세에 서울 아파트값 주춤…양도세 개편 전 매도 주목",
+   "time": "2026-12-19 10:13",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "고금리와 보유세 부담에 서울 아파트값 주춤\n양도세 공제 축소 우려에 매도 서두르는 집주인 증가\n보유 기간과 실거주 요건 재점검 필요",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
   {
    "url": "https://www.sedaily.com/article/20128649",
    "title": "월세 250 내는 김과장, 서울 집값 하락기에 집을 사야 할까[윤수민의 부동산 Insight]",
