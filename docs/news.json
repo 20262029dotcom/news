@@ -1,8 +1,70 @@
 {
- "updated": "2026-12-20 09:37",
+ "updated": "2026-12-21 00:06",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745780",
+   "title": "인천 부평구, 굴포천 2단계 복원 민·관·정 협의체 출범",
+   "time": "2026-12-20 16:33",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천 부평구",
+   "summary": "인천 부평구가 굴포천 2단계 복원 민관정 협의체를 출범함\n부평1동~백운쌍굴 1.45km 복개하천을 복원하는 사업임\n지역 주민과 협력해 사업 기본구상 용역을 진행 중임",
+   "place": "인천 부평구 부평1동 행정복지센터",
+   "latlng": [
+    37.494272,
+    126.719967
+   ],
+   "pin": "place",
+   "pin_name": "부평1동행정복지센터",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745766",
+   "title": "LH, 청년들과 주거복지 소통…전세임대 제도 개선 속도",
+   "time": "2026-12-20 15:51",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "",
+   "summary": "LH가 청년 주거복지 토론회를 열고 전세임대 개선을 모색함\n청년층 전월세 불안과 주거비 부담 경감 목소리를 청취함\n역대 최대 규모 주택공급을 목표로 제도 개선에 속도를 냄",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745763",
+   "title": "경기도 12개 지역 토허제 6개월 연장… “집값 안정보다 시장 불확실성만 키워”",
+   "time": "2026-12-20 15:51",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "",
+   "summary": "경기도 내 12개 지역 토지거래허가구역이 6개월 연장됨\n현장에선 주택 거래 위축과 전월세 매물 감소 우려가 나옴\n집값 안정 효과보다 시장 불확실성을 키운다는 지적이 나옴",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745755",
+   "title": "[인터뷰] 김성제 의왕시장, 인구 25만 시대 승부수는 ‘철도망 확충’",
+   "time": "2026-12-20 15:25",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "의왕시",
+   "summary": "의왕시가 6개 공공주택지구에 4만3천 가구를 공급할 예정임\n인구 증가에 대응해 철도망 중심의 교통망 확충을 추진함\n도시 간 이동체계를 재편해 인구 25만 시대를 준비함",
+   "place": "",
+   "latlng": [
+    37.34491,
+    126.96899
+   ],
+   "pin": "region",
+   "pin_name": "의왕시",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363745674",
    "title": "소병훈·안태준 “광주 난개발 해법 찾겠다”… 경기도와 수정법 규제 개선 논의",
@@ -641,108 +703,6 @@
    ],
    "pin": "region",
    "pin_name": "인천 연수구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745206",
-   "title": "[우리동네 부동산] 안산 다농마트 위 특별한 공간, 청년몰 ‘소소플래닛’",
-   "time": "2026-12-13 17:02",
-   "source": "중부일보",
-   "category": "상권개발",
-   "region": "안산시",
-   "summary": "안산 다농마트 3층에 청년몰 소소플래닛 운영\n다양한 점포 입점으로 상업시설 내 특색 공간 조성\n대형 상업시설과 연계해 지역 청년 상권 활성화 모색",
-   "place": "안산시 다농마트",
-   "latlng": [
-    37.328364,
-    126.844233
-   ],
-   "pin": "place",
-   "pin_name": "다농마트",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745205",
-   "title": "LH, 생활편의 증진·신도시 품질 향상…‘도시 대전환, 신도시 혁신 아이디어 공모전’ 개최",
-   "time": "2026-12-13 16:53",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "광명시",
-   "summary": "LH 신도시 품질 향상 혁신 아이디어 공모전 개최\n광명시흥 공공주택지구 대상 공간·교통 아이디어 발굴\n내년 1월 22일까지 민간 전문가 대상 공모 진행",
-   "place": "광명시 광명시흥 공공주택지구",
-   "latlng": [
-    37.442228,
-    126.83844
-   ],
-   "pin": "place",
-   "pin_name": "광명시흥 공공주택지구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745195",
-   "title": "110억 분담금 갈등에 또 발목… 15년째 준공 지연 ‘미추홀구 문학구역’ 준공 난항",
-   "time": "2026-12-13 15:55",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "인천 미추홀구",
-   "summary": "인천 미추홀구 문학구역 도시개발 15년째 준공 난항\n110억 원 추가 분담금 갈등에 대지권 등기 지연\n입주민 재산권 행사 제한 민원으로 준공 기한 연장",
-   "place": "인천 미추홀구 문학구역",
-   "latlng": [
-    37.4352,
-    126.691745
-   ],
-   "pin": "place",
-   "pin_name": "문학종합경기장 E구역",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745174",
-   "title": "연내 공모도 무산… 기약없는 인천 송도 R2 부지 개발사업 잔혹사",
-   "time": "2026-12-13 14:06",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "인천 연수구",
-   "summary": "인천 송도국제도시 R2 부지 개발 공모 연내 무산\niH와 인천경제청 간 공모 지침서 합의 실패\n가이드라인 부재로 십수 년째 사업 지연 지속",
-   "place": "인천 연수구 송도 R2 부지",
-   "latlng": [
-    37.410451,
-    126.62024
-   ],
-   "pin": "place",
-   "pin_name": "송도R2부지 공중화장실",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745168",
-   "title": "\"도시철도도 M버스도 외면… 홀대 언제까지\" 강화 지역사회 울분",
-   "time": "2026-12-13 13:53",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "인천 강화군",
-   "summary": "인천 강화군 도시철도망 및 M버스 노선 유치 실패\n광역교통망 확충 소외로 지역 사회 불만 고조\n철도와 고속도로 등 교통 인프라 대응 촉구",
-   "place": "",
-   "latlng": [
-    37.746,
-    126.488
-   ],
-   "pin": "region",
-   "pin_name": "인천 강화군",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745159",
-   "title": "한국마사회 이사회·노조, 정부 주택공급 정책 협조...과천경마공원 이전 본격 논의",
-   "time": "2026-12-13 13:43",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "과천시",
-   "summary": "마사회 이사회 및 노조 정부 주택공급 정책 협조\n과천경마공원 및 본사의 수도권 내 동반 이전 추진\n경마공원 부지 활용 주택공급 방안 논의 본격화",
-   "place": "과천시 과천경마공원",
-   "latlng": [
-    37.446997,
-    127.015998
-   ],
-   "pin": "place",
-   "pin_name": "렛츠런파크서울 포니랜드",
    "loc_v": 2
   }
  ]
