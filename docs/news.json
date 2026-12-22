@@ -1,8 +1,212 @@
 {
- "updated": "2026-12-22 03:45",
+ "updated": "2026-12-22 12:07",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745918",
+   "title": "파주시, 5800 공항버스 개통...1월1일부터 운행",
+   "time": "2026-12-22 10:46",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "파주시",
+   "summary": "파주시 운정신도시-인천공항 공항버스 개통.\n2027년 1월 1일부터 5800번 노선 운행 시작.\n운정역·운정중앙역 등 거쳐 공항까지 직결.",
+   "place": "파주시 운정신도시",
+   "latlng": [
+    37.70322,
+    126.720643
+   ],
+   "pin": "place",
+   "pin_name": "운정신도시주유소",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745916",
+   "title": "파주시, 하반기 특별교부세 47억원 확보...지역현안과 재난안전에 투입",
+   "time": "2026-12-22 10:24",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "파주시",
+   "summary": "파주시, 하반기 특별교부세 47억 원 확보.\n운정다누림복지관 주차장 등 현안 사업 투입.\n재난안전 분야 6개 사업 등 총 9개 사업 추진.",
+   "place": "파주시 운정다누림노인·장애인복지관",
+   "latlng": [
+    37.7599,
+    126.78015
+   ],
+   "pin": "region",
+   "pin_name": "파주시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745911",
+   "title": "인천내항 1·8부두 재개발 23일 착공식...20년 숙원사업 첫발",
+   "time": "2026-12-22 10:03",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "인천 중구",
+   "summary": "인천항 내항 1·8부두 재개발사업 착공식 개최.\n20년 숙원사업으로 원도심 재생 본격화.\n해수부·인천시·인천항만공사 등 협력 추진.",
+   "place": "인천 중구 인천항 내항 1·8부두",
+   "latlng": [
+    37.47354,
+    126.62141
+   ],
+   "pin": "region",
+   "pin_name": "인천 중구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745910",
+   "title": "고양동 주민총회 3년 만에 개최…철도역 유치 최다 득표",
+   "time": "2026-12-22 10:02",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "고양시",
+   "summary": "고양시 덕양구 고양동 주민총회 개최.\n철도역 유치 사업이 최다 득표로 선정.\n2027년 지역 발전 우선 사업으로 추진.",
+   "place": "고양시 덕양구 고양동",
+   "latlng": [
+    37.70336,
+    126.903748
+   ],
+   "pin": "place",
+   "pin_name": "고양동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745889",
+   "title": "LH, 조명계획으로 3기 신도시 야간경관 밝힌다",
+   "time": "2026-12-21 17:56",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "남양주시",
+   "summary": "LH, 3기 신도시 야간경관 설계기준 마련.\n남양주왕숙·하남교산 등 6개 지구 적용.\n보행자 안전과 도시 특성 반영한 조명 계획.",
+   "place": "남양주시 왕숙신도시",
+   "latlng": [
+    37.672771,
+    127.164192
+   ],
+   "pin": "place",
+   "pin_name": "남양주왕숙 공공주택지구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745871",
+   "title": "9.5조 경인선 지하화, ‘개발이익 충당’으론 역부족...국비·예타 해법 시급",
+   "time": "2026-12-21 16:56",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천",
+   "summary": "경인선 지하화 사업 국비 지원 필요성 제기.\n상부 개발수익만으로는 비용 충당 한계.\n예비타당성조사 기준 개편 등 해법 논의.",
+   "place": "인천 경인선",
+   "latlng": [
+    37.404682,
+    126.773323
+   ],
+   "pin": "place",
+   "pin_name": "경인선외기",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745868",
+   "title": "광명 ‘무의공 이순신길’ 지정 가시화…명예도로명 구간 선정 착수",
+   "time": "2026-12-21 16:51",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "광명시",
+   "summary": "광명시 일직동 ‘무의공 이순신길’ 조성 추진.\n명예도로명 지정 대상 구간 현장 점검.\n향토문화유산 묘역 일대 역사 가치 제고.",
+   "place": "광명시 일직동",
+   "latlng": [
+    37.418547,
+    126.882898
+   ],
+   "pin": "place",
+   "pin_name": "일직동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745864",
+   "title": "[수도권 규제의 벽] “이천 난개발, 단계적 완화·선진 규제로 전환해야”",
+   "time": "2026-12-21 16:49",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "이천시",
+   "summary": "이천시 자연보전권역 규제 완화 목소리.\n난개발 방지를 위한 계획개발 유도 필요.\n획일적 규제에서 친환경적 관리로 전환.",
+   "place": "이천시",
+   "latlng": [
+    37.195071,
+    127.44597
+   ],
+   "pin": "place",
+   "pin_name": "테르메덴",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745860",
+   "title": "안양도시공사, 능곡우성지역 공공재개발사업 추진 업무협약 체결",
+   "time": "2026-12-21 16:12",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "안양시",
+   "summary": "안양도시공사, 능곡우성지역 재개발 협약.\n예비사업시행자와 주민준비위원회 협력.\n공공재개발 사업 추진 기반 마련.",
+   "place": "안양시 능곡우성지역",
+   "latlng": [
+    37.39385,
+    126.95706
+   ],
+   "pin": "region",
+   "pin_name": "안양시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745854",
+   "title": "‘테르메 인천’ 골든하버 사업부지 통합 추진… 내년 착공 변수로",
+   "time": "2026-12-21 15:44",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "인천 연수구",
+   "summary": "송도 골든하버 ‘테르메’ 스파 조성 추진.\n사업 부지 통합 절차 착수로 설계 변경.\n2027년 착공 목표에 변수 발생 가능성.",
+   "place": "인천 연수구 송도 골든하버",
+   "latlng": [
+    37.4098,
+    126.6787
+   ],
+   "pin": "region",
+   "pin_name": "인천 연수구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745829",
+   "title": "박남춘 “인천공항 5단계 확장 국토부 장관에 건의...균형발전도 고려”",
+   "time": "2026-12-21 13:03",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천",
+   "summary": "인천공항 5단계 확장사업 추진 의지 표명.\n제5활주로 및 제3여객터미널 추가 검토.\n국가 균형발전과 병행한 협의 지속.",
+   "place": "인천국제공항",
+   "latlng": [
+    37.449168,
+    126.45092
+   ],
+   "pin": "place",
+   "pin_name": "인천국제공항",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745806",
+   "title": "인천 운북동 자동차보관소 확장 갈등 일단락…주민·업체 상생협약",
+   "time": "2026-12-21 10:49",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천 중구",
+   "summary": "영종구 운북동 자동차보관소 갈등 해결.\n주민과 운영업체 간 상생 협약 체결.\n도시가스 배관 매설 및 차광막 설치 합의.",
+   "place": "인천 중구 운북동",
+   "latlng": [
+    37.47354,
+    126.62141
+   ],
+   "pin": "region",
+   "pin_name": "인천 중구",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363745780",
    "title": "인천 부평구, 굴포천 2단계 복원 민·관·정 협의체 출범",
