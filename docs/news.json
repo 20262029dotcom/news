@@ -1,8 +1,104 @@
 {
- "updated": "2026-12-22 12:07",
+ "updated": "2026-12-23 01:34",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746003",
+   "title": "LH 경기남부본부, 광명시흥지구 이주 주민 지원…임대주택 452호 공급",
+   "time": "2026-12-22 18:40",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "광명시",
+   "summary": "LH가 광명시흥 지구 이주민을 위한 임대주택 452호를 조기 확보함\n매입임대 252호와 GH 전세임대 200호 등 다양한 선택지를 제공함\n2027년 3월 이주 시기에 맞춰 임대주택 계약 및 입주를 지원함",
+   "place": "광명시 광명시흥 공공주택지구",
+   "latlng": [
+    37.442228,
+    126.83844
+   ],
+   "pin": "place",
+   "pin_name": "광명시흥 공공주택지구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746000",
+   "title": "세 번째 경매 앞둔 물치도… 제물포구 해법 제시했지만 매입은 '미지수'",
+   "time": "2026-12-22 17:40",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "인천 동구",
+   "summary": "장기 방치된 인천 물치도의 세 번째 경매를 앞두고 활용안이 논의됨\n제물포구는 해양수산부의 인천항 종합발전계획 용역과 연계를 제안함\n구체적인 매입 재원 확보 방안이 없어 실제 매입 여부는 미지수임",
+   "place": "인천 동구 물치도",
+   "latlng": [
+    37.48641,
+    126.63388
+   ],
+   "pin": "region",
+   "pin_name": "인천 동구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745995",
+   "title": "경기·인천 도시 단절하던 철도의 지하화 종합계획 22일 고시…18조 원 대규모 사업 첫발",
+   "time": "2026-12-22 17:20",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "",
+   "summary": "국토부가 18조 원 규모의 철도지하화통합개발 종합계획을 고시함\n경기·인천 5개 구간의 철도를 지하화해 단절된 도심을 재연결함\n안산·안양·평택·부천·파주 등 주요 도심 구간이 포함됨",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745989",
+   "title": "화성시, 국토부 GTX-A 삼성역 시공오류 보강방안 발표에 ‘환영’",
+   "time": "2026-12-22 17:12",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "화성시",
+   "summary": "화성시가 GTX-A 삼성역 보강방안 및 무정차 통과 발표를 환영함\n2027년 상반기 무정차 통과 시 동탄에서 서울 도심까지 직결됨\n동탄역에서 서울 도심과 경기 서북부까지 환승 없이 이동 가능해짐",
+   "place": "화성시 동탄역",
+   "latlng": [
+    37.199943,
+    127.095738
+   ],
+   "pin": "place",
+   "pin_name": "동탄역",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745986",
+   "title": "시흥시, 월곶동 장기 미매각 부지 복합개발 재공모",
+   "time": "2026-12-22 17:08",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "시흥시",
+   "summary": "시흥시가 10여 년간 유찰된 월곶동 중심 상업용지를 다시 공모함\n전체 1만9천140㎡ 부지를 두 구역으로 나눠 민간사업자를 모집함\n큰 구역에는 주민이 이용할 생활체육수영장을 짓도록 조건을 제시함",
+   "place": "시흥시 월곶동 995",
+   "latlng": [
+    37.388894,
+    126.742392
+   ],
+   "pin": "place",
+   "pin_name": "월곶동행정복지센터",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745977",
+   "title": "인천 아파트 월세 고공행진… 역대 최대 상승폭 경신하나",
+   "time": "2026-12-22 16:52",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "",
+   "summary": "11월 인천 아파트 월세통합지수가 전월 대비 0.66% 상승함\n올해 누적 상승률은 5.07%로 역대 두 번째 높은 수준을 기록함\n전세사기 여파와 대출 규제 등으로 월세 선호 현상이 지속됨",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363745918",
    "title": "파주시, 5800 공항버스 개통...1월1일부터 운행",
@@ -587,210 +683,6 @@
    ],
    "pin": "region",
    "pin_name": "인천 서구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745416",
-   "title": "‘나 혼자 산다’ 경기 1인 가구 전국 최다…5가구 중 1가구 30대",
-   "time": "2026-12-15 18:51",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "경기도",
-   "summary": "경기도 1인 가구 182만 3천 가구로 전국 최다 기록.\n전국 1인 가구의 22.1%가 경기도에 거주 중임.\n30대 비중이 5가구 중 1가구로 높은 비율 차지.",
-   "place": "",
-   "latlng": [
-    37.28847,
-    127.05352
-   ],
-   "pin": "region",
-   "pin_name": "경기도",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745417",
-   "title": "LH 경기북부, 의정부고산지구 근린생활시설용지 공급",
-   "time": "2026-12-15 18:51",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "의정부시",
-   "summary": "LH 경기북부본부 고산지구 근린생활시설용지 공급.\n선착순 수의계약 방식으로 2필지 매각 진행 중.\n일부 필지는 오피스텔 건축 가능해 복합개발 유리.",
-   "place": "의정부시 고산지구",
-   "latlng": [
-    37.729629,
-    127.108038
-   ],
-   "pin": "place",
-   "pin_name": "고산지구 제1공영주차장",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745418",
-   "title": "경기 11월 수출 497억 달러…반도체 힘입어 22개월 연속 ↑",
-   "time": "2026-12-15 18:51",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "경기도",
-   "summary": "11월 경기도 수출액 497억 달러로 전년 대비 급증.\n반도체 수출 호조가 전체 증가액의 84% 차지.\n도내 수출 22개월 연속 증가세 유지 중.",
-   "place": "",
-   "latlng": [
-    37.28847,
-    127.05352
-   ],
-   "pin": "region",
-   "pin_name": "경기도",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745414",
-   "title": "지식산업센터 주거전환…공사비 부담 등에 임대료 경쟁력 ‘의문’",
-   "time": "2026-12-15 18:50",
-   "source": "중부일보",
-   "category": "상권개발",
-   "region": "경기도",
-   "summary": "지식산업센터 주거시설 용도전환 추진 중.\n내부 시설 개조 비용 부담으로 임대료 경쟁력 의문.\n구조적 한계로 주거 수요 확보에 난관 예상.",
-   "place": "",
-   "latlng": [
-    37.28847,
-    127.05352
-   ],
-   "pin": "region",
-   "pin_name": "경기도",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745403",
-   "title": "GTX-C 연장에 여야 구분 없었다… 국회의원·지자체장 정부에 한목소리",
-   "time": "2026-12-15 17:26",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "경기도",
-   "summary": "GTX-C 노선 연장 사업 차질 없는 추진 촉구.\n경기지역 여야 의원 및 지자체장 국비 지원 요구.\n원인자 부담 방식에 따른 지자체 재정 부담 호소.",
-   "place": "",
-   "latlng": [
-    37.28847,
-    127.05352
-   ],
-   "pin": "region",
-   "pin_name": "경기도",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745371",
-   "title": "부천시, 소규모 주거용 위반건축물 양성화…위반 건축물 합법화 된다",
-   "time": "2026-12-15 15:12",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "부천시",
-   "summary": "부천시가 소규모 주거용 위반건축물을 한시 양성화함\n2028년 6월까지 18개월간 양성화 신청을 접수함\n연면적 50% 이상 주거용 사용 건축물이 대상임",
-   "place": "",
-   "latlng": [
-    37.50144,
-    126.76601
-   ],
-   "pin": "region",
-   "pin_name": "부천시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745363",
-   "title": "고양시, 앵커기업 최대 50억 지원…3종 인센티브 중복 허용 추진",
-   "time": "2026-12-15 14:16",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "고양시",
-   "summary": "고양시가 앵커기업 유치를 위해 최대 50억 원을 지원함\n일산테크노밸리 입주기업 인센티브 중복 지급을 추진함\n향후 5년간 투자유치기금 250억 원을 추가 적립함",
-   "place": "고양시 일산테크노밸리",
-   "latlng": [
-    37.648933,
-    126.902436
-   ],
-   "pin": "place",
-   "pin_name": "삼송테크노밸리",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745360",
-   "title": "화성시, 동탄트램 1단계 실시설계 착수…2027년 하반기 착공 목표",
-   "time": "2026-12-15 14:04",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "화성시",
-   "summary": "화성시가 동탄 트램 건설 1단계 실시설계에 착수함\nDL이앤씨 컨소시엄이 2027년 6월까지 설계를 진행함\n2027년 하반기 본공사 착공을 목표로 사업을 추진함",
-   "place": "화성시 동탄트램",
-   "latlng": [
-    37.169706,
-    127.119225
-   ],
-   "pin": "place",
-   "pin_name": "동탄트램프라자",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745359",
-   "title": "구리시, 민선 9기 공약 113건 점검…76건 본격 추진",
-   "time": "2026-12-15 14:02",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "구리시",
-   "summary": "구리시가 민선 9기 공약사업 113건 추진상황을 점검함\n2027년 말까지 공약 52건 완료를 목표로 계획을 추진함\n구리토평2 공공주택지구 조성 등 현안도 함께 논의함",
-   "place": "구리시 구리토평2 공공주택지구",
-   "latlng": [
-    37.581643,
-    127.141938
-   ],
-   "pin": "place",
-   "pin_name": "구리토평2 공공주택지구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745343",
-   "title": "시흥·광명·금천·관악, 신천신림선 국가철도망 신규사업 반영 건의",
-   "time": "2026-12-15 13:42",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "시흥시",
-   "summary": "수도권 4개 지자체가 신천신림선 신규사업 반영을 건의함\n신천신림선을 제5차 국가철도망 계획에 포함을 요청함\n시흥 신천역에서 광명, 금천을 거쳐 관악을 잇는 노선임",
-   "place": "시흥시 신천역",
-   "latlng": [
-    37.439246,
-    126.786785
-   ],
-   "pin": "place",
-   "pin_name": "신천역 서해선",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745339",
-   "title": "LH 인천본부, 내년 4조1천억 투입 주택 공급 속도전...총 4838호 계획",
-   "time": "2026-12-15 13:30",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "인천 계양구",
-   "summary": "LH 인천본부가 내년 4조 1천억 원 투입 계획을 수립함\n인천계양과 부천대장 3기 신도시 건설을 본격화함\n총 4천838호 규모의 주택 공급 속도전에 나섬",
-   "place": "인천 계양구 계양신도시",
-   "latlng": [
-    37.554489,
-    126.760212
-   ],
-   "pin": "place",
-   "pin_name": "인천계양 테크노밸리 공공주택지구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745318",
-   "title": "이상식 국회의원 “JTX와 신분당선 처인 연장이 용인 처인구 철도 해법...강력 추진할 것”",
-   "time": "2026-12-15 09:03",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "용인시 처인구",
-   "summary": "이상식 의원이 JTX와 신분당선 처인 연장 추진을 밝힘\n제5차 국가철도망 계획 경강선 연장 제외 대응책임\n서울 잠실과 용인 처인을 거쳐 청주공항을 잇는 노선임",
-   "place": "용인시 처인구",
-   "latlng": [
-    37.293101,
-    127.202198
-   ],
-   "pin": "place",
-   "pin_name": "에버랜드",
    "loc_v": 2
   }
  ]
