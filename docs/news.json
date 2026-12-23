@@ -1,8 +1,84 @@
 {
- "updated": "2026-12-23 11:00",
+ "updated": "2026-12-24 01:23",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746043",
+   "title": "[시군정담] 격자형 철도망 구축… 수원의 철도 르네상스 시대가 열린다",
+   "time": "2026-12-23 18:52",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "수원시",
+   "summary": "수원시가 격자형 광역 철도망 구축 비전을 제시함\n과거 1호선 위주에서 수인분당선 등 철도망 도시로 성장\n철도망 확장 지속 추진으로 수원 철도 르네상스 개막",
+   "place": "수원시 수원역",
+   "latlng": [
+    37.26333,
+    127.02875
+   ],
+   "pin": "region",
+   "pin_name": "수원시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746136",
+   "title": "상가 공실 장기화에도 정부 조사는 제자리…현장 반영 아쉬운 통계",
+   "time": "2026-12-23 18:07",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "",
+   "summary": "지역 상가 공실 장기화로 경제 침체가 가속화함\n정부 조사가 현장 실태와 통계를 반영하지 못함\n실효성 있는 상권 실태조사와 공실 대책 마련 촉구",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746138",
+   "title": "LH 경기남부본부, 신축 매입임대 착공 현장 애로사항 해소 힘써",
+   "time": "2026-12-23 18:07",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "",
+   "summary": "LH 경기남부본부가 신축 매입임대 사업자 간담회 개최\n착공 예정 현장의 공사비 절감 및 장애요인 해결 도모\n신축 매입임대 주택의 차질 없는 공급 추진 해법 모색",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746121",
+   "title": "철도망 반영 이어 공공기관 이탈 방어…박찬대 정치력 주목",
+   "time": "2026-12-23 17:01",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "",
+   "summary": "국가철도망 및 경인전철 지하화 계획에 인천 사업 반영\n공공기관 2차 이전 대상에서 인천 주요 기관 이탈 방어\n인천시의 교통 호재 확보 및 지속적인 개발 실리 획득",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746115",
+   "title": "경기 북부 의원들 미군 반환부지 개발 지원 총력…입법 등 속도전",
+   "time": "2026-12-23 16:47",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "동두천시",
+   "summary": "미군 반환부지 개발 지원 특별법 개정안 행안위 통과\n국유지 저렴한 장기 임대로 경기북부 기업 투자 유도\n기업 유치를 통한 고용 창출과 지역 재정자립도 향상",
+   "place": "",
+   "latlng": [
+    37.90309,
+    127.06052
+   ],
+   "pin": "region",
+   "pin_name": "동두천시",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363746029",
    "title": "[공공기관 지방 이전] 한국마사회는 영천으로, 지역난방공사는 전남광주로…경기도 ‘비상’",
@@ -547,193 +623,6 @@
    ],
    "pin": "region",
    "pin_name": "인천 중구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745535",
-   "title": "[우리동네 부동산]불 꺼진 평택 지식산업센터…텅 빈 사무실에 입주율 10%대도",
-   "time": "2026-12-16 18:26",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "평택시",
-   "summary": "평택 지식산업센터 입주율 10%대 심각한 공실 발생\n삼성전자 평택캠퍼스 등 산단 입주 수요 기대치 미달\n상가·오피스 텅 빈 채 임대 문의 안내판만 방치",
-   "place": "평택시 삼성전자 평택캠퍼스",
-   "latlng": [
-    37.038463,
-    127.056796
-   ],
-   "pin": "place",
-   "pin_name": "삼성전자 평택캠퍼스",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745524",
-   "title": "666억 들여 되살린 인천 굴포천…복원 1년 만에 가보니",
-   "time": "2026-12-16 17:37",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "인천 부평구",
-   "summary": "666억 원 투입 복원된 굴포천 1년 만에 주민 쉼터 정착\n부평구 수변공간 조성으로 산책 및 운동 공간 마련\n내년 초 한국환경공단 보수 작업 완료 후 인수인계 예정",
-   "place": "인천 부평구 굴포천",
-   "latlng": [
-    37.50702,
-    126.72201
-   ],
-   "pin": "region",
-   "pin_name": "인천 부평구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745523",
-   "title": "인천~강원 잇는 ‘동서평화물류고속도로’, 제3차 고속도로 건설계획 포함",
-   "time": "2026-12-16 17:36",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "인천 강화군",
-   "summary": "동서평화물류고속도로 제3차 고속도로 건설계획 반영\n문산~연천 28㎞ 구간 조건부 신규 신설 노선 채택\n강화·인천 영종도~경기 북부~강원 고성 잇는 노선",
-   "place": "인천 강화군 동서평화물류고속도로",
-   "latlng": [
-    37.746,
-    126.488
-   ],
-   "pin": "region",
-   "pin_name": "인천 강화군",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745517",
-   "title": "대규모 광명·중규모 수원…돔구장 2차 관문 넘은 경기 지자체, 지역균형발전 논리 속 불이익 가능성 우려",
-   "time": "2026-12-16 17:19",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "광명시",
-   "summary": "광명시와 수원시 연말 돔구장 대상지 선정 유치전 본격화\n높은 경제성과 발전 가능성 우위에도 배제 우려 제기\n지역균형발전 논리로 도내 지자체 불이익 가능성 우려",
-   "place": "광명시 돔구장",
-   "latlng": [
-    37.47855,
-    126.86439
-   ],
-   "pin": "region",
-   "pin_name": "광명시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745511",
-   "title": "청라7호선 ‘2029년 개통’ 변수 산적…시운전 이견에 2단계 구간은 반복 지반침하",
-   "time": "2026-12-16 17:03",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "인천 서구",
-   "summary": "서울 7호선 청라연장선 1단계 2029년 개통 목표\n시험운행 기간 단축 관련 관계기관 이견으로 변수 발생\n청라국제도시역 연결 2단계 지반침하로 2032년 개통 지연",
-   "place": "인천 서구 청라국제도시역",
-   "latlng": [
-    37.545,
-    126.676
-   ],
-   "pin": "region",
-   "pin_name": "인천 서구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745487",
-   "title": "[단독] 3기 신도시에 밀린 의왕 왕송호수 레일바이크, 역사 속으로 사라지나",
-   "time": "2026-12-16 15:23",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "의왕시",
-   "summary": "의왕 왕송호수 레일바이크 3기 신도시 개발로 철거 위기\nLH 의왕·군포·안산 공공주택지구 공원 조성계획 영향\n운영 협약 2031년까지 연장했으나 착공 전 운행 중단",
-   "place": "의왕시 왕송호수",
-   "latlng": [
-    37.34491,
-    126.96899
-   ],
-   "pin": "region",
-   "pin_name": "의왕시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745479",
-   "title": "용인 반도체 용수 17만t 추가 공급 추진… 여주시 \"상생 협약 이행은?\" 불만 증폭",
-   "time": "2026-12-16 15:08",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "용인시",
-   "summary": "용인 반도체클러스터 하루 17만t 공업용수 추가 공급 추진\n여주시 기존 상생 협약 미이행 및 사전 협의 부재 반발\n여주보 인근 SK 취수장 앞 대규모 총궐기 대회 개최 예정",
-   "place": "용인시 용인 반도체클러스터",
-   "latlng": [
-    37.24057,
-    127.17856
-   ],
-   "pin": "region",
-   "pin_name": "용인시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745476",
-   "title": "“내 지역 상권 우리가 지킨다”…이천 율면상인회, 공식 출범",
-   "time": "2026-12-16 14:54",
-   "source": "중부일보",
-   "category": "상권개발",
-   "region": "이천시",
-   "summary": "이천시 율면 주민들 율면상인회 공식 출범\n지역 상권 활성화 및 경제 발전을 공동 목표로 협력\n창립총회 열고 김광제 창립회장 선출해 본격 활동",
-   "place": "이천시 율면",
-   "latlng": [
-    37.28088,
-    127.44291
-   ],
-   "pin": "region",
-   "pin_name": "이천시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745446",
-   "title": "김포 풍곡IC 오는 30일 개통… 이기형 시장 막바지 현장점검",
-   "time": "2026-12-16 11:26",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "김포시",
-   "summary": "김포 한강시네폴리스 진입도로 풍곡IC 30일 개통\n시네폴리스 산단 진입도로 3구간 공사 마무리\n김포시 시장 현장 점검 실시하며 개통 준비 완료",
-   "place": "김포시 풍곡IC",
-   "latlng": [
-    37.61557,
-    126.71578
-   ],
-   "pin": "region",
-   "pin_name": "김포시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745433",
-   "title": "인천시 “청라연장선 9개월 앞당겨 2029년 7월 개통”",
-   "time": "2026-12-16 10:33",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "인천 서구",
-   "summary": "서울 7호선 청라연장선 2029년 7월 개통 추진\n시공 및 시운전 기간 9개월 단축해 조기 개통\n청라국제도시 교통 편의 개선 위해 행정력 총동원",
-   "place": "인천 서구 청라국제도시",
-   "latlng": [
-    37.545,
-    126.676
-   ],
-   "pin": "region",
-   "pin_name": "인천 서구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745420",
-   "title": "인천 연희공원 호반써밋 파크에디션 ‘GTX 호재’도 품나",
-   "time": "2026-12-16 08:34",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "인천 서구",
-   "summary": "인천 서구 연희공원 호반써밋 파크에디션 28일 입주\nGTX-D·E 노선 제5차 국가철도망 구축계획안 반영\n개통 시 서울 주요 지역까지 30분 이동 가능 기대",
-   "place": "인천 서구 연희공원 호반써밋 파크에디션",
-   "latlng": [
-    37.545,
-    126.676
-   ],
-   "pin": "region",
-   "pin_name": "인천 서구",
    "loc_v": 2
   }
  ]
