@@ -1,8 +1,59 @@
 {
- "updated": "2026-12-23 01:34",
+ "updated": "2026-12-23 11:00",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746029",
+   "title": "[공공기관 지방 이전] 한국마사회는 영천으로, 지역난방공사는 전남광주로…경기도 ‘비상’",
+   "time": "2026-12-23 10:12",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "경기도",
+   "summary": "정부 제2차 공공기관 지방이전 계획 공식 발표\n마사회·지역난방공사 등 도내 주요 기관 대상 포함\n지역 일자리 감소 및 세수 유출 우려 확산",
+   "place": "",
+   "latlng": [
+    37.28847,
+    127.05352
+   ],
+   "pin": "region",
+   "pin_name": "경기도",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746027",
+   "title": "[공공기관 지방 이전] 인천 극지연구소·한국환경공단 등 공공기관 대거 존치…2차 지방이전 명단 확정",
+   "time": "2026-12-23 10:01",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천",
+   "summary": "제2차 공공기관 지방이전 계획서 인천 기관 대거 존치\n한국환경공단·극지연구소 등 인천 잔류 확정\n폴리텍대학 인천캠퍼스는 지방 이전 대상 포함",
+   "place": "",
+   "latlng": [
+    37.456,
+    126.7052
+   ],
+   "pin": "region",
+   "pin_name": "인천",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746018",
+   "title": "인천TP-인천시, 산업단지 환경개선 2개 사업 완료",
+   "time": "2026-12-23 09:10",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천 남동구",
+   "summary": "인천시·인천TP 산단 환경개선 2개 사업 마무리\n남동산단 범죄예방 쉼터 및 경관 개선 사업 실시\n노후공장 리뉴얼 추진 통해 근로 환경 대폭 개선",
+   "place": "인천 남동구 남동국가산업단지",
+   "latlng": [
+    37.400381,
+    126.694462
+   ],
+   "pin": "place",
+   "pin_name": "남동국가산업단지",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363746003",
    "title": "LH 경기남부본부, 광명시흥지구 이주 주민 지원…임대주택 452호 공급",
