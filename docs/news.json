@@ -1,8 +1,59 @@
 {
- "updated": "2026-12-24 11:18",
+ "updated": "2026-12-25 01:14",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746159",
+   "title": "[금주의 파주시] 자율주행버스 ‘파주로’ 개통 앞두고 ‘현문현답’ 현장 점검 外",
+   "time": "2026-12-24 14:30",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "파주시",
+   "summary": "파주시 자율주행버스 '파주로' 29일 개통 앞두고 현장 점검\n파주출판단지에서 운정중앙역 버스환승센터 구간 시승 진행\n승하차 불편 및 안전 관리 방안 점검 완료",
+   "place": "파주시 운정중앙역",
+   "latlng": [
+    37.716127,
+    126.728145
+   ],
+   "pin": "place",
+   "pin_name": "운정중앙역 GTX-A",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746061",
+   "title": "[금주의 구리시] 한옥 숙박부터 조선 저잣거리까지…구리 동구릉 역사문화특구 구상 外",
+   "time": "2026-12-24 14:20",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "구리시",
+   "summary": "구리시, 동구릉 중심 역사문화특구 조성 추진 검토\n한옥 숙박시설 및 조선 저잣거리, 역사체험관 등 구상\n체류형 관광 개발로 지역 경제 활성화 도모",
+   "place": "구리시 동구릉",
+   "latlng": [
+    37.619415,
+    127.13205
+   ],
+   "pin": "place",
+   "pin_name": "동구릉",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746166",
+   "title": "안양시, 운전석 없는 ‘레벨4’ 자율주행차...만안구까지 노선 확대",
+   "time": "2026-12-24 12:40",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "안양시 만안구",
+   "summary": "안양시, 관악역~안양예술공원 자율주행 셔틀 운행 시작\n운전석 없는 레벨4 차량으로 총 5.2㎞ 노선 운행\n공휴일 제외 수~일요일 1시간 간격 무료 운행",
+   "place": "안양시 만안구 관악역",
+   "latlng": [
+    37.419568,
+    126.9085
+   ],
+   "pin": "place",
+   "pin_name": "관악역 1호선",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363746157",
    "title": "[금주의 제물포구의회] 내항 재개발 신속 추진·원도심 상생발전 촉구 外",
@@ -575,105 +626,6 @@
    ],
    "pin": "region",
    "pin_name": "수원시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745586",
-   "title": "연내 착공 계획했던 검단신도시 연결도로 개설사업…예산 문제로 내년으로",
-   "time": "2026-12-17 12:48",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "인천 서구",
-   "summary": "검단신도시 연결도로 개설사업 착공이 내년으로 연기됨\n아라동 중심상업지구와 원당대로를 잇는 노선임\n공사비 예산 미확보로 상반기 착공을 추진함",
-   "place": "인천 서구 검단신도시",
-   "latlng": [
-    37.545,
-    126.676
-   ],
-   "pin": "region",
-   "pin_name": "인천 서구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745583",
-   "title": "100억 들인 의왕 왕송호수 레일파크…3기 신도시 공원에 품을까",
-   "time": "2026-12-17 12:06",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "의왕시",
-   "summary": "의왕 왕송호수 레일파크를 3기 신도시 공원에 포함 요구\n의왕시와 운영사는 운영 계약을 5년 연장함\n레일바이크 전동화 및 야간개장 등 경쟁력 강화 추진",
-   "place": "의왕시 왕송호수 레일파크",
-   "latlng": [
-    37.310886,
-    126.950303
-   ],
-   "pin": "place",
-   "pin_name": "경기의왕레일파크",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745561",
-   "title": "경기도 도로망 확 바뀐다…8조8천억 규모 23개 사업 국가계획 반영",
-   "time": "2026-12-17 10:44",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "",
-   "summary": "8조8천억 원 규모 도로사업 23개 국가계획 반영\n제3차 고속도로·제6차 국도국지도 건설계획 확정\n경기 북부 접경지역 및 남부 반도체 도로망 구축",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745553",
-   "title": "김포시, 인하대 메디컬캠퍼스 조성 본격화…전담 TF 가동",
-   "time": "2026-12-17 09:57",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "김포시",
-   "summary": "김포시 인하대 메디컬캠퍼스 조성 전담 TF 가동\n병상 확보 및 대학 위치 변경 승인 인허가 논의\n관계기관 협력체계 구축 통해 개발 현안 해결",
-   "place": "김포시 풍무역세권개발",
-   "latlng": [
-    37.616319,
-    126.73336
-   ],
-   "pin": "place",
-   "pin_name": "김포 풍무역세권 도시개발사업",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745550",
-   "title": "김포 국도 48호선 태리IC 개량사업 확정…국비 530억 투입",
-   "time": "2026-12-17 09:53",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "김포시",
-   "summary": "국도 48호선 태리IC 개량사업 국가계획 확정\n총사업비 530억 원 전액 국비 투입 진행\n2.5km 구간 개량으로 상습 교통정체 해소",
-   "place": "김포시 태리IC",
-   "latlng": [
-    37.60777,
-    126.744299
-   ],
-   "pin": "place",
-   "pin_name": "장곡IC",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745542",
-   "title": "인천공항 첨단복합항공단지 ‘부품지원 부지’ 자유무역지역 운영 개시...MRO 핵심 기반 갖춰",
-   "time": "2026-12-17 09:07",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "인천 중구",
-   "summary": "인천공항 첨단복합항공단지 부품지원 부지 자유무역지역 운영\n엔진·부품 관세 부담 없는 정비·보관·재수출 환경 조성\n기체·부품 정비 아우르는 원스톱 MRO 클러스터 구축",
-   "place": "인천 중구 인천공항 첨단복합항공단지",
-   "latlng": [
-    37.47354,
-    126.62141
-   ],
-   "pin": "region",
-   "pin_name": "인천 중구",
    "loc_v": 2
   }
  ]
