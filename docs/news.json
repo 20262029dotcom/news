@@ -1,8 +1,59 @@
 {
- "updated": "2026-12-24 01:23",
+ "updated": "2026-12-24 11:18",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746157",
+   "title": "[금주의 제물포구의회] 내항 재개발 신속 추진·원도심 상생발전 촉구 外",
+   "time": "2026-12-24 10:36",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "인천",
+   "summary": "인천항 내항 1·8부두 재개발 신속 추진 촉구\n원도심 활성화를 위한 종합 발전 대책 요구\n제물포구의회 관련 결의안 만장일치 채택",
+   "place": "인천 중구 인천항 내항",
+   "latlng": [
+    37.456,
+    126.7052
+   ],
+   "pin": "region",
+   "pin_name": "인천",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746160",
+   "title": "인천지역 ‘취업기대 심리’ 20개월 만에 최저...집값 전망도 내리막",
+   "time": "2026-12-24 10:14",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "인천",
+   "summary": "인천지역 취업기대 심리 20개월 만에 최저\n소비자동향지수 80으로 하락세 지속\n부동산 시장 집값 전망도 동반 하락",
+   "place": "",
+   "latlng": [
+    37.456,
+    126.7052
+   ],
+   "pin": "region",
+   "pin_name": "인천",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745980",
+   "title": "[금주의 안성시] 2026 안성을 빛낸 10대 뉴스 선정… “1위는 교통 인프라 개선” 外",
+   "time": "2026-12-24 10:00",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "안성시",
+   "summary": "안성시 2026년 10대 뉴스 1위 교통 인프라\n광역버스 및 시외버스 노선 신설 확대\n도로 개통 등 교통 환경 개선 성과 인정",
+   "place": "안성시",
+   "latlng": [
+    36.991317,
+    127.193517
+   ],
+   "pin": "place",
+   "pin_name": "농협안성팜랜드",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363746043",
    "title": "[시군정담] 격자형 철도망 구축… 수원의 철도 르네상스 시대가 열린다",
