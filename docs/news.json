@@ -1,8 +1,25 @@
 {
- "updated": "2026-12-25 11:14",
+ "updated": "2026-12-26 01:20",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746185",
+   "title": "안양시, ‘2026년 10대 뉴스’ 선정...철도 지하화부터 AI 안전망까지",
+   "time": "2026-12-25 12:42",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "안양시",
+   "summary": "안양 경부선 철도 지하화 추진\n석수~명학 구간 7.5km 대상\n국토부 종합계획안 조건부 반영",
+   "place": "안양시 경부선 철도",
+   "latlng": [
+    37.39385,
+    126.95706
+   ],
+   "pin": "region",
+   "pin_name": "안양시",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363746180",
    "title": "국토부, 군포산본신도시 재건축 물량 족쇄 풀었다…8천364가구 동시 추진",
@@ -609,40 +626,6 @@
    ],
    "pin": "region",
    "pin_name": "의왕시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745674",
-   "title": "소병훈·안태준 “광주 난개발 해법 찾겠다”… 경기도와 수정법 규제 개선 논의",
-   "time": "2026-12-18 16:40",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "광주시",
-   "summary": "광주시 자연보전권역 규제 개선 토론회 개최\n중첩규제 완화 및 난개발 정비 방안 논의\n국회와 경기도가 참여해 제도적 해법 모색",
-   "place": "광주시 G스타디움",
-   "latlng": [
-    37.398576,
-    127.259885
-   ],
-   "pin": "place",
-   "pin_name": "광주시G-스타디움",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745672",
-   "title": "경기도 12곳 토허제 6개월 연장…세수 확보 ‘빨간불’",
-   "time": "2026-12-18 16:01",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "수원시",
-   "summary": "경기도 내 12개 지역 토지거래허가구역 6개월 연장\n수원·성남 등 투기과열지구 및 조정대상지역 유지\n부동산 규제 연장으로 경기도 취득세 감소 우려",
-   "place": "",
-   "latlng": [
-    37.26333,
-    127.02875
-   ],
-   "pin": "region",
-   "pin_name": "수원시",
    "loc_v": 2
   }
  ]

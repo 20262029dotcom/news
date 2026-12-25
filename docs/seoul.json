@@ -1,8 +1,93 @@
 {
- "updated": "2026-12-25 11:15",
+ "updated": "2026-12-26 01:21",
  "region": "서울",
- "source": "서울경제 · 한국경제",
+ "source": "한국경제 · 서울경제",
  "items": [
+  {
+   "url": "https://www.hankyung.com/article/2026122522661",
+   "title": "전세 13억에도 몰려들더니…\"대치동 안 갈래요\" 반전",
+   "time": "2026-12-25 17:03",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "강남구",
+   "summary": "대치동 학군지 전세 수요 감소세\n고교학점제 등 교육 제도 변화 영향\n토지거래허가제 등 규제 변수 상존",
+   "place": "강남구 대치동",
+   "latlng": [
+    37.493242,
+    127.056694
+   ],
+   "pin": "place",
+   "pin_name": "대치동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026122522651",
+   "title": "'아파트 불가' 일원동 단독주택지, 최고 26층 1031가구 들어선다",
+   "time": "2026-12-25 17:02",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "강남구",
+   "summary": "일원동 단독주택지 재건축 추진\n최고 26층 1031가구 규모 조성\n서울시 소규모주택 통합심의 통과",
+   "place": "강남구 일원동",
+   "latlng": [
+    37.479565,
+    127.08043
+   ],
+   "pin": "place",
+   "pin_name": "일원동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026122522671",
+   "title": "약수역·상봉터미널에 7177가구 조성",
+   "time": "2026-12-25 17:02",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "중구",
+   "summary": "약수역·상봉터미널 도심복합사업\n총 7177가구 규모 주택 공급 추진\n내년 상반기 민간 건설사 선정 예정",
+   "place": "중구 약수역",
+   "latlng": [
+    37.554505,
+    127.010892
+   ],
+   "pin": "place",
+   "pin_name": "약수역 3호선",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026122522641",
+   "title": "압구정1구역 용적률 갈등 봉합…재건축 시동",
+   "time": "2026-12-25 17:02",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "강남구",
+   "summary": "압구정1구역 재건축 사업 시동\n용적률 갈등 봉합 및 통합 합의\n정비업체 입찰 등 절차 본격화",
+   "place": "강남구 압구정1구역",
+   "latlng": [
+    37.5177,
+    127.0473
+   ],
+   "pin": "region",
+   "pin_name": "강남구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612251946i",
+   "title": "LH, 약수역·장위12 등 서울 도심복합 4곳 7177가구 사업자 공모",
+   "time": "2026-12-25 10:19",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "중구",
+   "summary": "약수역·장위12구역 등 4곳 공모\n총 7177가구 규모 도심복합사업\n2029년 착공 및 2033년 준공 목표",
+   "place": "중구 약수역",
+   "latlng": [
+    37.554505,
+    127.010892
+   ],
+   "pin": "place",
+   "pin_name": "약수역 3호선",
+   "loc_v": 2
+  },
   {
    "url": "https://www.sedaily.com/article/20131019",
    "title": "서울 아파트값 4주째 낙폭 확대…25개 구 중 12곳 하락[집슐랭]",
@@ -35,6 +120,74 @@
    "loc_v": 2
   },
   {
+   "url": "https://www.hankyung.com/article/2026122414791",
+   "title": "은마 30억 깨지고 강남 밖도 5억 '뚝'…서울 심상찮다",
+   "time": "2026-12-24 18:40",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "강남구",
+   "summary": "강남 재건축 대장주 가격 조정\n은마·잠실주공5단지 하락세\n서울 아파트값 4주 연속 하락",
+   "place": "강남구 은마아파트",
+   "latlng": [
+    37.497418,
+    127.065327
+   ],
+   "pin": "place",
+   "pin_name": "은마아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026122414761",
+   "title": "한남3·방배13·마천4·수색8구역…올해 정비사업 3.1만가구 '첫삽'",
+   "time": "2026-12-24 18:35",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "용산구",
+   "summary": "한남3·방배13 등 정비사업 착공\n올해 서울 3.1만 가구 공급 예정\n수색8구역 등 사업 속도 본격화",
+   "place": "용산구 한남3구역",
+   "latlng": [
+    37.528168,
+    126.999837
+   ],
+   "pin": "place",
+   "pin_name": "한남재정비촉진지구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026122414771",
+   "title": "양재 'R&D'·잠실 '관광' 거점으로",
+   "time": "2026-12-24 18:34",
+   "source": "한국경제",
+   "category": "토지/개발",
+   "region": "서초구",
+   "summary": "양재 R&D 및 잠실 관광 거점화\n서울시 지구단위계획 결정 확정\n창동 역세권 고밀복합개발 유도",
+   "place": "서초구 양재동",
+   "latlng": [
+    37.472004,
+    127.037464
+   ],
+   "pin": "place",
+   "pin_name": "양재동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026122414781",
+   "title": "'20억 로또' 디에이치 반포124…내달 5일 1순위 청약",
+   "time": "2026-12-24 18:34",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "서초구",
+   "summary": "디에이치 반포124 청약 일정\n내달 5일 1순위 청약 접수 시작\n일반분양 1801가구 대규모 공급",
+   "place": "서초구 디에이치 반포124",
+   "latlng": [
+    37.503289,
+    126.987443
+   ],
+   "pin": "place",
+   "pin_name": "디에이치반포124아파트 (예정)",
+   "loc_v": 2
+  },
+  {
    "url": "https://www.sedaily.com/article/20130945",
    "title": "서울 한복판 축구장 8개 크기 부지 생겨, 신규 주택 공급지로 주목",
    "time": "2026-12-24 18:18",
@@ -42,6 +195,113 @@
    "category": "토지/개발",
    "region": "",
    "summary": "공공기관 이전 부지 주택 공급 추진\\n서울 도심·강남 대규모 사옥 부지 대상\\n농협·수협·코트라 등 9곳 부지 주목",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026122414201",
+   "title": "여의도·용산 公기관 땅, LH가 사들여 주택공급",
+   "time": "2026-12-24 18:02",
+   "source": "한국경제",
+   "category": "토지/개발",
+   "region": "용산구",
+   "summary": "여의도·용산 공공기관 부지 활용\nLH 주도 주택 공급 속도전 추진\n강남권 직주근접 부지 후보 검토",
+   "place": "용산구",
+   "latlng": [
+    37.551274,
+    126.988208
+   ],
+   "pin": "place",
+   "pin_name": "YTN서울타워",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612241035i",
+   "title": "내년 1~2월 서울 정비사업 17.5조 입찰…올해 초의 3배",
+   "time": "2026-12-24 17:51",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "",
+   "summary": "내년 초 서울 정비사업 입찰 활기\n17.5조 규모로 올해 초의 3배 수준\n압구정·목동 등 주요 단지 응찰",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026122413501",
+   "title": "은마 30억, 잠실주공5단지 40억 깨졌다",
+   "time": "2026-12-24 17:49",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "강남구",
+   "summary": "강남 재건축 대장주 가격 하락\n은마 30억·잠실주공5단지 40억 하회\n서울 아파트값 4주 연속 하락세",
+   "place": "강남구 은마아파트",
+   "latlng": [
+    37.497418,
+    127.065327
+   ],
+   "pin": "place",
+   "pin_name": "은마아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612086775i",
+   "title": "\"2030년대 초반까지 공급 부족\"…전문가가 꼽은 유망 지역",
+   "time": "2026-12-24 17:30",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "2030년대 초반까지 공급 부족 예상\n전문가들이 꼽는 유망 지역 주목\n향후 부동산 시장 흐름 전망",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612240852i",
+   "title": "서울 집값 3년 8개월 만에 최대 낙폭…전셋값 오름폭도 '반토막'",
+   "time": "2026-12-24 17:07",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 집값 3년 8개월 만에 최대 낙폭\n강남3구 조정 여파 전방위 확산\n전셋값 오름폭도 절반 수준 축소",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612240751i",
+   "title": "아이스링크에 300석 공연장까지…반포 '역대급 단지' 베일 벗었다",
+   "time": "2026-12-24 15:34",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "서초구",
+   "summary": "디에이치 반포124 모델하우스 공개\n일반분양 1801가구 대규모 단지\n2027년 12월 입주 예정 단지",
+   "place": "서초구 디에이치 반포124",
+   "latlng": [
+    37.503289,
+    126.987443
+   ],
+   "pin": "place",
+   "pin_name": "디에이치반포124아파트 (예정)",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612241011i",
+   "title": "청약 경쟁률 상위 30곳 중 22곳이 역세권…1월 의정부·과천서 분양",
+   "time": "2026-12-24 15:26",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "청약 경쟁률 상위권 역세권 집중\n지난 3년간 1순위 청약 데이터 분석\n내년 의정부·과천 등 분양 예정",
    "place": "",
    "latlng": null,
    "pin": "region",
@@ -83,6 +343,23 @@
    "loc_v": 2
   },
   {
+   "url": "https://www.hankyung.com/article/2026122404716",
+   "title": "강남 따라잡는 줄 알았는데…집주인들 한숨 깊어진 '이곳'",
+   "time": "2026-12-24 14:00",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "동작구",
+   "summary": "동작·성동·광진 등 낙폭 확대\n서울 전셋값 오름폭 절반으로 축소\n주요 지역 아파트 가격 하락세",
+   "place": "동작구",
+   "latlng": [
+    37.513606,
+    126.94539
+   ],
+   "pin": "place",
+   "pin_name": "노량진컵밥거리",
+   "loc_v": 2
+  },
+  {
    "url": "https://www.sedaily.com/article/20130738",
    "title": "창동역 11만8000㎡ 호텔 특화구역…왕십리·삼양사거리에 719가구 공공주택",
    "time": "2026-12-24 13:59",
@@ -100,6 +377,23 @@
    "loc_v": 2
   },
   {
+   "url": "https://www.hankyung.com/article/2026122382096",
+   "title": "공공기관 174곳 지방 간다는데…서울역·수서역에 쏠리는 눈 [시장톡]",
+   "time": "2026-12-24 13:30",
+   "source": "한국경제",
+   "category": "토지/개발",
+   "region": "용산구",
+   "summary": "공공기관 지방 이전 부지 활용\n서울역·수서역 등 유휴지 주목\n수도권 옛 청사 활용 방안 검토",
+   "place": "용산구 서울역",
+   "latlng": [
+    37.553329,
+    126.96975
+   ],
+   "pin": "place",
+   "pin_name": "서울역 공항철도",
+   "loc_v": 2
+  },
+  {
    "url": "https://www.sedaily.com/article/20130707",
    "title": "“한 달 뼈빠지게 벌어서 집주인 다 주네”…서울 평균 월세 ‘135만원’ 넘었다",
    "time": "2026-12-24 12:43",
@@ -111,6 +405,23 @@
    "latlng": null,
    "pin": "region",
    "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612240302i",
+   "title": "한남3·방배13 등 첫 삽…올해 서울 정비사업 착공 3만가구 넘었다",
+   "time": "2026-12-24 11:28",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "용산구",
+   "summary": "한남3·방배13구역 등 착공 시작\n올해 서울 정비사업 3만 가구 공급\n내년 상반기 1.4만 가구 추가 목표",
+   "place": "용산구 한남3구역",
+   "latlng": [
+    37.528168,
+    126.999837
+   ],
+   "pin": "place",
+   "pin_name": "한남재정비촉진지구",
    "loc_v": 2
   },
   {
@@ -1592,220 +1903,6 @@
    "latlng": null,
    "pin": "region",
    "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202612189548i",
-   "title": "위례과천선·CTX 민자철도사업 본격화…내년 상반기 우선협상",
-   "time": "2026-12-18 17:38",
-   "source": "한국경제",
-   "category": "도로확장",
-   "region": "강남구",
-   "summary": "위례과천선 및 CTX 민자철도 사업 본격 추진\n정부과천청사에서 압구정역까지 21분 소요\n내년 상반기 우선협상대상자 지정 절차 착수",
-   "place": "강남구 압구정역",
-   "latlng": [
-    37.526491,
-    127.028509
-   ],
-   "pin": "place",
-   "pin_name": "압구정역 3호선",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026121893811",
-   "title": "압구정3·목동8단지 1.3만가구 재건축 '탄력'",
-   "time": "2026-12-18 17:02",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "강남구",
-   "summary": "압구정3구역 및 목동8단지 통합심의 통과\n압구정3구역 최고 65층 5229가구 재건축\n신이문역세권·마포4구역 내년 사업시행인가 추진",
-   "place": "강남구 압구정3구역",
-   "latlng": [
-    37.5177,
-    127.0473
-   ],
-   "pin": "region",
-   "pin_name": "강남구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026121893821",
-   "title": "서울 전역·경기 12곳 토허구역 내년 6월까지 연장",
-   "time": "2026-12-18 17:00",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "서울 전역 토지거래허가구역 지정 6개월 연장\n경기 12개 주요 지역 포함 규제 현행 유지\n집값 주춤 속에 전월세난 심화 우려 지속",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202612189118i",
-   "title": "토허구역 6개월 연장…전셋값 96주째 오르는데 '실거주 2년' 그대로",
-   "time": "2026-12-18 15:32",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "수도권 토지거래허가구역 내년 6월까지 연장\n투기과열지구 및 2년 실거주 의무 현행 유지\n전셋값 연속 상승 속 임차인 부담 계속될 듯",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20128479",
-   "title": "‘압구정 현대’ 계승 압구정3구역 통합심의 문턱 넘어",
-   "time": "2026-12-18 14:39",
-   "source": "서울경제",
-   "category": "재건축/재개발",
-   "region": "강남구",
-   "summary": "강남구 압구정3구역 통합심의 문턱 넘어서\n최고 65층 5229가구 대단지로 재건축 추진\n압구정역-한강 공원 보행로 및 덮개공원 조성",
-   "place": "강남구 압구정3구역",
-   "latlng": [
-    37.5177,
-    127.0473
-   ],
-   "pin": "region",
-   "pin_name": "강남구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20128478",
-   "title": "서울 전역·경기 12개 지역 토허구역 6개월 연장",
-   "time": "2026-12-18 14:38",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "서울 전역 및 경기 12개 지역 토허구역 연장\n투기과열지구·조정대상지역 지정 내년 6월까지\n집값 변동성 고려해 규제지역 현행대로 유지",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026121889037",
-   "title": "서울·경기 토허구역 6개월 연장…규제지역도 유지",
-   "time": "2026-12-18 14:32",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "서울 전역 토지거래허가구역 6개월 재연장\n용산정비창 일대 토지거래허가구역 1년 연장\n수도권 투기과열지구 및 조정대상지역 현행 유지",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20128452",
-   "title": "[속보] 서울 전역·경기 12개 지역 토허구역 지정 6개월 연장",
-   "time": "2026-12-18 14:13",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "서울 전역 및 경기 12곳 토허구역 6개월 연장\n국토부 중앙도시계획위 거쳐 재지정 확정\n지정 기간 내년 1월부터 6월 30일까지 유지",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026121888167",
-   "title": "[속보] 서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장",
-   "time": "2026-12-18 14:04",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "서울 전역 토지거래허가구역 지정 6개월 연장\n경기 12개 지역 포함한 수도권 규제 유지\n내년 6월 말까지 토지거래 허가 의무 적용",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20128380",
-   "title": "‘20억 로또’ 디에이치 반포124 연내 분양 무산…서류 미비로 연기",
-   "time": "2026-12-18 11:19",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "서초구",
-   "summary": "서초구 디에이치 반포124 연내 분양 결국 무산\n분양가 심의 보류 및 입주자모집 서류 연기\n올해 안 청약 절차 진행은 사실상 불가능",
-   "place": "서초구 반포주공1단지",
-   "latlng": [
-    37.501652,
-    126.989856
-   ],
-   "pin": "place",
-   "pin_name": "디에이치반포124반포국제공인중개사사무소",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20128305",
-   "title": "서울 아파트 월세 비중 50% 돌파…보증금·월세 동반 급등",
-   "time": "2026-12-18 09:57",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "서울 아파트 임대차 시장 월세 비중 50% 돌파\n전세 매물 품귀 속 전세의 월세화 가속화\n전용 84㎡ 보증금 및 월세 동반 급등세",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202612188130i",
-   "title": "209가구 강변강서, '용산 아이파크 주거벨트'로 소규모 한계 넘나",
-   "time": "2026-12-18 09:46",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "용산구",
-   "summary": "용산 강변강서 아파트 소규모 재건축 추진\n전면1구역 거점 삼아 갈월동 연계 주거벨트 구상\n삼성물산 조경 협업으로 브랜드 단지 개발",
-   "place": "용산구 강변강서아파트",
-   "latlng": [
-    37.5323,
-    126.99
-   ],
-   "pin": "region",
-   "pin_name": "용산구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026121878706",
-   "title": "544가구 모집에 청약은 달랑 52건…경기 분양시장 '비상'",
-   "time": "2026-12-18 08:51",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "경기 지역 아파트 청약 미달 사태 속출\n서울 아파트 청약 경쟁률도 31개월 만에 최저\n수도권 전반의 분양 시장 청약 심리 위축",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026121878167",
-   "title": "월세 2000만원 나왔는데…이준호, 175억 강남 빌딩 허문다 [집코노미-핫!부동산]",
-   "time": "2026-12-18 08:30",
-   "source": "한국경제",
-   "category": "상권개발",
-   "region": "강남구",
-   "summary": "가수 이준호 175억 원 강남 빌딩 철거 추진\n월 2000만 원 임대수익 포기 후 신축 결정\n강남권 건물 개발 통한 자산 가치 재평가",
-   "place": "강남구",
-   "latlng": [
-    37.509111,
-    127.048929
-   ],
-   "pin": "place",
-   "pin_name": "서울선릉과정릉",
    "loc_v": 2
   }
  ]
