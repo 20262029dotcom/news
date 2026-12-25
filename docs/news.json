@@ -1,8 +1,25 @@
 {
- "updated": "2026-12-25 01:14",
+ "updated": "2026-12-25 11:14",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746180",
+   "title": "국토부, 군포산본신도시 재건축 물량 족쇄 풀었다…8천364가구 동시 추진",
+   "time": "2026-12-24 18:01",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "군포시",
+   "summary": "산본신도시 4개 구역 재건축 물량 규제 해제\n총 8천364가구 재건축 동시 추진 길 열려\n특별정비계획 결정 및 지정안 조건부 의결",
+   "place": "군포시 산본신도시",
+   "latlng": [
+    37.36152,
+    126.9349
+   ],
+   "pin": "region",
+   "pin_name": "군포시",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363746159",
    "title": "[금주의 파주시] 자율주행버스 ‘파주로’ 개통 앞두고 ‘현문현답’ 현장 점검 外",

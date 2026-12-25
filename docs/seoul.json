@@ -1,8 +1,118 @@
 {
- "updated": "2026-12-25 01:17",
+ "updated": "2026-12-25 11:15",
  "region": "서울",
- "source": "한국경제 · 서울경제",
+ "source": "서울경제 · 한국경제",
  "items": [
+  {
+   "url": "https://www.sedaily.com/article/20131019",
+   "title": "서울 아파트값 4주째 낙폭 확대…25개 구 중 12곳 하락[집슐랭]",
+   "time": "2026-12-25 06:46",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 아파트값 낙폭 4주째 확대\\n양천·영등포구 등 하락세 전환\\n외곽 중저가 지역 오름폭 급격히 둔화",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20130960",
+   "title": "‘20억 로또’ 디에이치반포124, 내달 4일부터 청약 돌입",
+   "time": "2026-12-24 18:46",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "서초구",
+   "summary": "디에이치반포124 내달 4일 청약 실시\\n당첨 시 최소 20억 시세 차익 예상\\n25일 견본주택 개관 후 본격 분양",
+   "place": "서초구 디에이치반포124",
+   "latlng": [
+    37.503289,
+    126.987443
+   ],
+   "pin": "place",
+   "pin_name": "디에이치반포124아파트 (예정)",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20130945",
+   "title": "서울 한복판 축구장 8개 크기 부지 생겨, 신규 주택 공급지로 주목",
+   "time": "2026-12-24 18:18",
+   "source": "서울경제",
+   "category": "토지/개발",
+   "region": "",
+   "summary": "공공기관 이전 부지 주택 공급 추진\\n서울 도심·강남 대규모 사옥 부지 대상\\n농협·수협·코트라 등 9곳 부지 주목",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20130765",
+   "title": "방배13구역도 착공…서울 정비사업 착공 초과 목표 달성",
+   "time": "2026-12-24 14:28",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "서초구",
+   "summary": "서울 정비사업 착공 목표 초과 달성\\n올해 총 3만1188가구 착공 실적 기록\\n방배13구역 착공으로 공급 물량 확대",
+   "place": "서초구 방배13구역",
+   "latlng": [
+    37.477978,
+    126.993443
+   ],
+   "pin": "place",
+   "pin_name": "방배13구역",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20130731",
+   "title": "[서울 아파트가격 낙폭 확대] 양천·영등포도 꺾였다…외곽 상승세도 둔화",
+   "time": "2026-12-24 14:00",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "양천구",
+   "summary": "양천·영등포 아파트값 하락 전환\\n목동·여의도 등 주요 재건축 지역 확산\\n대출 규제로 서울 전체 낙폭 확대",
+   "place": "",
+   "latlng": [
+    37.5171,
+    126.8663
+   ],
+   "pin": "region",
+   "pin_name": "양천구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20130738",
+   "title": "창동역 11만8000㎡ 호텔 특화구역…왕십리·삼양사거리에 719가구 공공주택",
+   "time": "2026-12-24 13:59",
+   "source": "서울경제",
+   "category": "상권개발",
+   "region": "도봉구",
+   "summary": "창동역 일대 관광숙박특화구역 지정\\n서울아레나 대비 호텔·상업시설 확충\\n왕십리·삼양사거리 공공주택 719가구",
+   "place": "도봉구 창동역",
+   "latlng": [
+    37.653339,
+    127.047645
+   ],
+   "pin": "place",
+   "pin_name": "창동역 1호선",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20130707",
+   "title": "“한 달 뼈빠지게 벌어서 집주인 다 주네”…서울 평균 월세 ‘135만원’ 넘었다",
+   "time": "2026-12-24 12:43",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "수도권 평균 월세 100만원 돌파\\n서울 평균 월세 135만원 웃돌아\\n전월세 및 매매가 상승으로 부담 가중",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
   {
    "url": "https://www.hankyung.com/article/2026122400766",
    "title": "\"가치 오를 것\"…청약 대박 난 단지 10곳 중 7곳은 '역세권'",
