@@ -1,8 +1,22 @@
 {
- "updated": "2026-12-27 00:37",
+ "updated": "2026-12-27 10:17",
  "region": "서울",
  "source": "한국경제 · 서울경제",
  "items": [
+  {
+   "url": "https://www.hankyung.com/article/2026122735077",
+   "title": "버팀목 기준 1억 높여도…서울 전세 4건 중 1건만 '4억 이하'",
+   "time": "2026-12-27 07:46",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "버팀목 대출 기준 1억원 상향\n서울 전세 4건 중 1건만 4억 이하\n대출 가능 전세 매물 비중 낮아",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
   {
    "url": "https://www.hankyung.com/article/2026122630907",
    "title": "직장은 세종, 아이 학교는 서울…맞벌이 부부 눈 돌린 동네",

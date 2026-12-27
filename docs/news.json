@@ -1,8 +1,25 @@
 {
- "updated": "2026-12-27 00:35",
+ "updated": "2026-12-27 10:17",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746201",
+   "title": "인천항만공사, ‘박인서호’ 첫 조직개편...사장 직속 ‘미래사업단’ 신설",
+   "time": "2026-12-27 10:05",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "인천 중구",
+   "summary": "인천항만공사 내년 1월 1일 자 조직 개편 단행\n사장 직속 미래사업단 신설해 주요 현안 역량 집중\n내항 1·8부두 재개발 및 골든하버 투자유치 추진",
+   "place": "인천 중구 인천항 내항 1·8부두",
+   "latlng": [
+    37.47354,
+    126.62141
+   ],
+   "pin": "region",
+   "pin_name": "인천 중구",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363746185",
    "title": "안양시, ‘2026년 10대 뉴스’ 선정...철도 지하화부터 AI 안전망까지",
