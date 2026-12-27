@@ -1,8 +1,144 @@
 {
- "updated": "2026-12-27 10:17",
+ "updated": "2026-12-28 00:56",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746294",
+   "title": "[사설] 빈 상가 세지 못하면 해법도 없다",
+   "time": "2026-12-27 19:00",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "수원시",
+   "summary": "수원 인계동 상가 공실 장기화 심각\n전국 일반상가 공실률 13.7% 역대 최고\n지역 상권 활력 저하 및 악순환 우려",
+   "place": "수원시 인계동",
+   "latlng": [
+    37.26964,
+    127.025638
+   ],
+   "pin": "place",
+   "pin_name": "인계동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746209",
+   "title": "[기자메모] 군포복합물류터미널 이전, 시민의 일상을 바꿀 기회",
+   "time": "2026-12-27 18:51",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "군포시",
+   "summary": "군포복합물류터미널 이전 논의 본격화\n주변 주거단지 교통·소음 문제 해결 필요\n도시 환경 개선 및 시민 일상 변화 기대",
+   "place": "군포시 군포복합물류터미널",
+   "latlng": [
+    37.330947,
+    126.937223
+   ],
+   "pin": "place",
+   "pin_name": "군포복합물류터미널",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746289",
+   "title": "수원시체육회, 수원 돔 구장 유치 기원 홍보 활동나서",
+   "time": "2026-12-27 17:18",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "수원시",
+   "summary": "수원시체육회 돔 구장 유치 홍보 돌입\n지역 경제 활성화 및 도시 브랜드 제고\n주요 체육시설 현수막 게시 등 캠페인",
+   "place": "수원시",
+   "latlng": [
+    37.286957,
+    127.011796
+   ],
+   "pin": "place",
+   "pin_name": "수원화성",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746269",
+   "title": "아파트까지 덮친 소나무재선충병…방제, 예방 비용은 주민들이?",
+   "time": "2026-12-27 15:56",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "수원시",
+   "summary": "아파트 단지 내 소나무재선충병 확산\n공동주택 방제 비용 관리주체 부담 가중\n지자체 예산 지원 한계로 주민 갈등 우려",
+   "place": "수원시",
+   "latlng": [
+    37.286957,
+    127.011796
+   ],
+   "pin": "place",
+   "pin_name": "수원화성",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746264",
+   "title": "LH 남양주사업본부, 현대병원과 진접2 의료시설용지 토지매매 계약",
+   "time": "2026-12-27 15:44",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "남양주시",
+   "summary": "LH 남양주진접2지구 의료시설용지 매각\n현대병원 건립으로 지역 의료 인프라 확충\n풍양역 인근 4만1천㎡ 규모 병원 조성",
+   "place": "남양주시 진접2지구",
+   "latlng": [
+    37.700857,
+    127.173645
+   ],
+   "pin": "place",
+   "pin_name": "남양주진접2 공공주택지구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746263",
+   "title": "평택시, 문화예술로 지역 상권에 활력… ‘문화 날개 프로젝트’ 추진",
+   "time": "2026-12-27 15:43",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "평택시",
+   "summary": "평택시 상권 활력 문화 날개 프로젝트 추진\n내년 1월부터 전통시장·골목상권 공연\n문화예술 연계로 지역 경제 활성화 도모",
+   "place": "평택시",
+   "latlng": [
+    37.080222,
+    127.049889
+   ],
+   "pin": "place",
+   "pin_name": "송탄관광특구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746232",
+   "title": "의정부시, 태릉 국제스케이트장 대체 부지로 녹양동 제안",
+   "time": "2026-12-27 13:21",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "의정부시",
+   "summary": "의정부시 녹양동 국제스케이트장 유치 추진\n대체 부지 공모에 녹양동 일대 제안\n빙상장 및 컬링장 등 인프라 활용 계획",
+   "place": "의정부시 녹양동",
+   "latlng": [
+    37.760131,
+    127.03232
+   ],
+   "pin": "place",
+   "pin_name": "녹양동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746225",
+   "title": "고양시, 도시계획도로 8건 준공 기한 연장",
+   "time": "2026-12-27 13:16",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "고양시",
+   "summary": "고양시 도시계획도로 8건 준공 기한 연장\n덕양구·일산동구 주요 도로 사업 지연\n일부 구간 내년 12월까지 사업 기간 조정",
+   "place": "고양시",
+   "latlng": [
+    37.596101,
+    126.82871
+   ],
+   "pin": "place",
+   "pin_name": "행주산성",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363746201",
    "title": "인천항만공사, ‘박인서호’ 첫 조직개편...사장 직속 ‘미래사업단’ 신설",
@@ -581,68 +717,6 @@
    ],
    "pin": "region",
    "pin_name": "인천 중구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745780",
-   "title": "인천 부평구, 굴포천 2단계 복원 민·관·정 협의체 출범",
-   "time": "2026-12-20 16:33",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "인천 부평구",
-   "summary": "인천 부평구가 굴포천 2단계 복원 민관정 협의체를 출범함\n부평1동~백운쌍굴 1.45km 복개하천을 복원하는 사업임\n지역 주민과 협력해 사업 기본구상 용역을 진행 중임",
-   "place": "인천 부평구 부평1동 행정복지센터",
-   "latlng": [
-    37.494272,
-    126.719967
-   ],
-   "pin": "place",
-   "pin_name": "부평1동행정복지센터",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745766",
-   "title": "LH, 청년들과 주거복지 소통…전세임대 제도 개선 속도",
-   "time": "2026-12-20 15:51",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "",
-   "summary": "LH가 청년 주거복지 토론회를 열고 전세임대 개선을 모색함\n청년층 전월세 불안과 주거비 부담 경감 목소리를 청취함\n역대 최대 규모 주택공급을 목표로 제도 개선에 속도를 냄",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745763",
-   "title": "경기도 12개 지역 토허제 6개월 연장… “집값 안정보다 시장 불확실성만 키워”",
-   "time": "2026-12-20 15:51",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "",
-   "summary": "경기도 내 12개 지역 토지거래허가구역이 6개월 연장됨\n현장에선 주택 거래 위축과 전월세 매물 감소 우려가 나옴\n집값 안정 효과보다 시장 불확실성을 키운다는 지적이 나옴",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745755",
-   "title": "[인터뷰] 김성제 의왕시장, 인구 25만 시대 승부수는 ‘철도망 확충’",
-   "time": "2026-12-20 15:25",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "의왕시",
-   "summary": "의왕시가 6개 공공주택지구에 4만3천 가구를 공급할 예정임\n인구 증가에 대응해 철도망 중심의 교통망 확충을 추진함\n도시 간 이동체계를 재편해 인구 25만 시대를 준비함",
-   "place": "",
-   "latlng": [
-    37.34491,
-    126.96899
-   ],
-   "pin": "region",
-   "pin_name": "의왕시",
    "loc_v": 2
   }
  ]
