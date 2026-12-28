@@ -1,8 +1,110 @@
 {
- "updated": "2026-12-28 11:01",
+ "updated": "2026-12-29 04:53",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746404",
+   "title": "정부 “입주율 80% 때 광역교통망 준공”… 계양신도시 대장홍대선 연장 속도",
+   "time": "2026-12-28 20:04",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천",
+   "summary": "인천계양지구 입주율 80% 시 광역교통망 준공 목표.\n3기 신도시 교통 개선대책 추진방안 발표.\n대장홍대선 연장 등 31개 교통 사업 진행 중.",
+   "place": "인천 계양신도시",
+   "latlng": [
+    37.456,
+    126.7052
+   ],
+   "pin": "region",
+   "pin_name": "인천",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746400",
+   "title": "과천주암, 첫 신혼희망타운 행복주택 청약 접수",
+   "time": "2026-12-28 19:10",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "과천시",
+   "summary": "과천주암지구 C2블록 신혼희망타운 청약 접수.\n전용 46㎡, 55㎡ 평형 342가구 공급.\n주변 시세 80% 수준 임대조건으로 공급.",
+   "place": "과천시 과천주암지구",
+   "latlng": [
+    37.4289,
+    126.98817
+   ],
+   "pin": "region",
+   "pin_name": "과천시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746389",
+   "title": "8년째 제자리인 인천 승기천 복원… “정책적 결단 필요”",
+   "time": "2026-12-28 17:47",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천",
+   "summary": "인천 승기천 복원사업 장기간 답보 상태.\n미추홀구 용일사거리~승기사거리 복개구간 복원.\n경제성 부족 및 차로 축소 문제로 정책 결단 필요.",
+   "place": "인천 미추홀구 승기천",
+   "latlng": [
+    37.456,
+    126.7052
+   ],
+   "pin": "region",
+   "pin_name": "인천",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746353",
+   "title": "인천공항공사, 비즈니스 항공단지 개발사업 ‘제텍스’와 우선협상",
+   "time": "2026-12-28 15:06",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "인천",
+   "summary": "인천공항 비즈니스 항공단지 개발사업 추진.\n글로벌 기업 제텍스를 우선협상 대상자로 선정.\n전용기 터미널 구축으로 항공 서비스 경쟁력 강화.",
+   "place": "인천국제공항",
+   "latlng": [
+    37.449168,
+    126.45092
+   ],
+   "pin": "place",
+   "pin_name": "인천국제공항",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746325",
+   "title": "LH 인천본부, 민간 신축매입 조기착공 총력전...사업시행자 간담회 개최",
+   "time": "2026-12-28 11:30",
+   "source": "중부일보",
+   "category": "시장동향",
+   "region": "인천",
+   "summary": "LH 인천본부 민간 신축매입 조기착공 지원.\n사업시행자 간담회 통해 지연 요인 파악.\n2026년 말까지 착공 추진 사업장 집중 지원.",
+   "place": "인천",
+   "latlng": [
+    37.456591,
+    126.760605
+   ],
+   "pin": "place",
+   "pin_name": "인천대공원",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746312",
+   "title": "고양시 녹색건축 기준 개정…재건축 영향은 제한적",
+   "time": "2026-12-28 10:36",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "고양시",
+   "summary": "고양시 녹색건축 설계기준 개정안 행정예고.\n제로에너지건축물 인증 항목 추가 추진.\n일산신도시 재건축 사업 영향은 제한적 전망.",
+   "place": "고양시 일산신도시",
+   "latlng": [
+    37.65819,
+    126.83195
+   ],
+   "pin": "region",
+   "pin_name": "고양시",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363746294",
    "title": "[사설] 빈 상가 세지 못하면 해법도 없다",
@@ -581,142 +683,6 @@
    ],
    "pin": "place",
    "pin_name": "고양동",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745889",
-   "title": "LH, 조명계획으로 3기 신도시 야간경관 밝힌다",
-   "time": "2026-12-21 17:56",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "남양주시",
-   "summary": "LH, 3기 신도시 야간경관 설계기준 마련.\n남양주왕숙·하남교산 등 6개 지구 적용.\n보행자 안전과 도시 특성 반영한 조명 계획.",
-   "place": "남양주시 왕숙신도시",
-   "latlng": [
-    37.672771,
-    127.164192
-   ],
-   "pin": "place",
-   "pin_name": "남양주왕숙 공공주택지구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745871",
-   "title": "9.5조 경인선 지하화, ‘개발이익 충당’으론 역부족...국비·예타 해법 시급",
-   "time": "2026-12-21 16:56",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "인천",
-   "summary": "경인선 지하화 사업 국비 지원 필요성 제기.\n상부 개발수익만으로는 비용 충당 한계.\n예비타당성조사 기준 개편 등 해법 논의.",
-   "place": "인천 경인선",
-   "latlng": [
-    37.404682,
-    126.773323
-   ],
-   "pin": "place",
-   "pin_name": "경인선외기",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745868",
-   "title": "광명 ‘무의공 이순신길’ 지정 가시화…명예도로명 구간 선정 착수",
-   "time": "2026-12-21 16:51",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "광명시",
-   "summary": "광명시 일직동 ‘무의공 이순신길’ 조성 추진.\n명예도로명 지정 대상 구간 현장 점검.\n향토문화유산 묘역 일대 역사 가치 제고.",
-   "place": "광명시 일직동",
-   "latlng": [
-    37.418547,
-    126.882898
-   ],
-   "pin": "place",
-   "pin_name": "일직동",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745864",
-   "title": "[수도권 규제의 벽] “이천 난개발, 단계적 완화·선진 규제로 전환해야”",
-   "time": "2026-12-21 16:49",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "이천시",
-   "summary": "이천시 자연보전권역 규제 완화 목소리.\n난개발 방지를 위한 계획개발 유도 필요.\n획일적 규제에서 친환경적 관리로 전환.",
-   "place": "이천시",
-   "latlng": [
-    37.195071,
-    127.44597
-   ],
-   "pin": "place",
-   "pin_name": "테르메덴",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745860",
-   "title": "안양도시공사, 능곡우성지역 공공재개발사업 추진 업무협약 체결",
-   "time": "2026-12-21 16:12",
-   "source": "중부일보",
-   "category": "재건축/재개발",
-   "region": "안양시",
-   "summary": "안양도시공사, 능곡우성지역 재개발 협약.\n예비사업시행자와 주민준비위원회 협력.\n공공재개발 사업 추진 기반 마련.",
-   "place": "안양시 능곡우성지역",
-   "latlng": [
-    37.39385,
-    126.95706
-   ],
-   "pin": "region",
-   "pin_name": "안양시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745854",
-   "title": "‘테르메 인천’ 골든하버 사업부지 통합 추진… 내년 착공 변수로",
-   "time": "2026-12-21 15:44",
-   "source": "중부일보",
-   "category": "상권개발",
-   "region": "인천 연수구",
-   "summary": "송도 골든하버 ‘테르메’ 스파 조성 추진.\n사업 부지 통합 절차 착수로 설계 변경.\n2027년 착공 목표에 변수 발생 가능성.",
-   "place": "인천 연수구 송도 골든하버",
-   "latlng": [
-    37.4098,
-    126.6787
-   ],
-   "pin": "region",
-   "pin_name": "인천 연수구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745829",
-   "title": "박남춘 “인천공항 5단계 확장 국토부 장관에 건의...균형발전도 고려”",
-   "time": "2026-12-21 13:03",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "인천",
-   "summary": "인천공항 5단계 확장사업 추진 의지 표명.\n제5활주로 및 제3여객터미널 추가 검토.\n국가 균형발전과 병행한 협의 지속.",
-   "place": "인천국제공항",
-   "latlng": [
-    37.449168,
-    126.45092
-   ],
-   "pin": "place",
-   "pin_name": "인천국제공항",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745806",
-   "title": "인천 운북동 자동차보관소 확장 갈등 일단락…주민·업체 상생협약",
-   "time": "2026-12-21 10:49",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "인천 중구",
-   "summary": "영종구 운북동 자동차보관소 갈등 해결.\n주민과 운영업체 간 상생 협약 체결.\n도시가스 배관 매설 및 차광막 설치 합의.",
-   "place": "인천 중구 운북동",
-   "latlng": [
-    37.47354,
-    126.62141
-   ],
-   "pin": "region",
-   "pin_name": "인천 중구",
    "loc_v": 2
   }
  ]

@@ -1,8 +1,123 @@
 {
- "updated": "2026-12-28 11:01",
+ "updated": "2026-12-29 04:56",
  "region": "서울",
  "source": "서울경제 · 한국경제",
  "items": [
+  {
+   "url": "https://www.sedaily.com/article/20131760",
+   "title": "내년 도시정비사업, 100조 ‘큰 장’ 선다",
+   "time": "2026-12-28 17:41",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "",
+   "summary": "내년 도시정비사업 시장 100조 원 돌파 전망\n압구정·여의도·목동·성수 등 정비사업 지속\n1기 신도시 재건축 본격화로 주택 공급 확대",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20131759",
+   "title": "목동·여의도 ‘2차전’에 송파·분당도…4월까지 1조 이상만 12곳[내년 정비사업 100조]",
+   "time": "2026-12-28 17:41",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "",
+   "summary": "내년 정비사업 시장 목동·송파·분당이 주도\n4월까지 1조 원 이상 대형 사업지 12곳\n서울 핵심지와 수도권 재건축 사업 본격화",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20131758",
+   "title": "오세훈 “재초환은 분명한 이중과세”",
+   "time": "2026-12-28 17:39",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "오세훈 시장 재건축초과이익환수제 재검토 촉구\n강남권 첫 재초환 부담금 부과 앞두고 간담회\n부동산 가격 안정을 위한 제도 개선 정부 요청",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20131756",
+   "title": "서울 내년 입주 30% 급감…한숨 커지는 세입자",
+   "time": "2026-12-28 17:39",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "내년 서울 주택 입주 물량 30% 급감 전망\n인허가·착공 물량 감소로 공급 절벽 현실화\n정비사업 이주 수요 겹쳐 임대차 시장 불안",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20131675",
+   "title": "서울 주택공급 현황판 확대…도생·오피스텔도 한눈에",
+   "time": "2026-12-28 15:04",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울시 주택공급 현황판 정보 7종으로 확대\n도시형생활주택 및 오피스텔 착공 정보 제공\n시민 주거 선택 지원 위한 공급 정보 전면 공개",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20131646",
+   "title": "고덕역 일대 개발규제 완화…명일동 상업용지 복합개발 탄력",
+   "time": "2026-12-28 14:39",
+   "source": "서울경제",
+   "category": "상권개발",
+   "region": "강동구",
+   "summary": "강동구 명일동 고덕역 일대 개발 규제 완화\n고덕역 5·9호선 환승역세권 상업지구 조성\n배후 주거지 지원 및 복합개발 사업 탄력",
+   "place": "강동구 고덕역",
+   "latlng": [
+    37.53,
+    127.1237
+   ],
+   "pin": "region",
+   "pin_name": "강동구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20131642",
+   "title": "내년 1월 전국 1.6만가구 분양…과천에만 4000가구 몰려",
+   "time": "2026-12-28 14:35",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "내년 1월 전국 아파트 1.6만가구 분양 예정\n과천과 서울 강북구 등 대규모 정비사업 분양\n연내 이월 물량 겹쳐 비수기에도 공급 집중",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20131607",
+   "title": "올해 마지막 든든전세주택 900가구…HUG, 30일부터 모집",
+   "time": "2026-12-28 13:25",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "HUG 든든전세주택 900가구 입주자 모집\n서울·인천·경기 등 수도권 도심에 주로 공급\n올해 총 3600가구 공공전세주택 모집 완료",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
   {
    "url": "https://www.sedaily.com/article/20131535",
    "title": "부담금 부과 이틀 앞두고…오세훈 “재초환 전면 재검토해야”",
@@ -1643,362 +1758,6 @@
    ],
    "pin": "region",
    "pin_name": "노원구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026122136671",
-   "title": "'철근 누락' 삼성역 GTX, 내년 5월께 무정차 통과",
-   "time": "2026-12-21 18:08",
-   "source": "한국경제",
-   "category": "도로확장",
-   "region": "강남구",
-   "summary": "GTX 삼성역 내년 5월 무정차 통과\n기둥 단면에 강판 덧대 보강 공사\n동탄에서 서울역 25~28분 소요",
-   "place": "강남구 삼성역",
-   "latlng": [
-    37.5177,
-    127.0473
-   ],
-   "pin": "region",
-   "pin_name": "강남구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20129400",
-   "title": "철길 걷어내고 바이오 산단…동북권 직주락 거점으로 탈바꿈",
-   "time": "2026-12-21 18:01",
-   "source": "서울경제",
-   "category": "토지/개발",
-   "region": "노원구",
-   "summary": "창동차량기지 부지 바이오 산단 조성\n동북권 직주락 거점 탈바꿈 추진\n8월 경기 진접으로 기지 이전 예정",
-   "place": "노원구 창동차량기지",
-   "latlng": [
-    37.654,
-    127.0567
-   ],
-   "pin": "region",
-   "pin_name": "노원구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20129399",
-   "title": "고덕·수서기지 기능 유지한채 복합개발…구로·신정사업소는 옮긴다",
-   "time": "2026-12-21 17:59",
-   "source": "서울경제",
-   "category": "토지/개발",
-   "region": "강동구",
-   "summary": "고덕·수서차량기지 상부 복합개발 검토\n구로·신정사업소는 이전 후 개발 추진\n차량기지 기능 유지하며 개발 압력 대응",
-   "place": "강동구 고덕차량사업소",
-   "latlng": [
-    37.566385,
-    127.168685
-   ],
-   "pin": "place",
-   "pin_name": "서울교통공사 고덕차량사업소",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202612213596i",
-   "title": "LH, 서울 도심복합 신규 후보지 5곳 주민과 첫 간담회",
-   "time": "2026-12-21 17:31",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "",
-   "summary": "LH 서울 도심복합 신규 후보지 간담회\n내년 1월 말 기본구상 용역 착수\n상반기 지구지정 제안 목표 추진",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026122134851",
-   "title": "내년 아파트 입주 18.7만가구…경기·대전 늘고 대구·경남 '뚝'",
-   "time": "2026-12-21 17:15",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "내년 아파트 입주 전국 18.7만가구\n서울 입주 물량 1.2만가구로 감소\n경기·대전 늘고 대구·경남 급감",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026122134801",
-   "title": "방배·마곡까지…신혼부부 '미리내집' 823가구 공급",
-   "time": "2026-12-21 17:15",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "서초구",
-   "summary": "서울시 미리내집 823가구 공급\n마곡·방배 등 신혼부부 장기전세\n내년 1월 입주자 모집 실시",
-   "place": "서초구 방배동",
-   "latlng": [
-    37.483413,
-    126.994487
-   ],
-   "pin": "place",
-   "pin_name": "방배동",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026122134811",
-   "title": "대우건설 재건축 수주 8조 돌파",
-   "time": "2026-12-21 17:14",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "양천구",
-   "summary": "대우건설 재건축 수주 8조원 돌파\n목동8단지 및 신월시영 시공권 확보\nGTX 금정역 역세권1구역 등 수주",
-   "place": "양천구 목동신시가지8단지",
-   "latlng": [
-    37.521842,
-    126.867645
-   ],
-   "pin": "place",
-   "pin_name": "목동신시가지8단지아파트",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026122134751",
-   "title": "장위13-1·2구역 12년 만에 '본궤도'",
-   "time": "2026-12-21 17:13",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "성북구",
-   "summary": "장위13-1·2구역 재정비촉진지구 재편입\n12년 만에 재개발 사업 본궤도 진입\n최고 39층 5971가구 대단지 조성",
-   "place": "성북구 장위13-1구역",
-   "latlng": [
-    37.59,
-    127.0165
-   ],
-   "pin": "region",
-   "pin_name": "성북구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20129330",
-   "title": "IPARK현대산업개발, 5596억 원 규모 숙대입구역세권 재개발 수주",
-   "time": "2026-12-21 16:21",
-   "source": "서울경제",
-   "category": "재건축/재개발",
-   "region": "용산구",
-   "summary": "HDC현대산업개발 숙대입구역세권 수주\n공사비 5596억원 규모 도시정비 사업\n올해 도시정비 누적 수주 6.7조 돌파",
-   "place": "용산구 숙대입구역",
-   "latlng": [
-    37.544595,
-    126.972118
-   ],
-   "pin": "place",
-   "pin_name": "숙대입구역 4호선",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202612213297i",
-   "title": "IPARK현대산업개발, 숙대입구역세권 수주…도시정비 7조원 눈앞",
-   "time": "2026-12-21 16:04",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "용산구",
-   "summary": "숙대입구역세권 재개발 시공사 선정\n공사비 5596억원 약 900가구 규모\n오는 27일 강변강서 시공사 선정 예정",
-   "place": "용산구 숙대입구역",
-   "latlng": [
-    37.544595,
-    126.972118
-   ],
-   "pin": "place",
-   "pin_name": "숙대입구역 4호선",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20129262",
-   "title": "GTX 삼성역 철근 누락, 철거 않고 보강…무정차통과는 내년 5~6월",
-   "time": "2026-12-21 16:00",
-   "source": "서울경제",
-   "category": "도로확장",
-   "region": "강남구",
-   "summary": "GTX 삼성역 기둥 철거 않고 보강공사\n보강공사 내년 4월 완료 예정\n삼성역 무정차 통과 내년 5~6월 추진",
-   "place": "강남구 삼성역",
-   "latlng": [
-    37.5177,
-    127.0473
-   ],
-   "pin": "region",
-   "pin_name": "강남구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202612212942i",
-   "title": "서울은 줄고 경기는 늘고…내년 새 아파트 입주 '극과 극'",
-   "time": "2026-12-21 15:14",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "내년 전국 아파트 18만7000가구 입주\n서울 입주 물량 올해 대비 31.5% 감소\n경기 입주 물량은 22% 증가",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20129282",
-   "title": "하안주공12·독산2도 잡아…GS, 정비사업 수주 첫 11조",
-   "time": "2026-12-21 15:03",
-   "source": "서울경제",
-   "category": "재건축/재개발",
-   "region": "금천구",
-   "summary": "GS건설 도시정비 수주 11조원 경신\n광명 하안주공12·독산2구역 수주 확보\n올해 목표 대비 40% 이상 초과 달성",
-   "place": "금천구 독산2구역",
-   "latlng": [
-    37.4565,
-    126.8954
-   ],
-   "pin": "region",
-   "pin_name": "금천구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20129272",
-   "title": "코람코, 마포 상수동 주택개발 300억 투입",
-   "time": "2026-12-21 14:57",
-   "source": "서울경제",
-   "category": "토지/개발",
-   "region": "마포구",
-   "summary": "마포 상수동 장기전세주택 300억 투입\n정책형 리츠 첫 투진 사업으로 결정\n기존 브리지론 금융구조 개선 추진",
-   "place": "마포구 상수동",
-   "latlng": [
-    37.545627,
-    126.924777
-   ],
-   "pin": "place",
-   "pin_name": "상수동",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20129259",
-   "title": "새해 첫달 입주 물량 1만 426가구에 그쳐",
-   "time": "2026-12-21 14:39",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "내년 1월 입주 물량 전년 대비 절반 이하\n전국 19개 단지 1만426가구 입주 예정\n지역별 아파트 공급 편차 심화 전망",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20129215",
-   "title": "서울시, 마곡·방배 등 ‘미리내집’ 823가구 모집…역대 최대",
-   "time": "2026-12-21 13:40",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "강서구",
-   "summary": "서울시 미리내집 역대 최대 823가구 모집\n마곡·방배 등 6개 단지 신규 공급 포함\n주변 시세 80% 이하 보증금 제공",
-   "place": "강서구 마곡지구",
-   "latlng": [
-    37.561997,
-    126.818731
-   ],
-   "pin": "place",
-   "pin_name": "마곡엠밸리9단지아파트",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20129122",
-   "title": "“상가 빼고 갑시다”…속도전 재건축 단지, 분리 추진 확산",
-   "time": "2026-12-21 10:20",
-   "source": "서울경제",
-   "category": "재건축/재개발",
-   "region": "영등포구",
-   "summary": "여의도 미성아파트 상가 제척 분리 재건축\n대교·진주·목동8단지 등 분리 추진 확산\n상가 소유주 갈등 완화 및 사업 속도 향상",
-   "place": "영등포구 여의도 미성아파트",
-   "latlng": [
-    37.51968,
-    126.924781
-   ],
-   "pin": "place",
-   "pin_name": "미성아파트",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20128980",
-   "title": "조합 내분에 착공 줄줄이 지연…건설사도 “피해는 조합원 몫” 경고[코주부]",
-   "time": "2026-12-21 07:03",
-   "source": "서울경제",
-   "category": "재건축/재개발",
-   "region": "",
-   "summary": "조합 내분으로 주요 정비사업 착공 지연\n공사비와 금융비용 부담 조합원 전가\n건설사 사업지연으로 인한 피해 경고",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20128981",
-   "title": "새 집 부족한 여의도…‘아크로 더원’ 입주장에 고액 월세 강세 [코주부]",
-   "time": "2026-12-21 06:46",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "영등포구",
-   "summary": "여의도 아크로 더원 입주장 본격화\n신축 공급 가뭄 속 고액 월세 강세\n업무지구 직주근접 수요로 인근 호조",
-   "place": "영등포구 아크로 여의도 더원",
-   "latlng": [
-    37.523529,
-    126.925434
-   ],
-   "pin": "place",
-   "pin_name": "아크로여의도더원오피스텔",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20128978",
-   "title": "여의도 미성도 분리 재건축…미운 오리 된 상가[집슐랭]",
-   "time": "2026-12-21 06:43",
-   "source": "서울경제",
-   "category": "재건축/재개발",
-   "region": "영등포구",
-   "summary": "여의도 미성아파트 상가 분리 재건축\n상가 이해관계 충돌 피하려 제척 추진\n사업 지연 방지 및 사업성 확보 목적",
-   "place": "영등포구 여의도 미성아파트",
-   "latlng": [
-    37.51968,
-    126.924781
-   ],
-   "pin": "place",
-   "pin_name": "미성아파트",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026121884866",
-   "title": "\"3년간 1억 모았는데 전셋값 더 뛰었다\"…30대 직장인 '한숨' [시장톡]",
-   "time": "2026-12-21 06:30",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "서울 전세 거래 감소 속 전셋값 지속 상승\n월세 비중 51.2%로 전세의 월세화 심화\n임대료 상승으로 세입자 주거비 부담 가중",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20128979",
-   "title": "장위13구역, 해제 12년 만에 재개발…최고 39층 5971가구",
-   "time": "2026-12-21 06:06",
-   "source": "서울경제",
-   "category": "재건축/재개발",
-   "region": "성북구",
-   "summary": "장위13구역 해제 12년 만에 재개발 통과\n최고 39층 5971가구 대규모 단지 조성\n장위뉴타운 해제구역 정비사업 마무리단계",
-   "place": "성북구 장위13구역",
-   "latlng": [
-    37.59,
-    127.0165
-   ],
-   "pin": "region",
-   "pin_name": "성북구",
    "loc_v": 2
   }
  ]
