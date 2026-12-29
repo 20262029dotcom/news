@@ -1,8 +1,73 @@
 {
- "updated": "2026-12-29 04:53",
+ "updated": "2026-12-29 13:09",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746431",
+   "title": "추미애 “교통 해결 없인 경기도 미래도 없다… 철도 대전환 속도”",
+   "time": "2026-12-29 11:45",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "",
+   "summary": "제5차 국가철도망 구축계획 도민설명회 개최\n경기남부광역철도 등 도민 숙원 사업 대거 반영\n신속한 철도사업 추진으로 교통 대전환 의지 표명",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746427",
+   "title": "장봉도~모도 연도교 건설사업 예타 통과… 옹진 북도면 ‘육지화’ 눈앞",
+   "time": "2026-12-29 11:14",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "인천 옹진군",
+   "summary": "장봉도~모도 연도교 건설 사업 예비타당성 통과\n총연장 1.8km 도로 건설로 옹진 북도면 육지화 기대\n재정투자평가위 의결 거쳐 후속 절차 추진 예고",
+   "place": "인천 옹진군 장봉도",
+   "latlng": [
+    37.53638,
+    126.342752
+   ],
+   "pin": "place",
+   "pin_name": "장봉도",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746416",
+   "title": "미추홀구 도화데이터센터 연내 착공 무산…주민들 64일 만에 농성 종료",
+   "time": "2026-12-29 10:36",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천 미추홀구",
+   "summary": "인천 미추홀구 도화동 데이터센터 연내 착공 저지\n주민들 64일간의 천막농성 마무리에 합의\n전국 연대 활동으로 사업 백지화 요구 지속 계획",
+   "place": "인천 미추홀구 도화동",
+   "latlng": [
+    37.470407,
+    126.663827
+   ],
+   "pin": "place",
+   "pin_name": "도화동",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746411",
+   "title": "고양시 산황동 골프장 증설 기한 6개월 연장",
+   "time": "2026-12-29 09:51",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "고양시 일산동구",
+   "summary": "일산동구 산황동 스프링힐스CC 증설 6개월 연장\n18홀 증설 사업 시행 기한 2027년 6월까지 변경\n사업 추진 상황 점검 목적으로 기간 연장 인가",
+   "place": "고양시 일산동구 스프링힐스CC",
+   "latlng": [
+    37.657744,
+    126.813244
+   ],
+   "pin": "place",
+   "pin_name": "스프링힐스CC",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363746404",
    "title": "정부 “입주율 80% 때 광역교통망 준공”… 계양신도시 대장홍대선 연장 속도",
