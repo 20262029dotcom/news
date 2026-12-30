@@ -1,8 +1,25 @@
 {
- "updated": "2026-12-30 02:00",
+ "updated": "2026-12-30 11:32",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746539",
+   "title": "용인특례시, 반도체 국가산단에 기업 이전단지 49만㎡ 조성",
+   "time": "2026-12-30 09:54",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "용인시 처인구",
+   "summary": "용인 반도체 국가산단 내 49만㎡ 기업이전단지 조성 확정\n국토교통부 산단계획 2차 변경안 최종 승인 및 고시\n수용 대상 기업의 이주 지원으로 사업 추진 가속화",
+   "place": "용인시 처인구 용인 첨단시스템반도체 클러스터 국가산업단지",
+   "latlng": [
+    37.2345,
+    127.2017
+   ],
+   "pin": "region",
+   "pin_name": "용인시 처인구",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363746527",
    "title": "인천 ‘문학 K-컬처 복합돔’ 유치 마지막 관문…수원·대구와 3파전, 31일 판가름",
