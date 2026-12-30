@@ -1,8 +1,76 @@
 {
- "updated": "2026-12-30 11:32",
+ "updated": "2026-12-31 01:52",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746635",
+   "title": "안양시, 평촌신도시 올해 신청 6개 구역 모두 특별정비구역 지정",
+   "time": "2026-12-30 18:05",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "안양시 동안구",
+   "summary": "안양시가 평촌신도시 내 6개 구역 특별정비구역 지정을 고시함\n목련6·7 및 샛별한양 등 신청 구역 6곳이 모두 포함됨\n노후계획도시 정비사업 추진으로 주거환경 개선 기대",
+   "place": "안양시 동안구 평촌신도시",
+   "latlng": [
+    37.395908,
+    126.963523
+   ],
+   "pin": "place",
+   "pin_name": "평촌신도시주유소 화장실",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746633",
+   "title": "LH, 수도권 신규택지 7만3천 가구 설계공모 시행",
+   "time": "2026-12-30 18:03",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "김포시",
+   "summary": "LH가 수도권 신규택지 5곳에 대한 설계공모를 시행함\n총 739만㎡ 면적에 7만2천 가구 규모 주택을 공급할 예정\n2027년 2월 지구 지정을 목표로 사업을 추진함",
+   "place": "김포시 김포아라지구",
+   "latlng": [
+    37.61557,
+    126.71578
+   ],
+   "pin": "region",
+   "pin_name": "김포시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746634",
+   "title": "청년의 아이디어, 골목상권엔 활력…소진공·대학 함께 만드는 변화",
+   "time": "2026-12-30 18:03",
+   "source": "중부일보",
+   "category": "상권개발",
+   "region": "수원시 팔달구",
+   "summary": "소진공과 경희대가 행궁동 공방거리 상권 활성화를 추진함\nAR 모바일 게임과 야간 등불 대여 등 아이디어를 도입함\n대학생들의 상상력을 모아 지역 상권에 활력을 불어넣음",
+   "place": "수원시 팔달구 행궁동 공방거리",
+   "latlng": [
+    37.27499,
+    127.01614
+   ],
+   "pin": "region",
+   "pin_name": "수원시 팔달구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746605",
+   "title": "용인 신혼부부주택 부지서 벤젠 검출…“전면 재조사” vs “오염토만 제거”",
+   "time": "2026-12-30 16:37",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "용인시 수지구",
+   "summary": "용인 수지구 신혼부부 임대주택 부지서 벤젠이 검출됨\n주민들은 토양 전면 재조사 및 공사 중단을 요구함\n시공사는 오염토만 제거 후 추진을 주장해 갈등을 겪음",
+   "place": "용인시 수지구 광교쌍용 포레듀엔 1단지",
+   "latlng": [
+    37.301893,
+    127.077601
+   ],
+   "pin": "place",
+   "pin_name": "광교쌍용포레듀엔아파트",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363746539",
    "title": "용인특례시, 반도체 국가산단에 기업 이전단지 49만㎡ 조성",
@@ -559,133 +627,6 @@
    ],
    "pin": "place",
    "pin_name": "농협안성팜랜드",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746043",
-   "title": "[시군정담] 격자형 철도망 구축… 수원의 철도 르네상스 시대가 열린다",
-   "time": "2026-12-23 18:52",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "수원시",
-   "summary": "수원시가 격자형 광역 철도망 구축 비전을 제시함\n과거 1호선 위주에서 수인분당선 등 철도망 도시로 성장\n철도망 확장 지속 추진으로 수원 철도 르네상스 개막",
-   "place": "수원시 수원역",
-   "latlng": [
-    37.26333,
-    127.02875
-   ],
-   "pin": "region",
-   "pin_name": "수원시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746136",
-   "title": "상가 공실 장기화에도 정부 조사는 제자리…현장 반영 아쉬운 통계",
-   "time": "2026-12-23 18:07",
-   "source": "중부일보",
-   "category": "상권개발",
-   "region": "",
-   "summary": "지역 상가 공실 장기화로 경제 침체가 가속화함\n정부 조사가 현장 실태와 통계를 반영하지 못함\n실효성 있는 상권 실태조사와 공실 대책 마련 촉구",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746138",
-   "title": "LH 경기남부본부, 신축 매입임대 착공 현장 애로사항 해소 힘써",
-   "time": "2026-12-23 18:07",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "",
-   "summary": "LH 경기남부본부가 신축 매입임대 사업자 간담회 개최\n착공 예정 현장의 공사비 절감 및 장애요인 해결 도모\n신축 매입임대 주택의 차질 없는 공급 추진 해법 모색",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746121",
-   "title": "철도망 반영 이어 공공기관 이탈 방어…박찬대 정치력 주목",
-   "time": "2026-12-23 17:01",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "",
-   "summary": "국가철도망 및 경인전철 지하화 계획에 인천 사업 반영\n공공기관 2차 이전 대상에서 인천 주요 기관 이탈 방어\n인천시의 교통 호재 확보 및 지속적인 개발 실리 획득",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746115",
-   "title": "경기 북부 의원들 미군 반환부지 개발 지원 총력…입법 등 속도전",
-   "time": "2026-12-23 16:47",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "동두천시",
-   "summary": "미군 반환부지 개발 지원 특별법 개정안 행안위 통과\n국유지 저렴한 장기 임대로 경기북부 기업 투자 유도\n기업 유치를 통한 고용 창출과 지역 재정자립도 향상",
-   "place": "",
-   "latlng": [
-    37.90309,
-    127.06052
-   ],
-   "pin": "region",
-   "pin_name": "동두천시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746029",
-   "title": "[공공기관 지방 이전] 한국마사회는 영천으로, 지역난방공사는 전남광주로…경기도 ‘비상’",
-   "time": "2026-12-23 10:12",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "경기도",
-   "summary": "정부 제2차 공공기관 지방이전 계획 공식 발표\n마사회·지역난방공사 등 도내 주요 기관 대상 포함\n지역 일자리 감소 및 세수 유출 우려 확산",
-   "place": "",
-   "latlng": [
-    37.28847,
-    127.05352
-   ],
-   "pin": "region",
-   "pin_name": "경기도",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746027",
-   "title": "[공공기관 지방 이전] 인천 극지연구소·한국환경공단 등 공공기관 대거 존치…2차 지방이전 명단 확정",
-   "time": "2026-12-23 10:01",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "인천",
-   "summary": "제2차 공공기관 지방이전 계획서 인천 기관 대거 존치\n한국환경공단·극지연구소 등 인천 잔류 확정\n폴리텍대학 인천캠퍼스는 지방 이전 대상 포함",
-   "place": "",
-   "latlng": [
-    37.456,
-    126.7052
-   ],
-   "pin": "region",
-   "pin_name": "인천",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746018",
-   "title": "인천TP-인천시, 산업단지 환경개선 2개 사업 완료",
-   "time": "2026-12-23 09:10",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "인천 남동구",
-   "summary": "인천시·인천TP 산단 환경개선 2개 사업 마무리\n남동산단 범죄예방 쉼터 및 경관 개선 사업 실시\n노후공장 리뉴얼 추진 통해 근로 환경 대폭 개선",
-   "place": "인천 남동구 남동국가산업단지",
-   "latlng": [
-    37.400381,
-    126.694462
-   ],
-   "pin": "place",
-   "pin_name": "남동국가산업단지",
    "loc_v": 2
   }
  ]
