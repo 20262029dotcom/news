@@ -1,8 +1,59 @@
 {
- "updated": "2026-12-31 01:52",
+ "updated": "2026-12-31 11:16",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746657",
+   "title": "문체부 복합 돔구장 후보지 선정에 광명·수원 탈락",
+   "time": "2026-12-31 10:04",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "광명시",
+   "summary": "문체부 복합 돔구장 공모서 광명·수원 최종 탈락\n대규모는 부산, 중규모는 인천이 후보지 선정\n광명과 수원의 스포츠·공연 복합시설 유치 무산",
+   "place": "",
+   "latlng": [
+    37.47855,
+    126.86439
+   ],
+   "pin": "region",
+   "pin_name": "광명시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746656",
+   "title": "인천 문학경기장, 문체부 ‘스포츠·공연 복합형 돔구장’ 최종 후보지 선정",
+   "time": "2026-12-31 10:03",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천 미추홀구",
+   "summary": "인천 문학경기장 복합 돔구장 최종 후보지 선정\n6천200억 규모 3만 석 복합 아레나 본격 추진\n인천1호선 및 GTX-B 연계 뛰어난 접근성 평가",
+   "place": "인천 미추홀구 문학경기장",
+   "latlng": [
+    37.436999,
+    126.693276
+   ],
+   "pin": "place",
+   "pin_name": "인천SSG랜더스필드",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746655",
+   "title": "[금주의 용인특례시] 용인 기흥권 대중교통 선택지 확대…서울 도심 접근성 개선 外",
+   "time": "2026-12-31 09:48",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "용인시 기흥구",
+   "summary": "용인 기흥-서울 연결 M4166번 광역버스 개통\n강남대역 출발해 기흥역·신갈 거쳐 서울역 운행\n기흥 일대 주민의 서울 도심 접근성 대폭 개선",
+   "place": "용인시 기흥구 강남대역",
+   "latlng": [
+    37.270171,
+    127.126067
+   ],
+   "pin": "place",
+   "pin_name": "강남대역 에버라인",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363746635",
    "title": "안양시, 평촌신도시 올해 신청 6개 구역 모두 특별정비구역 지정",

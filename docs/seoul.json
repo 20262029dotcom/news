@@ -1,8 +1,118 @@
 {
- "updated": "2026-12-31 01:54",
+ "updated": "2026-12-31 11:17",
  "region": "서울",
  "source": "한국경제 · 서울경제",
  "items": [
+  {
+   "url": "https://www.hankyung.com/article/2026123129076",
+   "title": "'30억 시세차익' 반포 디에이치 124 , 내달 5일 1순위 청약",
+   "time": "2026-12-31 09:55",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "서초구",
+   "summary": "반포 디에이치 124 청약 진행\n내달 5일 1순위 청약 실시\n30억 원 시세차익 기대감",
+   "place": "서초구 반포 디에이치 124",
+   "latlng": [
+    37.503289,
+    126.987443
+   ],
+   "pin": "place",
+   "pin_name": "디에이치반포124아파트 (2027년12월예정)",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20132947",
+   "title": "“강남도 아닌데 이렇게 오를 줄은” 올해 무려 24.9% 폭등…집값 상승률 1위 찍은 ‘이곳’",
+   "time": "2026-12-31 08:42",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "성북구",
+   "summary": "동탄구 아파트값 24.9% 폭등\n서울 내 성북구 상승률 1위\n강남구는 4년 만에 하락세",
+   "place": "성북구",
+   "latlng": [
+    37.580797,
+    127.008636
+   ],
+   "pin": "place",
+   "pin_name": "서울한양도성 낙산구간2코스",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026123126466",
+   "title": "'비싼 집은 못 사요'…서울서 나홀로 거래 늘어난 아파트",
+   "time": "2026-12-31 08:40",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 아파트 거래 17.4% 감소\n저가 아파트 거래는 9.7% 증가\n도봉·노원 늘고 성동·마포 감소",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20132910",
+   "title": "세계유산영향평가 마친 태릉CC…내년 지구지정·2029년 착공[코주부]",
+   "time": "2026-12-31 06:13",
+   "source": "서울경제",
+   "category": "토지/개발",
+   "region": "노원구",
+   "summary": "태릉CC 세계유산영향평가 완료\n6800가구 공급 사업 추진 가속\n내년 초 지구지정·2029년 착공",
+   "place": "노원구 태릉골프장",
+   "latlng": [
+    37.623081,
+    127.079538
+   ],
+   "pin": "place",
+   "pin_name": "피트니스CC 공릉점",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20132908",
+   "title": "강남 첫 재초환 부담금 현실화…반포현대 175억 원 부과에 소송전 예고[집슐랭]",
+   "time": "2026-12-31 06:11",
+   "source": "서울경제",
+   "category": "재건축/재개발",
+   "region": "서초구",
+   "summary": "반포현대 재초환 부담금 최종 부과\n강남권 재건축 첫 실부과 사례\n조합원 1인당 평균 2억원 부과",
+   "place": "서초구 반포센트레빌아스테리움",
+   "latlng": [
+    37.503426,
+    127.016104
+   ],
+   "pin": "place",
+   "pin_name": "반포센트레빌아스테리움아파트",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20132907",
+   "title": "새해 서울 집값은 강보합…전월세는 ‘3% 이상 상승’이 81%[코주부]",
+   "time": "2026-12-31 06:09",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "새해 서울 집값 강보합 전망\n전월세 시장 3% 이상 상승 예상\n동북권·영등포·동작 상승세 주목",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.sedaily.com/article/20132909",
+   "title": "올해 서울 주택 인허가 36%↑...준공은 22% 줄어 공급난 여전",
+   "time": "2026-12-31 06:00",
+   "source": "서울경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "올해 서울 주택 인허가 36% 증가\n입주 연결되는 준공 22% 감소\n단기 공급난 해소 시일 걸릴 듯",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
   {
    "url": "https://www.hankyung.com/article/2026123021011",
    "title": "서초 반포현대 재건축 부담금 175억 확정",
