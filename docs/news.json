@@ -1,8 +1,93 @@
 {
- "updated": "2026-12-31 11:16",
+ "updated": "2027-01-01 02:01",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746695",
+   "title": "LH, 인천 영종하늘도시 항공·바이오 산업 육성 박차",
+   "time": "2026-12-31 20:54",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천 중구",
+   "summary": "LH가 영종하늘도시 산업단지 용지 6필지를 매각함.\n대한항공과 541억 원 규모 토지매매계약을 체결함.\n영종하늘도시를 첨단산업 자족도시로 육성할 계획임.",
+   "place": "인천 중구 영종항공일반산업단지",
+   "latlng": [
+    37.47354,
+    126.62141
+   ],
+   "pin": "region",
+   "pin_name": "인천 중구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746692",
+   "title": "LH, 인천 영종하늘도시 항공·바이오 산업 육성 박차...토지매매계약 체결",
+   "time": "2026-12-31 20:13",
+   "source": "중부일보",
+   "category": "토지/개발",
+   "region": "인천 중구",
+   "summary": "LH가 영종항공일반산업단지 용지 6필지 계약을 완료함.\n대한항공에 541억 원 규모 부지를 매각해 사업을 지원함.\nMRO 클러스터 조성을 통해 첨단 자족도시를 도모함.",
+   "place": "인천 중구 영종항공일반산업단지",
+   "latlng": [
+    37.47354,
+    126.62141
+   ],
+   "pin": "region",
+   "pin_name": "인천 중구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746681",
+   "title": "성남시, 경기남부광역철도 등 핵심 철도사업 4건 국가계획 반영 ‘환영’",
+   "time": "2026-12-31 14:30",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "성남시",
+   "summary": "성남시 숙원 철도사업 4건이 제5차 국가철도망 계획에 고시됨.\n경기남부광역철도 및 GTX-D·F 노선 등이 대거 반영됨.\n시는 철도건설기금을 4천억 원으로 확충해 속도를 냄.",
+   "place": "",
+   "latlng": [
+    37.42016,
+    127.12621
+   ],
+   "pin": "region",
+   "pin_name": "성남시",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746678",
+   "title": "안양시, 국토부와 협의해 지정 물량 확대…평촌신도시 신청 6개 구역 전원 지정",
+   "time": "2026-12-31 14:28",
+   "source": "중부일보",
+   "category": "재건축/재개발",
+   "region": "안양시 동안구",
+   "summary": "안양시가 평촌신도시 신청 6개 구역 정비구역 지정을 고시함.\n한가람한양, 샛별한양, 목련, 관악타운 등이 포함됨.\n국토부와 협의를 통해 2026년 정비 물량을 확대 지정함.",
+   "place": "안양시 동안구 평촌신도시",
+   "latlng": [
+    37.395908,
+    126.963523
+   ],
+   "pin": "place",
+   "pin_name": "평촌신도시주유소 화장실",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746672",
+   "title": "과천시의회, ‘위례과천선 최종 계획에 시민 요구 노선 반영 총력’",
+   "time": "2026-12-31 14:25",
+   "source": "중부일보",
+   "category": "도로확장",
+   "region": "과천시",
+   "summary": "과천시의회가 위례과천선 민자사업 노선 반영에 총력을 쏟음.\n시민 요구 정거장과 노선이 제3자 제안공고에 들어가도록 함.\n위례과천선은 과천·주암지구 개발 대응용 28km 철도임.",
+   "place": "과천시 과천지구",
+   "latlng": [
+    37.453684,
+    127.023037
+   ],
+   "pin": "place",
+   "pin_name": "과천주암지구아파트 (예정)",
+   "loc_v": 2
+  },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363746657",
    "title": "문체부 복합 돔구장 후보지 선정에 광명·수원 탈락",
@@ -559,125 +644,6 @@
    ],
    "pin": "region",
    "pin_name": "안양시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746180",
-   "title": "국토부, 군포산본신도시 재건축 물량 족쇄 풀었다…8천364가구 동시 추진",
-   "time": "2026-12-24 18:01",
-   "source": "중부일보",
-   "category": "재건축/재개발",
-   "region": "군포시",
-   "summary": "산본신도시 4개 구역 재건축 물량 규제 해제\n총 8천364가구 재건축 동시 추진 길 열려\n특별정비계획 결정 및 지정안 조건부 의결",
-   "place": "군포시 산본신도시",
-   "latlng": [
-    37.36152,
-    126.9349
-   ],
-   "pin": "region",
-   "pin_name": "군포시",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746159",
-   "title": "[금주의 파주시] 자율주행버스 ‘파주로’ 개통 앞두고 ‘현문현답’ 현장 점검 外",
-   "time": "2026-12-24 14:30",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "파주시",
-   "summary": "파주시 자율주행버스 '파주로' 29일 개통 앞두고 현장 점검\n파주출판단지에서 운정중앙역 버스환승센터 구간 시승 진행\n승하차 불편 및 안전 관리 방안 점검 완료",
-   "place": "파주시 운정중앙역",
-   "latlng": [
-    37.716127,
-    126.728145
-   ],
-   "pin": "place",
-   "pin_name": "운정중앙역 GTX-A",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746061",
-   "title": "[금주의 구리시] 한옥 숙박부터 조선 저잣거리까지…구리 동구릉 역사문화특구 구상 外",
-   "time": "2026-12-24 14:20",
-   "source": "중부일보",
-   "category": "토지/개발",
-   "region": "구리시",
-   "summary": "구리시, 동구릉 중심 역사문화특구 조성 추진 검토\n한옥 숙박시설 및 조선 저잣거리, 역사체험관 등 구상\n체류형 관광 개발로 지역 경제 활성화 도모",
-   "place": "구리시 동구릉",
-   "latlng": [
-    37.619415,
-    127.13205
-   ],
-   "pin": "place",
-   "pin_name": "동구릉",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746166",
-   "title": "안양시, 운전석 없는 ‘레벨4’ 자율주행차...만안구까지 노선 확대",
-   "time": "2026-12-24 12:40",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "안양시 만안구",
-   "summary": "안양시, 관악역~안양예술공원 자율주행 셔틀 운행 시작\n운전석 없는 레벨4 차량으로 총 5.2㎞ 노선 운행\n공휴일 제외 수~일요일 1시간 간격 무료 운행",
-   "place": "안양시 만안구 관악역",
-   "latlng": [
-    37.419568,
-    126.9085
-   ],
-   "pin": "place",
-   "pin_name": "관악역 1호선",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746157",
-   "title": "[금주의 제물포구의회] 내항 재개발 신속 추진·원도심 상생발전 촉구 外",
-   "time": "2026-12-24 10:36",
-   "source": "중부일보",
-   "category": "재건축/재개발",
-   "region": "인천",
-   "summary": "인천항 내항 1·8부두 재개발 신속 추진 촉구\n원도심 활성화를 위한 종합 발전 대책 요구\n제물포구의회 관련 결의안 만장일치 채택",
-   "place": "인천 중구 인천항 내항",
-   "latlng": [
-    37.456,
-    126.7052
-   ],
-   "pin": "region",
-   "pin_name": "인천",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746160",
-   "title": "인천지역 ‘취업기대 심리’ 20개월 만에 최저...집값 전망도 내리막",
-   "time": "2026-12-24 10:14",
-   "source": "중부일보",
-   "category": "시장동향",
-   "region": "인천",
-   "summary": "인천지역 취업기대 심리 20개월 만에 최저\n소비자동향지수 80으로 하락세 지속\n부동산 시장 집값 전망도 동반 하락",
-   "place": "",
-   "latlng": [
-    37.456,
-    126.7052
-   ],
-   "pin": "region",
-   "pin_name": "인천",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745980",
-   "title": "[금주의 안성시] 2026 안성을 빛낸 10대 뉴스 선정… “1위는 교통 인프라 개선” 外",
-   "time": "2026-12-24 10:00",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "안성시",
-   "summary": "안성시 2026년 10대 뉴스 1위 교통 인프라\n광역버스 및 시외버스 노선 신설 확대\n도로 개통 등 교통 환경 개선 성과 인정",
-   "place": "안성시",
-   "latlng": [
-    36.991317,
-    127.193517
-   ],
-   "pin": "place",
-   "pin_name": "농협안성팜랜드",
    "loc_v": 2
   }
  ]
