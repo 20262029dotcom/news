@@ -1,8 +1,115 @@
 {
- "updated": "2027-01-01 11:33",
+ "updated": "2027-01-02 02:10",
  "region": "서울",
- "source": "서울경제 · 한국경제",
+ "source": "한국경제 · 서울경제",
  "items": [
+  {
+   "url": "https://www.hankyung.com/article/2027010152171",
+   "title": "\"이재명 정부 부동산 정책 100점 만점에 41점\"",
+   "time": "2027-01-01 18:08",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "부동산 정책 평가 100점 만점에 41점\n전문가 10명 중 7명 토허제 해제 요구\n수요 억제 중심 정책 한계 지적",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2027010152181",
+   "title": "내 집 마련 적기…\"빠를수록 좋다\" \"하반기\" 팽팽",
+   "time": "2027-01-01 18:08",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "내 집 마련 적기 조사 의견 팽팽\n빠를수록 좋다와 하반기 전망 대립\n매수 타이밍 시장 관망세 지속",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2027010152161",
+   "title": "전문가 95% \"서울 집값 오른다\"더니…1년 만에 '급반전'",
+   "time": "2027-01-01 17:38",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "올해 서울 집값 하락 전망이 상승 앞서\n3년 만에 하락 우세로 전망 급반전\n전문가들 낙폭은 1~2%대에 그칠 전망",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2027010152621",
+   "title": "\"올해 서울 집값 내린다\"",
+   "time": "2027-01-01 17:37",
+   "source": "한국경제",
+   "category": "시장동향",
+   "region": "",
+   "summary": "서울 집값 하락 전망 3년 만에 우세\n하락 전망 비율이 상승 전망 넘어서\n낙폭은 1~2%대 소폭에 그칠 듯",
+   "place": "",
+   "latlng": null,
+   "pin": "region",
+   "pin_name": "",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2027010151701",
+   "title": "국평이라더니 씨가 말랐다…새 아파트 기다리던 사람들 '한숨'",
+   "time": "2027-01-01 17:11",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "서초구",
+   "summary": "분담금 늘자 재건축 조합원 84㎡ 몰려\n일반분양 84㎡ 비중 6년 새 10%p 감소\n아크로드서초 등 소형 위주 분양 확산",
+   "place": "서초구 아크로드서초",
+   "latlng": [
+    37.491939,
+    127.023756
+   ],
+   "pin": "place",
+   "pin_name": "아크로서초아파트 (2029년02월예정)",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2027010151711",
+   "title": "전농8구역, 18년 만에 시행인가…최고 35층 1728가구로 탈바꿈",
+   "time": "2027-01-01 17:10",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "동대문구",
+   "summary": "전농8구역 18년 만에 사업시행인가\n최고 35층 총 1728가구 규모 조성\n임대주택 324가구 및 근린공원 포함",
+   "place": "동대문구 전농8구역",
+   "latlng": [
+    37.5742,
+    127.03951
+   ],
+   "pin": "region",
+   "pin_name": "동대문구",
+   "loc_v": 2
+  },
+  {
+   "url": "https://www.hankyung.com/article/2027010151721",
+   "title": "'북서울 하늘채 시그니프' 1242가구",
+   "time": "2027-01-01 17:09",
+   "source": "한국경제",
+   "category": "재건축/재개발",
+   "region": "강북구",
+   "summary": "강북구 번동 1242가구 규모 공급\n총 1242가구 중 658가구 일반분양\n동북선 및 GTX-C 교통망 확충 호재",
+   "place": "강북구 북서울 하늘채 시그니프",
+   "latlng": [
+    37.6363,
+    127.03694
+   ],
+   "pin": "place",
+   "pin_name": "북서울하늘채시그니프1BL아파트 (예정)",
+   "loc_v": 2
+  },
   {
    "url": "https://www.sedaily.com/article/20133286",
    "title": "서울 집값 하락 전환했지만…주택 공급 확대 ‘숙제’",
@@ -1602,105 +1709,6 @@
    ],
    "pin": "place",
    "pin_name": "은마아파트",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026122522661",
-   "title": "전세 13억에도 몰려들더니…\"대치동 안 갈래요\" 반전",
-   "time": "2026-12-25 17:03",
-   "source": "한국경제",
-   "category": "시장동향",
-   "region": "강남구",
-   "summary": "대치동 학군지 전세 수요 감소세\n고교학점제 등 교육 제도 변화 영향\n토지거래허가제 등 규제 변수 상존",
-   "place": "강남구 대치동",
-   "latlng": [
-    37.493242,
-    127.056694
-   ],
-   "pin": "place",
-   "pin_name": "대치동",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026122522651",
-   "title": "'아파트 불가' 일원동 단독주택지, 최고 26층 1031가구 들어선다",
-   "time": "2026-12-25 17:02",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "강남구",
-   "summary": "일원동 단독주택지 재건축 추진\n최고 26층 1031가구 규모 조성\n서울시 소규모주택 통합심의 통과",
-   "place": "강남구 일원동",
-   "latlng": [
-    37.479565,
-    127.08043
-   ],
-   "pin": "place",
-   "pin_name": "일원동",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026122522671",
-   "title": "약수역·상봉터미널에 7177가구 조성",
-   "time": "2026-12-25 17:02",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "중구",
-   "summary": "약수역·상봉터미널 도심복합사업\n총 7177가구 규모 주택 공급 추진\n내년 상반기 민간 건설사 선정 예정",
-   "place": "중구 약수역",
-   "latlng": [
-    37.554505,
-    127.010892
-   ],
-   "pin": "place",
-   "pin_name": "약수역 3호선",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026122522641",
-   "title": "압구정1구역 용적률 갈등 봉합…재건축 시동",
-   "time": "2026-12-25 17:02",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "강남구",
-   "summary": "압구정1구역 재건축 사업 시동\n용적률 갈등 봉합 및 통합 합의\n정비업체 입찰 등 절차 본격화",
-   "place": "강남구 압구정1구역",
-   "latlng": [
-    37.5177,
-    127.0473
-   ],
-   "pin": "region",
-   "pin_name": "강남구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.hankyung.com/article/202612251946i",
-   "title": "LH, 약수역·장위12 등 서울 도심복합 4곳 7177가구 사업자 공모",
-   "time": "2026-12-25 10:19",
-   "source": "한국경제",
-   "category": "재건축/재개발",
-   "region": "중구",
-   "summary": "약수역·장위12구역 등 4곳 공모\n총 7177가구 규모 도심복합사업\n2029년 착공 및 2033년 준공 목표",
-   "place": "중구 약수역",
-   "latlng": [
-    37.554505,
-    127.010892
-   ],
-   "pin": "place",
-   "pin_name": "약수역 3호선",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.sedaily.com/article/20131019",
-   "title": "서울 아파트값 4주째 낙폭 확대…25개 구 중 12곳 하락[집슐랭]",
-   "time": "2026-12-25 06:46",
-   "source": "서울경제",
-   "category": "시장동향",
-   "region": "",
-   "summary": "서울 아파트값 낙폭 4주째 확대\\n양천·영등포구 등 하락세 전환\\n외곽 중저가 지역 오름폭 급격히 둔화",
-   "place": "",
-   "latlng": null,
-   "pin": "region",
-   "pin_name": "",
    "loc_v": 2
   }
  ]

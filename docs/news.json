@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 11:32",
+ "updated": "2027-01-02 02:10",
  "region": "경기·인천",
  "source": "중부일보",
  "items": [
@@ -627,23 +627,6 @@
    ],
    "pin": "region",
    "pin_name": "인천 중구",
-   "loc_v": 2
-  },
-  {
-   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746185",
-   "title": "안양시, ‘2026년 10대 뉴스’ 선정...철도 지하화부터 AI 안전망까지",
-   "time": "2026-12-25 12:42",
-   "source": "중부일보",
-   "category": "도로확장",
-   "region": "안양시",
-   "summary": "안양 경부선 철도 지하화 추진\n석수~명학 구간 7.5km 대상\n국토부 종합계획안 조건부 반영",
-   "place": "안양시 경부선 철도",
-   "latlng": [
-    37.39385,
-    126.95706
-   ],
-   "pin": "region",
-   "pin_name": "안양시",
    "loc_v": 2
   }
  ]
